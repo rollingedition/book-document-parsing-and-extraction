@@ -10,6 +10,7 @@ import gzip
 import json
 import os
 import re
+import tempfile
 from collections import Counter
 from pathlib import Path
 
@@ -34,8 +35,9 @@ RECORDED = Path(__file__).resolve().parent.parent / "data" / "recorded" / "docli
 
 def artifacts_path():
     """A folder that holds the two pinned repositories under Docling's own names, each a link to its snapshot in the
-    offline cache. Docling looks for `docling-project--<name>` under the path it is given."""
-    folder = Path(os.environ.get("HF_HOME") or huggingface_hub.constants.HF_HOME) / "docling-artifacts"
+    offline cache. Docling looks for `docling-project--<name>` under the path it is given. The folder is made in the
+    temporary folder, so the cache itself can be read-only."""
+    folder = Path(tempfile.gettempdir()) / "docling-artifacts"  # the links are written here; the cache is only read
     folder.mkdir(parents=True, exist_ok=True)
     for repo, rev in ((MODELS_REPO, MODELS_REV), (LAYOUT_REPO, LAYOUT_REV)):
         target = snapshot_download(repo, revision=rev, local_files_only=True)
