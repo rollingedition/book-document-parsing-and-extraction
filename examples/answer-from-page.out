@@ -1,0 +1,19 @@
+value-bearing queries: 20
+retrieved pages judged relevant (of 20): 10
+vlm-page-image, answers whose value matches (of 20): 1
+4b-page-markdown, answers whose value matches (of 20): 0
+vlm-page-image, answers containing any number (of 20): 10
+vlm-page-image, answers saying the page does not hold the answer (of 20): 9
+vlm-page-image, matches on pages judged relevant (of 1): 1
+4b-page-markdown, answers containing any number (of 20): 12
+4b-page-markdown, answers saying the page does not hold the answer (of 20): 6
+4b-page-markdown, matches on pages judged relevant (of 0): 0
+paired difference, page image minus Markdown: +0.050
+paired difference, 95% interval low: +0.000
+paired difference, 95% interval high: +0.150
+difference established: no, the interval includes zero
+query where the routes differ: hr-q00063
+question: What drove the rise in immigration from non-EU nationals to the European Union during the period from 2021 to 2022?
+reference: The rise in immigration from non-EU nationals to the European Union during the period from 2021 to 2022 was primarily dr
+vlm-page-image, matches=True: The inflow of third-country nationals from non-EU countries significantly increased, doubling between 2021 and 2022 to r
+4b-page-markdown, matches=False: the Russian aggression against Ukraine

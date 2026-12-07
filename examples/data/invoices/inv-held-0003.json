@@ -1,0 +1,78 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 20198500,
+    "total.tax_price": 2221835,
+    "total.total_price": 22420335
+  },
+  "class": "photo",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "2026.05.06",
+    "invoice.due_date": "2026.06.20",
+    "invoice.number": "INV-2026-05960-15",
+    "invoice.purchase_order": "PO-6563-71",
+    "supplier.bank_account": "QR/2209-6613-M",
+    "supplier.email": "accounts-receivable@samudra-office.example",
+    "supplier.name": "Samudra Office Supply",
+    "total.subtotal_price": "20.198.500",
+    "total.tax_price": "2.221.835",
+    "total.total_price": "22.420.335"
+  },
+  "id": "inv-held-0003",
+  "layout": "terse",
+  "line_items": [
+    {
+      "amount": "2.712.000",
+      "amount_minor": 2712000,
+      "description": "Laminating pouch A4, pack",
+      "quantity": "12",
+      "unit_price": "226.000"
+    },
+    {
+      "amount": "3.802.500",
+      "amount_minor": 3802500,
+      "description": "Label roll 100 x 50 mm",
+      "quantity": "15",
+      "unit_price": "253.500"
+    },
+    {
+      "amount": "255.000",
+      "amount_minor": 255000,
+      "description": "Desk lamp, LED",
+      "quantity": "15",
+      "unit_price": "17.000"
+    },
+    {
+      "amount": "4.310.000",
+      "amount_minor": 4310000,
+      "description": "Printer toner, black",
+      "quantity": "20",
+      "unit_price": "215.500"
+    },
+    {
+      "amount": "3.540.000",
+      "amount_minor": 3540000,
+      "description": "Laminating pouch A4, pack",
+      "quantity": "8",
+      "unit_price": "442.500"
+    },
+    {
+      "amount": "5.579.000",
+      "amount_minor": 5579000,
+      "description": "Desk organiser, mesh",
+      "quantity": "14",
+      "unit_price": "398.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

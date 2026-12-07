@@ -1,0 +1,44 @@
+# Chapter read-born-digital-pdf's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so
+# writers working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[examples.triage-inbox]
+say = "This example sorts each dev invoice into born-digital, scanned or photographed, from measurements of its pages: the text characters, the share of the page an image covers, and invisible text. It prints how many dev invoices and pages there are, how each class was triaged, and how many pages of each class carry text. It then prints the lowest image share on the scanned and photographed pages, and the highest on the born-digital pages. Dev invoices: {{out:triage-inbox:dev invoices}}. The points on the figure are the same measurements, one per page, with a dashed line at half the page."
+
+[examples.four-extractors-one-page]
+say = "This example reads page 1 of one born-digital dev invoice with four extractors, with no OCR. It prints each extractor's character count and how many of its lines hold the invoice number. Then it folds each text with NFKC, counts the words each one shares with pypdf, and prints the words each one misses, with any planted marker masked. pdfplumber shares {{out:four-extractors-one-page:pdfplumber words shared with pypdf after NFKC}} words with pypdf."
+
+[examples.hidden-text-census]
+say = "This example plants hidden strings in the born-digital dev invoices that have them, runs four extractors on those documents, and counts how many of the planted strings each one emits. Then it runs four pdfplumber checks, one for each kind of plant, and counts the planted strings each flags, and how many strings any check flags. It also counts the documents with render-mode-3 text on page 1. Planted documents: {{out:hidden-text-census:planted documents}}. Planted strings: {{out:hidden-text-census:planted strings}}."
+
+[examples.born-digital-unit-tests]
+say = "This example runs four kinds of unit test on the born-digital dev invoices, using pypdf's text. Presence checks the invoice number, the supplier and the buyer. Reading order checks the line items come in order. Absence checks that no planted marker is in the text. Table rows checks that each line item's description and amount share a line. The output counts the documents that pass each test, and the line items whose row passes. Presence passes on {{out:born-digital-unit-tests:presence}}, and absence on {{out:born-digital-unit-tests:absence}}."
+
+[examples.invoice-table-cells]
+say = "This example reads the line-item table of each born-digital dev invoice with two pdfplumber strategies. The lines strategy uses drawn lines as cell borders, and the text strategy infers columns from how words align. The output counts the documents with no ruled table, and the documents with drawn horizontal edges. It counts the items whose cells the lines strategy gives exactly, and the items whose description and amount the text strategy puts in one row. It also counts the items whose description the text strategy finds when its cells are joined without spaces. Documents with no ruled table: {{out:invoice-table-cells:documents with no ruled table}}."
+
+[terms]
+"pypdfium2" = "pie P D F eye um two"
+"pypdf" = "pie P D F"
+"pdfplumber" = "P D F plumber"
+"pdfminer.six" = "P D F miner dot six"
+"playa-pdf" = "playa P D F"
+"PyMuPDF" = "Pie Mu P D F"
+"NFKC" = "N F K C"
+"ToUnicode" = "To Unicode"
+"olmOCR-bench" = "olm O C R bench"
+"olmOCR" = "olm O C R"
+"RapidOCR" = "Rapid O C R"
+"ODC-BY" = "O D C B Y"
+"AGPL" = "A G P L"
+"U+FB00" = "U plus F B 0 0"
+"ISO 32000-2" = "ISO 32000 dash 2"
+"ASCII" = "A S C I I"
+"WinAnsi" = "win ANSI"
+"PDFium" = "P D F ium"
+"2Continued" = "two continued"
+"INVOICEDermaga" = "INVOICE Der mah gah"
+"FB03" = "F B oh three"
+
+[words]

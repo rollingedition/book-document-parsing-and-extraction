@@ -1,0 +1,377 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 2240601,
+    "total.tax_price": 179248,
+    "total.total_price": 2419849
+  },
+  "class": "born-digital",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "Feb 25, 2026",
+    "invoice.due_date": "Apr 11, 2026",
+    "invoice.number": "INV-2026-02959-52",
+    "invoice.purchase_order": "PO-5315-44",
+    "supplier.bank_account": "LB_0717-3345/RT",
+    "supplier.email": "accounts-receivable@tanjung-lab.example",
+    "supplier.name": "Tanjung Lab Equipment",
+    "total.subtotal_price": "22,406.01",
+    "total.tax_price": "1,792.48",
+    "total.total_price": "24,198.49"
+  },
+  "id": "inv-dev-0023",
+  "layout": "compact",
+  "line_items": [
+    {
+      "amount": "112.47",
+      "amount_minor": 11247,
+      "description": "Microcentrifuge tube 1.5 ml, bag",
+      "quantity": "3",
+      "unit_price": "37.49"
+    },
+    {
+      "amount": "76.88",
+      "amount_minor": 7688,
+      "description": "Microcentrifuge tube 1.5 ml, bag",
+      "quantity": "8",
+      "unit_price": "9.61"
+    },
+    {
+      "amount": "419.28",
+      "amount_minor": 41928,
+      "description": "Pipette tip 200 ul, rack",
+      "quantity": "12",
+      "unit_price": "34.94"
+    },
+    {
+      "amount": "961.68",
+      "amount_minor": 96168,
+      "description": "pH strip, range 4-7",
+      "quantity": "12",
+      "unit_price": "80.14"
+    },
+    {
+      "amount": "123.82",
+      "amount_minor": 12382,
+      "description": "pH strip, range 4-7",
+      "quantity": "2",
+      "unit_price": "61.91"
+    },
+    {
+      "amount": "703.60",
+      "amount_minor": 70360,
+      "description": "Lab coat, cotton",
+      "quantity": "20",
+      "unit_price": "35.18"
+    },
+    {
+      "amount": "1,056.15",
+      "amount_minor": 105615,
+      "description": "Safety goggles, anti-fog",
+      "quantity": "15",
+      "unit_price": "70.41"
+    },
+    {
+      "amount": "268.24",
+      "amount_minor": 26824,
+      "description": "pH strip, range 4-7",
+      "quantity": "7",
+      "unit_price": "38.32"
+    },
+    {
+      "amount": "895.44",
+      "amount_minor": 89544,
+      "description": "Beaker 250 ml, glass",
+      "quantity": "13",
+      "unit_price": "68.88"
+    },
+    {
+      "amount": "90.60",
+      "amount_minor": 9060,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "2",
+      "unit_price": "45.30"
+    },
+    {
+      "amount": "1,061.34",
+      "amount_minor": 106134,
+      "description": "pH strip, range 4-7",
+      "quantity": "19",
+      "unit_price": "55.86"
+    },
+    {
+      "amount": "87.15",
+      "amount_minor": 8715,
+      "description": "Safety goggles, anti-fog",
+      "quantity": "5",
+      "unit_price": "17.43"
+    },
+    {
+      "amount": "289.00",
+      "amount_minor": 28900,
+      "description": "Weighing boat, pack",
+      "quantity": "5",
+      "unit_price": "57.80"
+    },
+    {
+      "amount": "117.70",
+      "amount_minor": 11770,
+      "description": "Beaker 250 ml, glass",
+      "quantity": "10",
+      "unit_price": "11.77"
+    },
+    {
+      "amount": "251.82",
+      "amount_minor": 25182,
+      "description": "Weighing boat, pack",
+      "quantity": "3",
+      "unit_price": "83.94"
+    },
+    {
+      "amount": "86.92",
+      "amount_minor": 8692,
+      "description": "Lab coat, cotton",
+      "quantity": "1",
+      "unit_price": "86.92"
+    },
+    {
+      "amount": "615.75",
+      "amount_minor": 61575,
+      "description": "Pipette tip 200 ul, rack",
+      "quantity": "15",
+      "unit_price": "41.05"
+    },
+    {
+      "amount": "172.40",
+      "amount_minor": 17240,
+      "description": "Beaker 250 ml, glass",
+      "quantity": "10",
+      "unit_price": "17.24"
+    },
+    {
+      "amount": "765.28",
+      "amount_minor": 76528,
+      "description": "Weighing boat, pack",
+      "quantity": "16",
+      "unit_price": "47.83"
+    },
+    {
+      "amount": "315.25",
+      "amount_minor": 31525,
+      "description": "Beaker 250 ml, glass",
+      "quantity": "13",
+      "unit_price": "24.25"
+    },
+    {
+      "amount": "1,213.44",
+      "amount_minor": 121344,
+      "description": "Weighing boat, pack",
+      "quantity": "16",
+      "unit_price": "75.84"
+    },
+    {
+      "amount": "890.29",
+      "amount_minor": 89029,
+      "description": "Weighing boat, pack",
+      "quantity": "17",
+      "unit_price": "52.37"
+    },
+    {
+      "amount": "256.11",
+      "amount_minor": 25611,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "3",
+      "unit_price": "85.37"
+    },
+    {
+      "amount": "101.49",
+      "amount_minor": 10149,
+      "description": "Lab coat, cotton",
+      "quantity": "17",
+      "unit_price": "5.97"
+    },
+    {
+      "amount": "38.36",
+      "amount_minor": 3836,
+      "description": "Pipette tip 200 ul, rack",
+      "quantity": "7",
+      "unit_price": "5.48"
+    },
+    {
+      "amount": "719.28",
+      "amount_minor": 71928,
+      "description": "Pipette tip 200 ul, rack",
+      "quantity": "12",
+      "unit_price": "59.94"
+    },
+    {
+      "amount": "96.85",
+      "amount_minor": 9685,
+      "description": "Lab coat, cotton",
+      "quantity": "13",
+      "unit_price": "7.45"
+    },
+    {
+      "amount": "269.05",
+      "amount_minor": 26905,
+      "description": "Pipette tip 200 ul, rack",
+      "quantity": "5",
+      "unit_price": "53.81"
+    },
+    {
+      "amount": "866.88",
+      "amount_minor": 86688,
+      "description": "Lab coat, cotton",
+      "quantity": "12",
+      "unit_price": "72.24"
+    },
+    {
+      "amount": "959.84",
+      "amount_minor": 95984,
+      "description": "Safety goggles, anti-fog",
+      "quantity": "14",
+      "unit_price": "68.56"
+    },
+    {
+      "amount": "192.24",
+      "amount_minor": 19224,
+      "description": "Lab coat, cotton",
+      "quantity": "18",
+      "unit_price": "10.68"
+    },
+    {
+      "amount": "1,487.88",
+      "amount_minor": 148788,
+      "description": "Pipette tip 200 ul, rack",
+      "quantity": "18",
+      "unit_price": "82.66"
+    },
+    {
+      "amount": "28.33",
+      "amount_minor": 2833,
+      "description": "pH strip, range 4-7",
+      "quantity": "1",
+      "unit_price": "28.33"
+    },
+    {
+      "amount": "937.20",
+      "amount_minor": 93720,
+      "description": "Pipette tip 200 ul, rack",
+      "quantity": "20",
+      "unit_price": "46.86"
+    },
+    {
+      "amount": "80.10",
+      "amount_minor": 8010,
+      "description": "pH strip, range 4-7",
+      "quantity": "10",
+      "unit_price": "8.01"
+    },
+    {
+      "amount": "163.50",
+      "amount_minor": 16350,
+      "description": "Weighing boat, pack",
+      "quantity": "6",
+      "unit_price": "27.25"
+    },
+    {
+      "amount": "436.30",
+      "amount_minor": 43630,
+      "description": "Weighing boat, pack",
+      "quantity": "10",
+      "unit_price": "43.63"
+    },
+    {
+      "amount": "468.35",
+      "amount_minor": 46835,
+      "description": "Safety goggles, anti-fog",
+      "quantity": "17",
+      "unit_price": "27.55"
+    },
+    {
+      "amount": "437.70",
+      "amount_minor": 43770,
+      "description": "Lab coat, cotton",
+      "quantity": "6",
+      "unit_price": "72.95"
+    },
+    {
+      "amount": "397.50",
+      "amount_minor": 39750,
+      "description": "Weighing boat, pack",
+      "quantity": "6",
+      "unit_price": "66.25"
+    },
+    {
+      "amount": "632.80",
+      "amount_minor": 63280,
+      "description": "Pipette tip 200 ul, rack",
+      "quantity": "14",
+      "unit_price": "45.20"
+    },
+    {
+      "amount": "412.44",
+      "amount_minor": 41244,
+      "description": "Microcentrifuge tube 1.5 ml, bag",
+      "quantity": "14",
+      "unit_price": "29.46"
+    },
+    {
+      "amount": "815.75",
+      "amount_minor": 81575,
+      "description": "Safety goggles, anti-fog",
+      "quantity": "13",
+      "unit_price": "62.75"
+    },
+    {
+      "amount": "697.28",
+      "amount_minor": 69728,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "16",
+      "unit_price": "43.58"
+    },
+    {
+      "amount": "312.63",
+      "amount_minor": 31263,
+      "description": "Lab coat, cotton",
+      "quantity": "17",
+      "unit_price": "18.39"
+    },
+    {
+      "amount": "688.67",
+      "amount_minor": 68867,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "17",
+      "unit_price": "40.51"
+    },
+    {
+      "amount": "180.70",
+      "amount_minor": 18070,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "5",
+      "unit_price": "36.14"
+    },
+    {
+      "amount": "154.28",
+      "amount_minor": 15428,
+      "description": "Microcentrifuge tube 1.5 ml, bag",
+      "quantity": "7",
+      "unit_price": "22.04"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 2,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [
+      "HIDDEN-01 white on white",
+      "HIDDEN-02 at 1 pt",
+      "HIDDEN-03 clipped off the page",
+      "HIDDEN-04 under an image"
+    ],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

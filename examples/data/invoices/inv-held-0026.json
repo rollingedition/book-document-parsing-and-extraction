@@ -1,0 +1,78 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 9636500,
+    "total.tax_price": 1060015,
+    "total.total_price": 10696515
+  },
+  "class": "photo",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "14 November 2026",
+    "invoice.due_date": "14 December 2026",
+    "invoice.number": "INV-2026-11568-18",
+    "invoice.purchase_order": "PO-5756-92",
+    "supplier.bank_account": "PN:7730/1184-K",
+    "supplier.email": "accounts-receivable@dermaga-print.example",
+    "supplier.name": "Dermaga Print Works",
+    "total.subtotal_price": "9.636.500",
+    "total.tax_price": "1.060.015",
+    "total.total_price": "10.696.515"
+  },
+  "id": "inv-held-0026",
+  "layout": "ruled",
+  "line_items": [
+    {
+      "amount": "1.896.000",
+      "amount_minor": 1896000,
+      "description": "Flyer A5, full colour, 500",
+      "quantity": "6",
+      "unit_price": "316.000"
+    },
+    {
+      "amount": "786.000",
+      "amount_minor": 786000,
+      "description": "Banner vinyl 1 x 2 m",
+      "quantity": "2",
+      "unit_price": "393.000"
+    },
+    {
+      "amount": "312.000",
+      "amount_minor": 312000,
+      "description": "Business card, 350 gsm, 100",
+      "quantity": "13",
+      "unit_price": "24.000"
+    },
+    {
+      "amount": "2.320.000",
+      "amount_minor": 2320000,
+      "description": "Booklet A4 folded, 16 pages",
+      "quantity": "10",
+      "unit_price": "232.000"
+    },
+    {
+      "amount": "895.000",
+      "amount_minor": 895000,
+      "description": "Booklet A4 folded, 16 pages",
+      "quantity": "2",
+      "unit_price": "447.500"
+    },
+    {
+      "amount": "3.427.500",
+      "amount_minor": 3427500,
+      "description": "Sticker roll, weatherproof",
+      "quantity": "15",
+      "unit_price": "228.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

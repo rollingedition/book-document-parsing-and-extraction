@@ -1,0 +1,77 @@
+pages: 244
+queries judged: 133
+queries left out, no judgment: 33
+units, element: 1528
+pages covered, element: 225
+units, section: 378
+pages covered, section: 239
+units, table: 54
+pages covered, table: 52
+units, hybrid: 736
+pages covered, hybrid: 213
+pages covered, page Markdown: 244
+encoder document length: 4096
+longest encoder tokens, element: 871
+longest encoder tokens, section: 1718
+longest encoder tokens, table: 1691
+longest encoder tokens, hybrid: 487
+units over encoder length: 0
+recall@5, page Markdown, mean over 133 queries: 0.642
+nDCG@10, page Markdown, mean over 133 queries: 0.643
+recall@5, element, mean over 133 queries: 0.585
+nDCG@10, element, mean over 133 queries: 0.600
+recall@5, section, mean over 133 queries: 0.615
+nDCG@10, section, mean over 133 queries: 0.651
+recall@5, table, mean over 133 queries: 0.145
+nDCG@10, table, mean over 133 queries: 0.169
+recall@5, hybrid, mean over 133 queries: 0.624
+nDCG@10, hybrid, mean over 133 queries: 0.645
+recall@5 gap, element, minus page Markdown: -0.057
+recall@5 gap, element, 95% interval low: -0.106
+recall@5 gap, element, 95% interval high: -0.010
+recall@5 gap, element: established
+recall@5 gap, section, minus page Markdown: -0.028
+recall@5 gap, section, 95% interval low: -0.058
+recall@5 gap, section, 95% interval high: -0.001
+recall@5 gap, section: established
+recall@5 gap, table, minus page Markdown: -0.498
+recall@5 gap, table, 95% interval low: -0.569
+recall@5 gap, table, 95% interval high: -0.427
+recall@5 gap, table: established
+recall@5 gap, hybrid, minus page Markdown: -0.019
+recall@5 gap, hybrid, 95% interval low: -0.057
+recall@5 gap, hybrid, 95% interval high: 0.015
+recall@5 gap, hybrid: not established
+nDCG@10 gap, element, minus page Markdown: -0.043
+nDCG@10 gap, element, 95% interval low: -0.088
+nDCG@10 gap, element, 95% interval high: 0.000
+nDCG@10 gap, element: not established
+nDCG@10 gap, section, minus page Markdown: 0.008
+nDCG@10 gap, section, 95% interval low: -0.016
+nDCG@10 gap, section, 95% interval high: 0.034
+nDCG@10 gap, section: not established
+nDCG@10 gap, table, minus page Markdown: -0.474
+nDCG@10 gap, table, 95% interval low: -0.534
+nDCG@10 gap, table, 95% interval high: -0.409
+nDCG@10 gap, table: established
+nDCG@10 gap, hybrid, minus page Markdown: 0.002
+nDCG@10 gap, hybrid, 95% interval low: -0.030
+nDCG@10 gap, hybrid, 95% interval high: 0.032
+nDCG@10 gap, hybrid: not established
+bootstrap seed: 0
+curve, page Markdown, k 1: 0.295
+curve, page Markdown, k 5: 0.642
+curve, page Markdown, k 10: 0.751
+curve, element, k 1: 0.281
+curve, element, k 5: 0.585
+curve, element, k 10: 0.703
+curve, section, k 1: 0.336
+curve, section, k 5: 0.615
+curve, section, k 10: 0.737
+curve, table, k 1: 0.112
+curve, table, k 5: 0.145
+curve, table, k 10: 0.172
+curve, hybrid, k 1: 0.318
+curve, hybrid, k 5: 0.624
+curve, hybrid, k 10: 0.732
+figure: figures/recall-at-k-by-unit.svg

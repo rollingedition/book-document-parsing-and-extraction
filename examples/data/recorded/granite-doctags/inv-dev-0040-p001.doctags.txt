@@ -1,0 +1,10 @@
+<doctag><page_header><loc_40><loc_24><loc_263><loc_30>Quillon Cleaning Services, invoice INV-2026-01135-20 (continued)</page_header>
+<otsl><loc_39><loc_40><loc_460><loc_107><ched>Description<ched>Qty<ched>Unit price<ched>Amount<nl><fcel>Mop head, replacement<fcel>4<fcel>433.000<fcel>1.732.000<nl><fcel>Bin liner 120 l, roll<fcel>9<fcel>316.000<fcel>2.844.000<nl><fcel>Floor cleaner 5 l<fcel>11<fcel>128.000<fcel>1.408.000<nl><fcel>Hand dryer filter<fcel>7<fcel>449.500<fcel>3.146.500<nl><fcel>Glass cleaner 750 ml<fcel>16<fcel>159.500<fcel>2.552.000<nl><fcel>Disinfectant spray 400 ml<fcel>1<fcel>213.500<fcel>213.500<nl><fcel>Cleaning trolley hire, day<fcel>16<fcel>425.000<fcel>6.800.000<nl><ecel><fcel>Subtotal<fcel>113.970.000<fcel>113.970.000<nl></otsl>
+<text><loc_317><loc_117><loc_345><loc_123>Subtotal</text>
+<text><loc_317><loc_125><loc_329><loc_131>Tax</text>
+<text><loc_317><loc_134><loc_358><loc_141>Total due</text>
+<text><loc_408><loc_117><loc_460><loc_123>113.970.000</text>
+<text><loc_408><loc_125><loc_460><loc_131>12.536.700</text>
+<text><loc_408><loc_134><loc_460><loc_141>126.506.700</text>
+<page_footer><loc_230><loc_472><loc_270><loc_478>Page 2 of 2</page_footer>
+</doctag>

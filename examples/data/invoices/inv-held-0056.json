@@ -1,0 +1,337 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 2191596,
+    "total.tax_price": 175328,
+    "total.total_price": 2366924
+  },
+  "class": "scanned",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "08 April 2026",
+    "invoice.due_date": "08 May 2026",
+    "invoice.number": "INV-2026-04666-12",
+    "invoice.purchase_order": "PO-8080-25",
+    "supplier.bank_account": "LB_0717-3345/RT",
+    "supplier.email": "accounts-receivable@tanjung-lab.example",
+    "supplier.name": "Tanjung Lab Equipment",
+    "total.subtotal_price": "21,915.96",
+    "total.tax_price": "1,753.28",
+    "total.total_price": "23,669.24"
+  },
+  "id": "inv-held-0056",
+  "layout": "ruled",
+  "line_items": [
+    {
+      "amount": "1,084.52",
+      "amount_minor": 108452,
+      "description": "Beaker 250 ml, glass",
+      "quantity": "19",
+      "unit_price": "57.08"
+    },
+    {
+      "amount": "1,335.40",
+      "amount_minor": 133540,
+      "description": "Weighing boat, pack",
+      "quantity": "20",
+      "unit_price": "66.77"
+    },
+    {
+      "amount": "428.46",
+      "amount_minor": 42846,
+      "description": "Microcentrifuge tube 1.5 ml, bag",
+      "quantity": "6",
+      "unit_price": "71.41"
+    },
+    {
+      "amount": "669.44",
+      "amount_minor": 66944,
+      "description": "Safety goggles, anti-fog",
+      "quantity": "16",
+      "unit_price": "41.84"
+    },
+    {
+      "amount": "280.45",
+      "amount_minor": 28045,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "5",
+      "unit_price": "56.09"
+    },
+    {
+      "amount": "255.40",
+      "amount_minor": 25540,
+      "description": "Beaker 250 ml, glass",
+      "quantity": "4",
+      "unit_price": "63.85"
+    },
+    {
+      "amount": "1,074.06",
+      "amount_minor": 107406,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "18",
+      "unit_price": "59.67"
+    },
+    {
+      "amount": "486.40",
+      "amount_minor": 48640,
+      "description": "Safety goggles, anti-fog",
+      "quantity": "16",
+      "unit_price": "30.40"
+    },
+    {
+      "amount": "557.55",
+      "amount_minor": 55755,
+      "description": "Safety goggles, anti-fog",
+      "quantity": "15",
+      "unit_price": "37.17"
+    },
+    {
+      "amount": "849.24",
+      "amount_minor": 84924,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "12",
+      "unit_price": "70.77"
+    },
+    {
+      "amount": "390.84",
+      "amount_minor": 39084,
+      "description": "Weighing boat, pack",
+      "quantity": "6",
+      "unit_price": "65.14"
+    },
+    {
+      "amount": "193.60",
+      "amount_minor": 19360,
+      "description": "pH strip, range 4-7",
+      "quantity": "20",
+      "unit_price": "9.68"
+    },
+    {
+      "amount": "501.84",
+      "amount_minor": 50184,
+      "description": "Safety goggles, anti-fog",
+      "quantity": "12",
+      "unit_price": "41.82"
+    },
+    {
+      "amount": "1,163.00",
+      "amount_minor": 116300,
+      "description": "Pipette tip 200 ul, rack",
+      "quantity": "20",
+      "unit_price": "58.15"
+    },
+    {
+      "amount": "384.30",
+      "amount_minor": 38430,
+      "description": "Lab coat, cotton",
+      "quantity": "14",
+      "unit_price": "27.45"
+    },
+    {
+      "amount": "341.64",
+      "amount_minor": 34164,
+      "description": "Lab coat, cotton",
+      "quantity": "18",
+      "unit_price": "18.98"
+    },
+    {
+      "amount": "1,087.80",
+      "amount_minor": 108780,
+      "description": "Lab coat, cotton",
+      "quantity": "20",
+      "unit_price": "54.39"
+    },
+    {
+      "amount": "46.50",
+      "amount_minor": 4650,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "1",
+      "unit_price": "46.50"
+    },
+    {
+      "amount": "291.76",
+      "amount_minor": 29176,
+      "description": "Pipette tip 200 ul, rack",
+      "quantity": "4",
+      "unit_price": "72.94"
+    },
+    {
+      "amount": "940.88",
+      "amount_minor": 94088,
+      "description": "Microcentrifuge tube 1.5 ml, bag",
+      "quantity": "19",
+      "unit_price": "49.52"
+    },
+    {
+      "amount": "90.93",
+      "amount_minor": 9093,
+      "description": "Weighing boat, pack",
+      "quantity": "7",
+      "unit_price": "12.99"
+    },
+    {
+      "amount": "252.56",
+      "amount_minor": 25256,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "8",
+      "unit_price": "31.57"
+    },
+    {
+      "amount": "35.53",
+      "amount_minor": 3553,
+      "description": "Pipette tip 200 ul, rack",
+      "quantity": "19",
+      "unit_price": "1.87"
+    },
+    {
+      "amount": "1,437.80",
+      "amount_minor": 143780,
+      "description": "Beaker 250 ml, glass",
+      "quantity": "20",
+      "unit_price": "71.89"
+    },
+    {
+      "amount": "1,483.74",
+      "amount_minor": 148374,
+      "description": "Safety goggles, anti-fog",
+      "quantity": "18",
+      "unit_price": "82.43"
+    },
+    {
+      "amount": "197.55",
+      "amount_minor": 19755,
+      "description": "Lab coat, cotton",
+      "quantity": "5",
+      "unit_price": "39.51"
+    },
+    {
+      "amount": "1,460.16",
+      "amount_minor": 146016,
+      "description": "Safety goggles, anti-fog",
+      "quantity": "18",
+      "unit_price": "81.12"
+    },
+    {
+      "amount": "792.81",
+      "amount_minor": 79281,
+      "description": "Safety goggles, anti-fog",
+      "quantity": "9",
+      "unit_price": "88.09"
+    },
+    {
+      "amount": "15.69",
+      "amount_minor": 1569,
+      "description": "Pipette tip 200 ul, rack",
+      "quantity": "3",
+      "unit_price": "5.23"
+    },
+    {
+      "amount": "571.67",
+      "amount_minor": 57167,
+      "description": "Microcentrifuge tube 1.5 ml, bag",
+      "quantity": "11",
+      "unit_price": "51.97"
+    },
+    {
+      "amount": "88.10",
+      "amount_minor": 8810,
+      "description": "Beaker 250 ml, glass",
+      "quantity": "2",
+      "unit_price": "44.05"
+    },
+    {
+      "amount": "82.10",
+      "amount_minor": 8210,
+      "description": "pH strip, range 4-7",
+      "quantity": "10",
+      "unit_price": "8.21"
+    },
+    {
+      "amount": "342.80",
+      "amount_minor": 34280,
+      "description": "Safety goggles, anti-fog",
+      "quantity": "5",
+      "unit_price": "68.56"
+    },
+    {
+      "amount": "76.80",
+      "amount_minor": 7680,
+      "description": "Lab coat, cotton",
+      "quantity": "15",
+      "unit_price": "5.12"
+    },
+    {
+      "amount": "534.38",
+      "amount_minor": 53438,
+      "description": "Microcentrifuge tube 1.5 ml, bag",
+      "quantity": "11",
+      "unit_price": "48.58"
+    },
+    {
+      "amount": "344.35",
+      "amount_minor": 34435,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "5",
+      "unit_price": "68.87"
+    },
+    {
+      "amount": "460.80",
+      "amount_minor": 46080,
+      "description": "Safety goggles, anti-fog",
+      "quantity": "20",
+      "unit_price": "23.04"
+    },
+    {
+      "amount": "41.34",
+      "amount_minor": 4134,
+      "description": "Lab coat, cotton",
+      "quantity": "13",
+      "unit_price": "3.18"
+    },
+    {
+      "amount": "98.61",
+      "amount_minor": 9861,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "19",
+      "unit_price": "5.19"
+    },
+    {
+      "amount": "163.80",
+      "amount_minor": 16380,
+      "description": "Weighing boat, pack",
+      "quantity": "9",
+      "unit_price": "18.20"
+    },
+    {
+      "amount": "130.50",
+      "amount_minor": 13050,
+      "description": "Safety goggles, anti-fog",
+      "quantity": "15",
+      "unit_price": "8.70"
+    },
+    {
+      "amount": "233.42",
+      "amount_minor": 23342,
+      "description": "Pipette tip 200 ul, rack",
+      "quantity": "11",
+      "unit_price": "21.22"
+    },
+    {
+      "amount": "617.44",
+      "amount_minor": 61744,
+      "description": "Safety goggles, anti-fog",
+      "quantity": "8",
+      "unit_price": "77.18"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 2,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

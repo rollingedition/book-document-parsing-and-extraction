@@ -1,0 +1,78 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 15771500,
+    "total.tax_price": 1734865,
+    "total.total_price": 17506365
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "13.04.2026",
+    "invoice.due_date": "28.05.2026",
+    "invoice.number": "INV-2026-04428-91",
+    "invoice.purchase_order": "PO-3125-19",
+    "supplier.bank_account": "ZX/4417-0088-Q",
+    "supplier.email": "accounts-receivable@kertas-mitra.example",
+    "supplier.name": "Kertas Mitra Stationery",
+    "total.subtotal_price": "15.771.500",
+    "total.tax_price": "1.734.865",
+    "total.total_price": "17.506.365"
+  },
+  "id": "inv-drift-0019",
+  "layout": "drift",
+  "line_items": [
+    {
+      "amount": "1.402.500",
+      "amount_minor": 1402500,
+      "description": "Staples 26/6, box",
+      "quantity": "17",
+      "unit_price": "82.500"
+    },
+    {
+      "amount": "3.655.000",
+      "amount_minor": 3655000,
+      "description": "Spiral notebook A5",
+      "quantity": "17",
+      "unit_price": "215.000"
+    },
+    {
+      "amount": "4.340.000",
+      "amount_minor": 4340000,
+      "description": "Manila folder, pack of 50",
+      "quantity": "20",
+      "unit_price": "217.000"
+    },
+    {
+      "amount": "3.712.000",
+      "amount_minor": 3712000,
+      "description": "Spiral notebook A5",
+      "quantity": "16",
+      "unit_price": "232.000"
+    },
+    {
+      "amount": "122.000",
+      "amount_minor": 122000,
+      "description": "Correction tape 5 mm",
+      "quantity": "4",
+      "unit_price": "30.500"
+    },
+    {
+      "amount": "2.540.000",
+      "amount_minor": 2540000,
+      "description": "Manila folder, pack of 50",
+      "quantity": "10",
+      "unit_price": "254.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "drift"
+}

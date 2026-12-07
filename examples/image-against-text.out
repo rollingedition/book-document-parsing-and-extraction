@@ -1,0 +1,37 @@
+queries judged: 133
+storage, page images, MB: 42.7
+storage, Markdown, MB: 24.1
+recall@5, images, mean: 0.671
+recall@5, Markdown, mean: 0.642
+nDCG@10, images, mean: 0.683
+nDCG@10, Markdown, mean: 0.643
+bootstrap seed: 0
+recall@5 gap, images minus Markdown: 0.029
+recall@5 gap, 95% interval low: -0.001
+recall@5 gap, 95% interval high: 0.062
+recall@5 gap, interval excludes zero: False
+nDCG@10 gap, images minus Markdown: 0.041
+nDCG@10 gap, 95% interval low: 0.009
+nDCG@10 gap, 95% interval high: 0.074
+nDCG@10 gap, interval includes zero: False
+queries where images score higher, nDCG@10: 44
+queries where Markdown scores higher, nDCG@10: 30
+queries tied on nDCG@10: 59
+queries, generated queries: 72
+nDCG@10 gap, generated queries, images minus Markdown: 0.07
+nDCG@10 gap, generated queries, 95% interval low: 0.02
+nDCG@10 gap, generated queries, 95% interval high: 0.123
+queries, people-written queries: 61
+nDCG@10 gap, people-written queries, images minus Markdown: 0.005
+nDCG@10 gap, people-written queries, 95% interval low: -0.029
+nDCG@10 gap, people-written queries, 95% interval high: 0.036
+queries, report pages: 82
+nDCG@10 gap, report pages, images minus Markdown: 0.016
+nDCG@10 gap, report pages, 95% interval low: -0.02
+nDCG@10 gap, report pages, 95% interval high: 0.048
+queries, deck pages: 51
+nDCG@10 gap, deck pages, images minus Markdown: 0.081
+nDCG@10 gap, deck pages, 95% interval low: 0.025
+nDCG@10 gap, deck pages, 95% interval high: 0.142
+queries with more than five relevant pages: 14
+recall@5 ceiling, those queries, mean: 0.67

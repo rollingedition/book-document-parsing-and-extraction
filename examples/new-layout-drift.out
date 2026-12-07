@@ -1,0 +1,22 @@
+dev, born-digital invoices: 20
+dev, born-digital valid replies: 14
+dev, born-digital invalid replies: 6
+dev, born-digital invoices with at least one failed check: 0
+dev, born-digital failed-check rate, over valid replies: 0.0
+dev, born-digital valid replies with a failed sum rule: 0
+dev, born-digital valid replies with an amount not on the page: 0
+dev, born-digital wrong fields on valid replies: buyer_name 1, currency 2, supplier_name 2
+dev, born-digital field accuracy (mean over documents): 0.681
+dev, born-digital field accuracy, 95% interval low: 0.485
+dev, born-digital field accuracy, 95% interval high: 0.873
+drift invoices: 20
+drift valid replies: 20
+drift invalid replies: 0
+drift invoices with at least one failed check: 0
+drift failed-check rate, over valid replies: 0.0
+drift valid replies with a failed sum rule: 0
+drift valid replies with an amount not on the page: 0
+drift wrong fields on valid replies: buyer_name 3
+drift field accuracy (mean over documents): 0.988
+drift field accuracy, 95% interval low: 0.977
+drift field accuracy, 95% interval high: 1.0

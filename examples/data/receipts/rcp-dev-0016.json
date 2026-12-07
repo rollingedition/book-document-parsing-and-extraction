@@ -1,0 +1,235 @@
+{
+  "gt_parse": {
+    "menu": {
+      "cnt": "1",
+      "nm": "TT",
+      "price": "20,000",
+      "unitprice": "20,000"
+    },
+    "total": {
+      "cashprice": "100,000",
+      "changeprice": "80,000",
+      "total_price": "20,000"
+    }
+  },
+  "id": "rcp-dev-0016",
+  "image": {
+    "file": "rcp-dev-0016.jpg",
+    "size": [
+      540,
+      960
+    ],
+    "source_size": [
+      2376,
+      4224
+    ]
+  },
+  "source": {
+    "dataset": "naver-clova-ix/cord-v2",
+    "revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+    "row": 16,
+    "split": "validation"
+  },
+  "split": "dev",
+  "valid_line": [
+    {
+      "category": "menu.cnt",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 880,
+            "x2": 915,
+            "x3": 916,
+            "x4": 880,
+            "y1": 2446,
+            "y2": 2446,
+            "y3": 2511,
+            "y4": 2511
+          },
+          "row_id": 1859828,
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "category": "menu.unitprice",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 1248,
+            "x2": 1496,
+            "x3": 1502,
+            "x4": 1249,
+            "y1": 2429,
+            "y2": 2428,
+            "y3": 2501,
+            "y4": 2508
+          },
+          "row_id": 1859828,
+          "text": "20,000"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 1372,
+            "x2": 1619,
+            "x3": 1619,
+            "x4": 1368,
+            "y1": 2499,
+            "y2": 2499,
+            "y3": 2569,
+            "y4": 2579
+          },
+          "row_id": 1859829,
+          "text": "20,000"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 616,
+            "x2": 708,
+            "x3": 708,
+            "x4": 616,
+            "y1": 2525,
+            "y2": 2525,
+            "y3": 2596,
+            "y4": 2596
+          },
+          "row_id": 1859829,
+          "text": "TT"
+        }
+      ]
+    },
+    {
+      "category": "total.total_price",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 614,
+            "x2": 839,
+            "x3": 841,
+            "x4": 616,
+            "y1": 2602,
+            "y2": 2594,
+            "y3": 2665,
+            "y4": 2673
+          },
+          "row_id": 1859830,
+          "text": "TOTAL"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 1171,
+            "x2": 1601,
+            "x3": 1602,
+            "x4": 1163,
+            "y1": 2585,
+            "y2": 2571,
+            "y3": 2639,
+            "y4": 2661
+          },
+          "row_id": 1859830,
+          "text": "20,000"
+        }
+      ]
+    },
+    {
+      "category": "total.cashprice",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 614,
+            "x2": 795,
+            "x3": 798,
+            "x4": 616,
+            "y1": 2675,
+            "y2": 2669,
+            "y3": 2739,
+            "y4": 2745
+          },
+          "row_id": 1859831,
+          "text": "CASH"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 1335,
+            "x2": 1618,
+            "x3": 1621,
+            "x4": 1338,
+            "y1": 2649,
+            "y2": 2639,
+            "y3": 2708,
+            "y4": 2719
+          },
+          "row_id": 1859831,
+          "text": "100,000"
+        }
+      ]
+    },
+    {
+      "category": "total.changeprice",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 614,
+            "x2": 879,
+            "x3": 881,
+            "x4": 616,
+            "y1": 2744,
+            "y2": 2737,
+            "y3": 2806,
+            "y4": 2813
+          },
+          "row_id": 1859832,
+          "text": "CHANGE"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 1372,
+            "x2": 1614,
+            "x3": 1614,
+            "x4": 1369,
+            "y1": 2714,
+            "y2": 2714,
+            "y3": 2780,
+            "y4": 2789
+          },
+          "row_id": 1859832,
+          "text": "80,000"
+        }
+      ]
+    }
+  ]
+}

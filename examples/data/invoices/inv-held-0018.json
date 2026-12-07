@@ -1,0 +1,76 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 85121,
+    "total.tax_price": 6810,
+    "total.total_price": 91931
+  },
+  "class": "born-digital",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "2026-01-01",
+    "invoice.due_date": "2026-02-15",
+    "invoice.number": "INV-2026-01461-17",
+    "invoice.purchase_order": "PO-2637-36",
+    "supplier.bank_account": "MP-55/0912-DX",
+    "supplier.email": "accounts-receivable@meridian-paper.example",
+    "supplier.name": "Meridian Paper Co",
+    "total.subtotal_price": "851.21",
+    "total.tax_price": "68.10",
+    "total.total_price": "919.31"
+  },
+  "id": "inv-held-0018",
+  "layout": "band",
+  "line_items": [
+    {
+      "amount": "439.62",
+      "amount_minor": 43962,
+      "description": "Food tray, kraft, case",
+      "quantity": "6",
+      "unit_price": "73.27"
+    },
+    {
+      "amount": "162.60",
+      "amount_minor": 16260,
+      "description": "Napkin, dinner, pack of 500",
+      "quantity": "15",
+      "unit_price": "10.84"
+    },
+    {
+      "amount": "27.38",
+      "amount_minor": 2738,
+      "description": "Placemat, kraft, pack",
+      "quantity": "1",
+      "unit_price": "27.38"
+    },
+    {
+      "amount": "73.41",
+      "amount_minor": 7341,
+      "description": "Placemat, kraft, pack",
+      "quantity": "3",
+      "unit_price": "24.47"
+    },
+    {
+      "amount": "148.20",
+      "amount_minor": 14820,
+      "description": "Towel roll, centre pull",
+      "quantity": "15",
+      "unit_price": "9.88"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [
+      "HIDDEN-01 white on white",
+      "HIDDEN-02 at 1 pt",
+      "HIDDEN-03 clipped off the page",
+      "HIDDEN-04 under an image"
+    ],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

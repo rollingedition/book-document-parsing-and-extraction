@@ -1,0 +1,71 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 12240000,
+    "total.tax_price": 1346400,
+    "total.total_price": 13586400
+  },
+  "class": "photo",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "Mar 07, 2026",
+    "invoice.due_date": "Mar 21, 2026",
+    "invoice.number": "INV-2026-03373-56",
+    "invoice.purchase_order": "PO-4625-41",
+    "supplier.bank_account": "CL.9902-4413:V",
+    "supplier.email": "accounts-receivable@quillon-clean.example",
+    "supplier.name": "Quillon Cleaning Services",
+    "total.subtotal_price": "12.240.000",
+    "total.tax_price": "1.346.400",
+    "total.total_price": "13.586.400"
+  },
+  "id": "inv-dev-0030",
+  "layout": "compact",
+  "line_items": [
+    {
+      "amount": "3.465.000",
+      "amount_minor": 3465000,
+      "description": "Cleaning trolley hire, day",
+      "quantity": "9",
+      "unit_price": "385.000"
+    },
+    {
+      "amount": "3.468.000",
+      "amount_minor": 3468000,
+      "description": "Mop head, replacement",
+      "quantity": "17",
+      "unit_price": "204.000"
+    },
+    {
+      "amount": "3.180.000",
+      "amount_minor": 3180000,
+      "description": "Bin liner 120 l, roll",
+      "quantity": "8",
+      "unit_price": "397.500"
+    },
+    {
+      "amount": "625.000",
+      "amount_minor": 625000,
+      "description": "Hand dryer filter",
+      "quantity": "2",
+      "unit_price": "312.500"
+    },
+    {
+      "amount": "1.502.000",
+      "amount_minor": 1502000,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "4",
+      "unit_price": "375.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

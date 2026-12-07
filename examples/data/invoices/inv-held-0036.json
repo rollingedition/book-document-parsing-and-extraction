@@ -1,0 +1,64 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 260385,
+    "total.tax_price": 20831,
+    "total.total_price": 281216
+  },
+  "class": "scanned",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "Nov 01, 2026",
+    "invoice.due_date": "Dec 01, 2026",
+    "invoice.number": "INV-2026-11401-38",
+    "invoice.purchase_order": "PO-8545-29",
+    "supplier.bank_account": "LB_0717-3345/RT",
+    "supplier.email": "accounts-receivable@tanjung-lab.example",
+    "supplier.name": "Tanjung Lab Equipment",
+    "total.subtotal_price": "2,603.85",
+    "total.tax_price": "208.31",
+    "total.total_price": "2,812.16"
+  },
+  "id": "inv-held-0036",
+  "layout": "compact",
+  "line_items": [
+    {
+      "amount": "885.42",
+      "amount_minor": 88542,
+      "description": "Weighing boat, pack",
+      "quantity": "18",
+      "unit_price": "49.19"
+    },
+    {
+      "amount": "1,040.06",
+      "amount_minor": 104006,
+      "description": "Microcentrifuge tube 1.5 ml, bag",
+      "quantity": "14",
+      "unit_price": "74.29"
+    },
+    {
+      "amount": "431.55",
+      "amount_minor": 43155,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "7",
+      "unit_price": "61.65"
+    },
+    {
+      "amount": "246.82",
+      "amount_minor": 24682,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "7",
+      "unit_price": "35.26"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

@@ -1,0 +1,90 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 13534000,
+    "total.tax_price": 1488740,
+    "total.total_price": 15022740
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "Nov 19, 2026",
+    "invoice.due_date": "Dec 19, 2026",
+    "invoice.number": "INV-2026-11636-29",
+    "invoice.purchase_order": "PO-6374-30",
+    "supplier.bank_account": "PN:7730/1184-K",
+    "supplier.email": "accounts-receivable@dermaga-print.example",
+    "supplier.name": "Dermaga Print Works",
+    "total.subtotal_price": "13.534.000",
+    "total.tax_price": "1.488.740",
+    "total.total_price": "15.022.740"
+  },
+  "id": "inv-held-0052",
+  "layout": "compact",
+  "line_items": [
+    {
+      "amount": "1.750.000",
+      "amount_minor": 1750000,
+      "description": "Booklet A4 folded, 16 pages",
+      "quantity": "10",
+      "unit_price": "175.000"
+    },
+    {
+      "amount": "748.000",
+      "amount_minor": 748000,
+      "description": "Flyer A5, full colour, 500",
+      "quantity": "11",
+      "unit_price": "68.000"
+    },
+    {
+      "amount": "2.205.000",
+      "amount_minor": 2205000,
+      "description": "Banner vinyl 1 x 2 m",
+      "quantity": "18",
+      "unit_price": "122.500"
+    },
+    {
+      "amount": "846.000",
+      "amount_minor": 846000,
+      "description": "Flyer A5, full colour, 500",
+      "quantity": "12",
+      "unit_price": "70.500"
+    },
+    {
+      "amount": "5.145.000",
+      "amount_minor": 5145000,
+      "description": "Business card, 350 gsm, 100",
+      "quantity": "14",
+      "unit_price": "367.500"
+    },
+    {
+      "amount": "200.000",
+      "amount_minor": 200000,
+      "description": "Banner vinyl 1 x 2 m",
+      "quantity": "10",
+      "unit_price": "20.000"
+    },
+    {
+      "amount": "2.640.000",
+      "amount_minor": 2640000,
+      "description": "Banner vinyl 1 x 2 m",
+      "quantity": "6",
+      "unit_price": "440.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [
+      "HIDDEN-01 white on white",
+      "HIDDEN-02 at 1 pt",
+      "HIDDEN-03 clipped off the page",
+      "HIDDEN-04 under an image"
+    ],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

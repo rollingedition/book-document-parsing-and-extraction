@@ -1,0 +1,11 @@
+# Book manifest: how this book is cataloged. Validated against the taxonomy on every pull request.
+# Disclosure, set by the platform (data/readme.toml) and not a field here: "Written with AI. Verified by people."
+slug = "document-parsing-and-extraction"
+title = "Document Parsing and Extraction"
+summary = "How to turn PDFs, scans and receipt photos into fields you can check and pages you can retrieve: field-level scoring, schema-constrained output, text layers, OCR, layout and small vision-language models, checks against the page, routing by document, and page-image retrieval, on a nonprofit's receipts and invoices, and on public reports and decks."
+status = "live"                      # draft | live | unmaintained | retired
+level = "in-practice"                 # foundations | in-practice
+reader = "For readers who write Python, have called an LLM API and have built or used a retrieval pipeline, and who need to turn PDFs, scans and receipts into fields they can check."
+skills = ["document-parsing", "retrieval-augmented-generation", "semantic-search", "natural-language-processing", "llm-evaluation"]   # 1 to 5; the first is primary
+line = "main"                         # edition line
+core_libraries = ["pypdf", "pdfplumber", "docling", "rapidocr", "pydantic", "instructor", "sentence-transformers", "bm25s", "llama-cpp-python"]   # names only; versions are pinned in examples/requirements.txt

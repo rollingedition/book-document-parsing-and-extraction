@@ -1,0 +1,20 @@
+scans in the sweep: 10
+RapidOCR, 320 px, line-matched CER: 20.6%
+RapidOCR, 320 px, reference lines with no OCR box: 6
+RapidOCR, 480 px, line-matched CER: 10.0%
+RapidOCR, 480 px, reference lines with no OCR box: 1
+RapidOCR, 640 px, line-matched CER: 9.4%
+RapidOCR, 640 px, reference lines with no OCR box: 0
+RapidOCR, own size, line-matched CER: 10.0%
+RapidOCR, own size, reference lines with no OCR box: 0
+RapidOCR, reference characters (the same at every size): 850
+Tesseract, 320 px, line-matched CER: 98.2%
+Tesseract, 320 px, reference lines with no OCR box: 54
+Tesseract, 480 px, line-matched CER: 84.5%
+Tesseract, 480 px, reference lines with no OCR box: 38
+Tesseract, 640 px, line-matched CER: 80.4%
+Tesseract, 640 px, reference lines with no OCR box: 18
+Tesseract, own size, line-matched CER: 82.6%
+Tesseract, own size, reference lines with no OCR box: 19
+Tesseract, reference characters (the same at every size): 850
+figure: figures/cer-by-resolution.svg

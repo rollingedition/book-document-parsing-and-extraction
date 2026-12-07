@@ -1,0 +1,43 @@
+machine: 4 vCPUs, 4 threads
+seconds count model calls only; reading the file (OCR, Docling) is not in the timing pass
+chapter-1-4b, receipt, documents timed: 40
+chapter-1-4b, receipt, median seconds per page: 22.33
+chapter-1-4b, receipt, median prompt tokens per page: 406.5
+chapter-1-4b, receipt, median completion tokens per page: 127.5
+chapter-1-4b, born-digital, documents timed: 20
+chapter-1-4b, born-digital, median seconds per page: 90.08
+chapter-1-4b, born-digital, median prompt tokens per page: 780.0
+chapter-1-4b, born-digital, median completion tokens per page: 451.0
+chapter-1-4b, scan, documents timed: 40
+chapter-1-4b, scan, median seconds per page: 93.72
+chapter-1-4b, scan, median prompt tokens per page: 750.0
+chapter-1-4b, scan, median completion tokens per page: 453.5
+chapter-1-06b, receipt, documents timed: 39
+chapter-1-06b, receipt, median seconds per page: 10.63
+chapter-1-06b, receipt, median prompt tokens per page: 411.0
+chapter-1-06b, receipt, median completion tokens per page: 144.0
+chapter-1-06b, born-digital, documents timed: 20
+chapter-1-06b, born-digital, median seconds per page: 45.25
+chapter-1-06b, born-digital, median prompt tokens per page: 784.0
+chapter-1-06b, born-digital, median completion tokens per page: 493.3
+chapter-1-06b, scan, documents timed: 40
+chapter-1-06b, scan, median seconds per page: 38.17
+chapter-1-06b, scan, median prompt tokens per page: 754.0
+chapter-1-06b, scan, median completion tokens per page: 413.0
+docling-4b, born-digital, documents timed: 20
+docling-4b, born-digital, median seconds per page: 95.18
+docling-4b, born-digital, median prompt tokens per page: 814.0
+docling-4b, born-digital, median completion tokens per page: 456.5
+docling-4b, scan, documents timed: 40
+docling-4b, scan, median seconds per page: 97.66
+docling-4b, scan, median prompt tokens per page: 833.5
+docling-4b, scan, median completion tokens per page: 455.5
+vlm-2b, receipt, documents timed: 39
+vlm-2b, receipt, median seconds per page: 45.92
+vlm-2b, receipt, median prompt tokens per page: 393.0
+vlm-2b, receipt, median completion tokens per page: 133.0
+vlm-2b, receipt, median image tokens per page: 510.0
+router, receipt, route vlm-2b, median seconds per page: 45.92
+router, born-digital, route chapter-1-4b, median seconds per page: 90.08
+router, scan, route chapter-1-4b, median seconds per page: 93.72
+router, dev-weighted mean seconds per page, over 100 documents: 73.87

@@ -1,0 +1,57 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 6467500,
+    "total.tax_price": 711425,
+    "total.total_price": 7178925
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "19.03.2026",
+    "invoice.due_date": "02.04.2026",
+    "invoice.number": "INV-2026-03260-83",
+    "invoice.purchase_order": "PO-9541-61",
+    "supplier.bank_account": "ZX/4417-0088-Q",
+    "supplier.email": "accounts-receivable@kertas-mitra.example",
+    "supplier.name": "Kertas Mitra Stationery",
+    "total.subtotal_price": "6.467.500",
+    "total.tax_price": "711.425",
+    "total.total_price": "7.178.925"
+  },
+  "id": "inv-drift-0018",
+  "layout": "drift",
+  "line_items": [
+    {
+      "amount": "3.995.000",
+      "amount_minor": 3995000,
+      "description": "Sticky note pad 76 mm",
+      "quantity": "17",
+      "unit_price": "235.000"
+    },
+    {
+      "amount": "434.000",
+      "amount_minor": 434000,
+      "description": "Ballpoint pen, blue, box of 12",
+      "quantity": "1",
+      "unit_price": "434.000"
+    },
+    {
+      "amount": "2.038.500",
+      "amount_minor": 2038500,
+      "description": "Ballpoint pen, blue, box of 12",
+      "quantity": "9",
+      "unit_price": "226.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "drift"
+}

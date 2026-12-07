@@ -1,0 +1,92 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 15658000,
+    "total.tax_price": 1722380,
+    "total.total_price": 17380380
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "12 November 2026",
+    "invoice.due_date": "26 November 2026",
+    "invoice.number": "INV-2026-11582-56",
+    "invoice.purchase_order": "PO-4995-16",
+    "supplier.bank_account": "QR/2209-6613-M",
+    "supplier.email": "accounts-receivable@samudra-office.example",
+    "supplier.name": "Samudra Office Supply",
+    "total.subtotal_price": "15.658.000",
+    "total.tax_price": "1.722.380",
+    "total.total_price": "17.380.380"
+  },
+  "id": "inv-held-0008",
+  "layout": "ruled",
+  "line_items": [
+    {
+      "amount": "2.166.000",
+      "amount_minor": 2166000,
+      "description": "Laminating pouch A4, pack",
+      "quantity": "19",
+      "unit_price": "114.000"
+    },
+    {
+      "amount": "1.092.000",
+      "amount_minor": 1092000,
+      "description": "Printer toner, black",
+      "quantity": "3",
+      "unit_price": "364.000"
+    },
+    {
+      "amount": "399.000",
+      "amount_minor": 399000,
+      "description": "Paper clip, no. 3, box",
+      "quantity": "7",
+      "unit_price": "57.000"
+    },
+    {
+      "amount": "3.056.000",
+      "amount_minor": 3056000,
+      "description": "Paper clip, no. 3, box",
+      "quantity": "16",
+      "unit_price": "191.000"
+    },
+    {
+      "amount": "400.000",
+      "amount_minor": 400000,
+      "description": "Label roll 100 x 50 mm",
+      "quantity": "1",
+      "unit_price": "400.000"
+    },
+    {
+      "amount": "3.529.500",
+      "amount_minor": 3529500,
+      "description": "Label roll 100 x 50 mm",
+      "quantity": "13",
+      "unit_price": "271.500"
+    },
+    {
+      "amount": "3.277.500",
+      "amount_minor": 3277500,
+      "description": "Filing box, archive",
+      "quantity": "19",
+      "unit_price": "172.500"
+    },
+    {
+      "amount": "1.738.000",
+      "amount_minor": 1738000,
+      "description": "Whiteboard marker, set of 4",
+      "quantity": "11",
+      "unit_price": "158.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

@@ -1,0 +1,48 @@
+documents scored: 100
+receipts: 40
+invoices: 60
+invalid replies: 36
+scored fields: 1140
+right fields: 678
+wrong fields: 452
+missing fields: 3
+extra fields: 7
+wrong fields on invalid replies: 408
+wrong fields on valid replies: 44
+extra subtotal: rcp-dev-0001 reply '23.000', truth total '23.000'
+extra subtotal: rcp-dev-0012 reply '72.000', truth total '72.000'
+extra subtotal: rcp-dev-0018 reply '25,000', truth total '25,000'
+extra subtotal: rcp-dev-0024 reply '80,500', truth total '80,500'
+extra subtotal: rcp-dev-0028 reply '22,000', truth total '22,000'
+extra subtotal: rcp-dev-0031 reply '24,000', truth total '24,000'
+extra subtotal: rcp-dev-0043 reply '278.000', truth total '278.000'
+buyer_name: right 39 of 60 (missing 0, wrong 21, extra 0)
+cash_paid: right 25 of 40 (missing 0, wrong 15, extra 0)
+change: right 24 of 40 (missing 0, wrong 16, extra 0)
+currency: right 51 of 100 (missing 0, wrong 49, extra 0)
+discount: right 25 of 40 (missing 0, wrong 15, extra 0)
+due_date: right 39 of 60 (missing 0, wrong 21, extra 0)
+invoice_date: right 39 of 60 (missing 0, wrong 21, extra 0)
+invoice_number: right 39 of 60 (missing 0, wrong 21, extra 0)
+line_items: right 46 of 100 (missing 0, wrong 54, extra 0)
+purchase_order: right 33 of 60 (missing 0, wrong 27, extra 0)
+service_charge: right 24 of 40 (missing 0, wrong 16, extra 0)
+subtotal: right 57 of 100 (missing 0, wrong 36, extra 7)
+supplier_bank_account: right 39 of 60 (missing 0, wrong 21, extra 0)
+supplier_email: right 39 of 60 (missing 0, wrong 21, extra 0)
+supplier_name: right 35 of 60 (missing 0, wrong 25, extra 0)
+tax: right 61 of 100 (missing 3, wrong 36, extra 0)
+total: right 63 of 100 (missing 0, wrong 37, extra 0)
+document accuracy: 0.593
+document accuracy, 95% interval low: 0.508
+document accuracy, 95% interval high: 0.681
+all-fields-right rate: 0.230
+all-fields-right rate, 95% interval low: 0.150
+all-fields-right rate, 95% interval high: 0.310
+receipts, document accuracy: 0.578
+receipts, document accuracy, 95% interval low: 0.436
+receipts, document accuracy, 95% interval high: 0.717
+chapter 1 documents: 30
+chapter 1 document accuracy: 0.493
+chapter 1 document accuracy, 95% interval low: 0.333
+chapter 1 document accuracy, 95% interval high: 0.653

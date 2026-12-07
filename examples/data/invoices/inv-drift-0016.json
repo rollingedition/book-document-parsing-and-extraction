@@ -1,0 +1,71 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 10453500,
+    "total.tax_price": 1149885,
+    "total.total_price": 11603385
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "01.02.2026",
+    "invoice.due_date": "15.02.2026",
+    "invoice.number": "INV-2026-02616-20",
+    "invoice.purchase_order": "PO-2153-98",
+    "supplier.bank_account": "ZX/4417-0088-Q",
+    "supplier.email": "accounts-receivable@kertas-mitra.example",
+    "supplier.name": "Kertas Mitra Stationery",
+    "total.subtotal_price": "10.453.500",
+    "total.tax_price": "1.149.885",
+    "total.total_price": "11.603.385"
+  },
+  "id": "inv-drift-0016",
+  "layout": "drift",
+  "line_items": [
+    {
+      "amount": "78.000",
+      "amount_minor": 78000,
+      "description": "Sticky note pad 76 mm",
+      "quantity": "2",
+      "unit_price": "39.000"
+    },
+    {
+      "amount": "1.567.500",
+      "amount_minor": 1567500,
+      "description": "Manila folder, pack of 50",
+      "quantity": "19",
+      "unit_price": "82.500"
+    },
+    {
+      "amount": "6.083.000",
+      "amount_minor": 6083000,
+      "description": "Stapler, desktop",
+      "quantity": "14",
+      "unit_price": "434.500"
+    },
+    {
+      "amount": "2.580.000",
+      "amount_minor": 2580000,
+      "description": "Staples 26/6, box",
+      "quantity": "15",
+      "unit_price": "172.000"
+    },
+    {
+      "amount": "145.000",
+      "amount_minor": 145000,
+      "description": "Stapler, desktop",
+      "quantity": "1",
+      "unit_price": "145.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "drift"
+}

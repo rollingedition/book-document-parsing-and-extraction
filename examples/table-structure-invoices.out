@@ -1,0 +1,26 @@
+sample seed: 0
+page budget: 11
+pages in the sample: 11
+documents in the sample: 8 of 20
+sampled documents: inv-dev-0010 inv-dev-0012 inv-dev-0013 inv-dev-0015 inv-dev-0035 inv-dev-0040 inv-dev-0051 inv-dev-0059
+tables found by Docling: 8
+invoices where Docling found no table: 2 of 8
+invoices where Docling's cell F1 is higher: 6 of 8
+cells in the truth: 652
+Docling TableFormer, cells output: 492
+Docling TableFormer, cells matched: 460
+Docling TableFormer, cell F1: 0.804
+pdfplumber text strategy, cells output: 1453
+pdfplumber text strategy, cells matched: 352
+pdfplumber text strategy, cell F1: 0.334
+paired difference in document cell F1, Docling minus pdfplumber: 0.428
+95% interval low: 0.092
+95% interval high: 0.677
+established difference: yes
+figure invoice: inv-dev-0059
+figure truth words in the region: 24
+figure tables found by Docling: 0
+figure boxes drawn: 6
+figure label section_header: 3
+figure label text: 3
+figure: figures/invoice-page-tables.svg

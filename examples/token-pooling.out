@@ -1,0 +1,33 @@
+pages: 244
+bytes per vector: 256
+bootstrap seed: 0
+pool factor 1, vectors per page, mean: 684.2
+pool factor 1, storage, MB: 42.7
+pool factor 1, storage, bytes: 42740224
+pool factor 1, recall@5, mean: 0.671
+pool factor 1, nDCG@10, mean: 0.683
+pool factor 2, vectors per page, mean: 342.4
+pool factor 2, storage, MB: 21.4
+pool factor 2, storage, bytes: 21388288
+pool factor 2, recall@5, mean: 0.67
+pool factor 2, nDCG@10, mean: 0.683
+pool factor 2, recall@5 change from pool 1: -0.001
+pool factor 2, recall@5 change, 95% interval low: -0.003
+pool factor 2, recall@5 change, 95% interval high: 0.0
+pool factor 2, nDCG@10 change from pool 1: -0.001
+pool factor 2, nDCG@10 change, 95% interval low: -0.012
+pool factor 2, nDCG@10 change, 95% interval high: 0.01
+pool factor 2, both intervals include zero: True
+pool factor 4, vectors per page, mean: 171.5
+pool factor 4, storage, MB: 10.7
+pool factor 4, storage, bytes: 10712320
+pool factor 4, recall@5, mean: 0.667
+pool factor 4, nDCG@10, mean: 0.687
+pool factor 4, recall@5 change from pool 1: -0.005
+pool factor 4, recall@5 change, 95% interval low: -0.013
+pool factor 4, recall@5 change, 95% interval high: 0.001
+pool factor 4, nDCG@10 change from pool 1: 0.004
+pool factor 4, nDCG@10 change, 95% interval low: -0.011
+pool factor 4, nDCG@10 change, 95% interval high: 0.019
+recommended pool factor: 4
+recommended pool factor, storage, MB: 10.7

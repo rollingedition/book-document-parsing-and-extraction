@@ -1,0 +1,10 @@
+document: rcp-dev-0000
+reply tokens: 182
+valid: yes
+fields right: 5 of 5
+currency right: yes
+subtotal right: yes
+tax right: yes
+total right: yes
+line_items right: yes
+input hash mismatches: 0

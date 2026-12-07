@@ -1,0 +1,4 @@
+<doctag><page_header><loc_40><loc_24><loc_253><loc_30>Kertas Mitra Stationery, invoice INV-2026-08679-58 (continued)</page_header>
+<otsl><loc_41><loc_40><loc_460><loc_105><ched>Description<ched>Qty<ched>Unit price<ched>Amount<nl><fcel>Spiral notebook A5<fcel>4<fcel>337.500<fcel>1.350.000<nl><fcel>Manila folder, pack of 50<fcel>14<fcel>243.500<fcel>3.409.000<nl><fcel>Sticky note pad 76 mm<fcel>8<fcel>338.500<fcel>2.708.000<nl><ecel><fcel>Subtotal<fcel>108.640.500<ecel><nl><ecel><fcel>Tax<fcel>11.950.455<ecel><nl><ecel><fcel>Total due<fcel>120.591.955<ecel><nl></otsl>
+<page_footer><loc_230><loc_472><loc_270><loc_478>Page 2 of 2</page_footer>
+</doctag>

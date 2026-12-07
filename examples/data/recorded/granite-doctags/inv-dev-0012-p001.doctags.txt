@@ -1,0 +1,7 @@
+<doctag><page_header><loc_40><loc_24><loc_239><loc_30>Meridian Paper Co, invoice INV-2026-08410-33 (continued)</page_header>
+<otsl><loc_39><loc_40><loc_460><loc_102><ched>Description<ched>Qty<ched>Unit price<ched>Amount<nl><fcel>Cup, hot, 12 oz, sleeve of 50<fcel>15<fcel>62.35<fcel>935.25<nl><fcel>Cup, hot, 12 oz, sleeve of 50<fcel>7<fcel>88.84<fcel>621.88<nl><fcel>Towel roll, centre pull<fcel>10<fcel>62.94<fcel>629.40<nl><fcel>Towel roll, centre pull<fcel>4<fcel>61.17<fcel>244.68<nl><fcel>Napkin, dinner, pack of 500<fcel>15<fcel>74.71<fcel>1,120.65<nl><fcel>Towel roll, centre pull<fcel>11<fcel>84.34<fcel>927.74<nl><ecel><fcel>Subtotal<ecel><fcel>19,998.13<nl><ecel><fcel>Tax<ecel><fcel>1,599.85<nl><ecel><fcel>Total due<ecel><fcel>21,617.98<nl></otsl>
+<text><loc_317><loc_110><loc_345><loc_116>Subtotal</text>
+<text><loc_317><loc_118><loc_329><loc_124>Tax</text>
+<text><loc_317><loc_127><loc_358><loc_134>Total due</text>
+<page_footer><loc_230><loc_472><loc_270><loc_478>Page 2 of 2</page_footer>
+</doctag>

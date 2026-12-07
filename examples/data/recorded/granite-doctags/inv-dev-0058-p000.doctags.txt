@@ -1,0 +1,33 @@
+<doctag><section_header_level_1><loc_40><loc_25><loc_134><loc_32>Dermaga Print Works</section_header_level_1>
+<text><loc_40><loc_47><loc_216><loc_52>Email: accounts-receivable@dermaga-print.example</text>
+<text><loc_40><loc_54><loc_118><loc_59>Bank: PN:7730/1184-K</text>
+<text><loc_40><loc_62><loc_235><loc_67>Bill to: Lentera Kesehatan Komunitas, attn. Finance officer</text>
+<text><loc_40><loc_107><loc_86><loc_112>Description</text>
+<text><loc_304><loc_107><loc_318><loc_112>Qty</text>
+<text><loc_349><loc_107><loc_385><loc_112>Unit price</text>
+<text><loc_428><loc_107><loc_456><loc_112>Amount</text>
+<text><loc_44><loc_116><loc_141><loc_122>Business card, 350 gsm, 100</text>
+<text><loc_304><loc_116><loc_318><loc_122>12</text>
+<text><loc_349><loc_116><loc_385><loc_122>78.500</text>
+<text><loc_428><loc_116><loc_456><loc_122>942.000</text>
+<text><loc_44><loc_125><loc_125><loc_130>Flyer A5, full colour, 500</text>
+<text><loc_304><loc_125><loc_385><loc_130>179.000 3.401.000</text>
+<text><loc_44><loc_133><loc_125><loc_138>Flyer A5, full colour, 500</text>
+<text><loc_304><loc_133><loc_385><loc_138>448.000 7.616.000</text>
+<text><loc_44><loc_141><loc_113><loc_146>Proof print, per page</text>
+<text><loc_304><loc_141><loc_385><loc_146>8 414.500 3.316.000</text>
+<text><loc_44><loc_149><loc_100><loc_154>Poster A2, matte</text>
+<text><loc_304><loc_149><loc_385><loc_154>2 277.000 554.000</text>
+<text><loc_317><loc_169><loc_345><loc_174>Subtotal</text>
+<text><loc_428><loc_169><loc_460><loc_174>15.829.000</text>
+<text><loc_317><loc_176><loc_345><loc_181>Tax</text>
+<text><loc_428><loc_176><loc_460><loc_181>1.741.190</text>
+<text><loc_317><loc_185><loc_357><loc_191>Total due</text>
+<text><loc_413><loc_185><loc_460><loc_191>17.570.190</text>
+<page_footer><loc_230><loc_472><loc_270><loc_477>Page 1 of 1</page_footer>
+<section_header_level_1><loc_408><loc_24><loc_460><loc_33>INVOICE</section_header_level_1>
+<text><loc_356><loc_47><loc_464><loc_52>Invoice no. INV-2026-02544-54</text>
+<text><loc_377><loc_54><loc_442><loc_59>Date Feb 25, 2026</text>
+<text><loc_378><loc_61><loc_442><loc_67>Due Mar 11, 2026</text>
+<text><loc_364><loc_69><loc_440><loc_75>Your PO PO-9979-63</text>
+</doctag>

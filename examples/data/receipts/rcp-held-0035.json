@@ -1,0 +1,502 @@
+{
+  "gt_parse": {
+    "menu": [
+      {
+        "cnt": "2",
+        "nm": "TWIST DONUT",
+        "price": "18,000"
+      },
+      {
+        "cnt": "1",
+        "nm": "BANANA DONUT",
+        "price": "11,000"
+      },
+      {
+        "cnt": "1",
+        "nm": "CREAMCHEESE BREAD",
+        "price": "13,000"
+      },
+      {
+        "cnt": "1",
+        "nm": "FRANKFRUT SAUSAGE ROLL",
+        "price": "12,000"
+      }
+    ],
+    "total": {
+      "cashprice": "104,000",
+      "changeprice": "50,000",
+      "total_price": "54,000"
+    }
+  },
+  "id": "rcp-held-0035",
+  "image": {
+    "file": "rcp-held-0035.jpg",
+    "size": [
+      640,
+      960
+    ],
+    "source_size": [
+      864,
+      1296
+    ]
+  },
+  "source": {
+    "dataset": "naver-clova-ix/cord-v2",
+    "revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+    "row": 35,
+    "split": "test"
+  },
+  "split": "held-out",
+  "valid_line": [
+    {
+      "category": "menu.cnt",
+      "group_id": 58,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 162,
+            "x2": 184,
+            "x3": 184,
+            "x4": 162,
+            "y1": 470,
+            "y2": 470,
+            "y3": 502,
+            "y4": 502
+          },
+          "row_id": 2092253,
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 58,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 194,
+            "x2": 276,
+            "x3": 276,
+            "x4": 194,
+            "y1": 470,
+            "y2": 470,
+            "y3": 504,
+            "y4": 504
+          },
+          "row_id": 2092253,
+          "text": "TWIST"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 285,
+            "x2": 369,
+            "x3": 370,
+            "x4": 286,
+            "y1": 470,
+            "y2": 467,
+            "y3": 503,
+            "y4": 505
+          },
+          "row_id": 2092253,
+          "text": "DONUT"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 58,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 631,
+            "x2": 731,
+            "x3": 732,
+            "x4": 632,
+            "y1": 467,
+            "y2": 464,
+            "y3": 501,
+            "y4": 505
+          },
+          "row_id": 2092253,
+          "text": "18,000"
+        }
+      ]
+    },
+    {
+      "category": "menu.cnt",
+      "group_id": 59,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 166,
+            "x2": 182,
+            "x3": 182,
+            "x4": 166,
+            "y1": 510,
+            "y2": 510,
+            "y3": 540,
+            "y4": 540
+          },
+          "row_id": 2092254,
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 59,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 194,
+            "x2": 292,
+            "x3": 292,
+            "x4": 194,
+            "y1": 508,
+            "y2": 508,
+            "y3": 542,
+            "y4": 542
+          },
+          "row_id": 2092254,
+          "text": "BANANA"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 302,
+            "x2": 384,
+            "x3": 384,
+            "x4": 302,
+            "y1": 508,
+            "y2": 508,
+            "y3": 542,
+            "y4": 542
+          },
+          "row_id": 2092254,
+          "text": "DONUT"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 59,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 629,
+            "x2": 729,
+            "x3": 729,
+            "x4": 629,
+            "y1": 506,
+            "y2": 506,
+            "y3": 542,
+            "y4": 542
+          },
+          "row_id": 2092254,
+          "text": "11,000"
+        }
+      ]
+    },
+    {
+      "category": "menu.cnt",
+      "group_id": 60,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 166,
+            "x2": 182,
+            "x3": 182,
+            "x4": 166,
+            "y1": 548,
+            "y2": 548,
+            "y3": 578,
+            "y4": 578
+          },
+          "row_id": 2092255,
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 60,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 196,
+            "x2": 370,
+            "x3": 370,
+            "x4": 196,
+            "y1": 545,
+            "y2": 545,
+            "y3": 579,
+            "y4": 579
+          },
+          "row_id": 2092255,
+          "text": "CREAMCHEESE"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 394,
+            "x2": 478,
+            "x3": 478,
+            "x4": 394,
+            "y1": 546,
+            "y2": 546,
+            "y3": 580,
+            "y4": 580
+          },
+          "row_id": 2092255,
+          "text": "BREAD"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 60,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 630,
+            "x2": 730,
+            "x3": 730,
+            "x4": 630,
+            "y1": 546,
+            "y2": 546,
+            "y3": 582,
+            "y4": 582
+          },
+          "row_id": 2092255,
+          "text": "13,000"
+        }
+      ]
+    },
+    {
+      "category": "menu.cnt",
+      "group_id": 61,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 168,
+            "x2": 184,
+            "x3": 184,
+            "x4": 168,
+            "y1": 586,
+            "y2": 586,
+            "y3": 616,
+            "y4": 616
+          },
+          "row_id": 2092256,
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 61,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 198,
+            "x2": 340,
+            "x3": 340,
+            "x4": 198,
+            "y1": 584,
+            "y2": 584,
+            "y3": 618,
+            "y4": 618
+          },
+          "row_id": 2092256,
+          "text": "FRANKFRUT"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 348,
+            "x2": 462,
+            "x3": 462,
+            "x4": 348,
+            "y1": 584,
+            "y2": 584,
+            "y3": 618,
+            "y4": 618
+          },
+          "row_id": 2092256,
+          "text": "SAUSAGE"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 470,
+            "x2": 538,
+            "x3": 538,
+            "x4": 470,
+            "y1": 584,
+            "y2": 584,
+            "y3": 616,
+            "y4": 616
+          },
+          "row_id": 2092256,
+          "text": "ROLL"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 61,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 630,
+            "x2": 730,
+            "x3": 730,
+            "x4": 630,
+            "y1": 584,
+            "y2": 584,
+            "y3": 616,
+            "y4": 616
+          },
+          "row_id": 2092256,
+          "text": "12,000"
+        }
+      ]
+    },
+    {
+      "category": "total.total_price",
+      "group_id": 7,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 190,
+            "x2": 344,
+            "x3": 344,
+            "x4": 190,
+            "y1": 656,
+            "y2": 656,
+            "y3": 706,
+            "y4": 706
+          },
+          "row_id": 2092257,
+          "text": "TOTAL"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 531,
+            "x2": 743,
+            "x3": 744,
+            "x4": 532,
+            "y1": 647,
+            "y2": 644,
+            "y3": 707,
+            "y4": 710
+          },
+          "row_id": 2092257,
+          "text": "54,000"
+        }
+      ]
+    },
+    {
+      "category": "total.cashprice",
+      "group_id": 7,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 180,
+            "x2": 250,
+            "x3": 250,
+            "x4": 180,
+            "y1": 708,
+            "y2": 708,
+            "y3": 740,
+            "y4": 740
+          },
+          "row_id": 2092258,
+          "text": "CASH"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 622,
+            "x2": 748,
+            "x3": 748,
+            "x4": 622,
+            "y1": 704,
+            "y2": 704,
+            "y3": 740,
+            "y4": 740
+          },
+          "row_id": 2092258,
+          "text": "104,000"
+        }
+      ]
+    },
+    {
+      "category": "total.changeprice",
+      "group_id": 7,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 166,
+            "x2": 374,
+            "x3": 374,
+            "x4": 166,
+            "y1": 742,
+            "y2": 742,
+            "y3": 808,
+            "y4": 808
+          },
+          "row_id": 2092259,
+          "text": "CHANGE"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 534,
+            "x2": 756,
+            "x3": 756,
+            "x4": 534,
+            "y1": 742,
+            "y2": 742,
+            "y3": 814,
+            "y4": 814
+          },
+          "row_id": 2092259,
+          "text": "50,000"
+        }
+      ]
+    }
+  ]
+}

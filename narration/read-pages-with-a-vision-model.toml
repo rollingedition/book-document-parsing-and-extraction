@@ -1,0 +1,49 @@
+# Chapter read-pages-with-a-vision-model's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so
+# writers working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[terms]
+"granite-docling-258M" = "granite docling two fifty-eight M"
+"Qwen3.5-2B" = "Qwen three point five, two B"
+"Qwen3.5" = "Qwen three point five"
+"CP" = "C P"
+"Qwen3-4B-Instruct-2507" = "Qwen three, four B, instruct, twenty five oh seven"
+"unsloth/Qwen3.5-2B-GGUF" = "unsloth slash Qwen three point five, two B, G G U F"
+"unsloth/Qwen3-4B-Instruct-2507-GGUF" = "unsloth slash Qwen three, four B, instruct, twenty five oh seven, G G U F"
+"ibm-granite/granite-docling-258M" = "I B M granite docling, two fifty-eight M"
+"DocTags" = "Doc Tags"
+"/no_think" = "slash no underscore think"
+"Q4_K_M" = "Q four K M"
+"cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a" = "c f c nine three c two f a f d four b one nine b c seven e a two f four two oh six d four five seven nine d oh a b nine d e six a"
+"f6d5376b" = "f six d five three seven six b"
+"a06e946b" = "a zero six e nine four six b"
+"GGUF" = "G G U F"
+"F16" = "F sixteen"
+"mmproj" = "M M proj"
+"SigLIP2" = "Sig Lip two"
+"Idefics3" = "Idefics three"
+"SmolDocling" = "Smol Docling"
+"DoclingDocument" = "Docling Document"
+"pydantic" = "pydantic"
+"RapidOCR" = "Rapid O C R"
+"Apache-2.0" = "Apache two point zero"
+"F1" = "F one"
+"n_ctx" = "n context"
+
+[words]
+
+[examples.granite-docling-one-page]
+say = "This example reads the parser's recorded DocTags for twenty dev invoice pages and turns each into Markdown, with no model loaded. It runs chapter 4's four unit tests on the invoices that are one page long, and it prints how many pages of each class the recording holds. It prints the invoice numbers the text misses, by page class, and the invoice dates it misses. It prints the table rows found and the invoices with no table row. Last, for each planted marker kind, it prints how many of the pages whose text layer holds that kind keep it in the parser's text, and how many kinds the parser keeps."
+
+[examples.vlm-direct-receipts]
+say = "This example counts how the vision model's forty recorded replies on the dev receipts fail. It prints how many replies are valid, how many stopped, and how many failed by cut-off, by invalid JSON, or by breaking a rule on one field. For each reply that breaks a rule, it prints the field and pydantic's message, and then the count of rule breaks on each field."
+
+[examples.invented-amounts]
+say = "This example counts the amounts that a reply writes where the receipt prints none, on the forty dev receipts both recordings hold. It checks every reply that parses as JSON, for the vision model and for the OCR route, and counts only amount strings. Each amount is sorted by CORD's word annotations: a total copied into an empty field, an amount printed elsewhere, or an amount printed nowhere. For the amounts printed nowhere, it prints the receipt and the field where each one falls."
+
+[examples.vision-against-ocr-fields]
+say = "This example compares the vision model's replies with the OCR route's on the same forty receipts, in two levels. First it counts the valid replies on each route, paired by receipt, with the mean difference and its 95 percent interval. It prints the OCR route's invalid replies by the rule each breaks. Then, on the receipts both routes get valid, it compares each field's right answers, with the same kind of interval. Last, it prints the line items of two receipts on each route, with the line item F1 for each."
+
+[examples.tokens-per-receipt-page]
+say = "This example prints the prompt text tokens and the completion tokens for each route, over the same forty receipts. The prompt counts leave out the image's tokens. For each route it prints the mean, the lowest and the highest count. It prints no seconds, because the recordings hold no timing pass."

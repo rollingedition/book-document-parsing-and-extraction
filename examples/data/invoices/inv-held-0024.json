@@ -1,0 +1,57 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 204459,
+    "total.tax_price": 16357,
+    "total.total_price": 220816
+  },
+  "class": "scanned",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "10 Feb 2026",
+    "invoice.due_date": "27 Mar 2026",
+    "invoice.number": "INV-2026-02394-76",
+    "invoice.purchase_order": "PO-8580-95",
+    "supplier.bank_account": "LB_0717-3345/RT",
+    "supplier.email": "accounts-receivable@tanjung-lab.example",
+    "supplier.name": "Tanjung Lab Equipment",
+    "total.subtotal_price": "2,044.59",
+    "total.tax_price": "163.57",
+    "total.total_price": "2,208.16"
+  },
+  "id": "inv-held-0024",
+  "layout": "stacked",
+  "line_items": [
+    {
+      "amount": "611.13",
+      "amount_minor": 61113,
+      "description": "Lab coat, cotton",
+      "quantity": "13",
+      "unit_price": "47.01"
+    },
+    {
+      "amount": "1,047.06",
+      "amount_minor": 104706,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "14",
+      "unit_price": "74.79"
+    },
+    {
+      "amount": "386.40",
+      "amount_minor": 38640,
+      "description": "Pipette tip 200 ul, rack",
+      "quantity": "20",
+      "unit_price": "19.32"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

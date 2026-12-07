@@ -1,0 +1,8 @@
+receipts: 20
+reference lines (printed rows): 129
+reference characters: 1746
+RapidOCR edits: 109
+reference lines with no OCR box: 0
+OCR boxes with no reference line: 6
+RapidOCR line-matched CER: 6.2%
+Tesseract line-matched CER: 78.9%

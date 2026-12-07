@@ -1,0 +1,123 @@
+---
+chapter_id: force-a-valid-schema
+---
+
+# Force the output into a valid schema
+
+A model asked for JSON can return a reply that no program can read, and then the finance desk gets no fields from that document at all. [Chapter 1](../01-receipt-to-checked-fields.md#replay-the-cut-off-reply) showed one such reply. The invoice has {{out:replay-a-failure:truth line items}} line items, the model began writing each one in full, and the reply reached the {{out:replay-a-failure:token limit}}-token limit before the list closed, so no field could be read from it.
+
+The obvious fix is a grammar built from the schema, which lets the model choose only tokens that fit the schema. That fix promises a reply that always parses. This chapter measures how far the promise holds. A free reply can fail in three ways: it can reach the token limit, it can fail to parse, or it can parse and break at least one rule. The sections below show which of these a grammar removes, which it leaves to a check, and what it changes on the documents where the two routes differ.
+
+## A schema for receipts and invoices {#a-schema-for-receipts-and-invoices}
+
+The question this chapter turns on is what a [grammar](#constrain-decoding-with-a-grammar) built from this schema forces a reply to write. Every key must appear. The keys that allow null may write `null`, and the rest must hold a value.
+
+The schema is the one [chapter 1 introduced](../01-receipt-to-checked-fields.md#ask-a-model-for-fields): a `Receipt` with {{out:schema-to-json-schema:receipt fields}} keys and an `Invoice` with {{out:schema-to-json-schema:invoice fields}} keys, each a Pydantic model. Chapter 1 defined the term this chapter builds on: "Constrained decoding means the model may choose only tokens that keep the reply valid against a grammar." The grammar is built from the schema, so what the schema allows is what the grammar lets the model write.
+
+## The JSON Schema that pydantic writes {#the-json-schema-pydantic-writes}
+
+The grammar does not read Python classes. It reads the JSON Schema that pydantic writes from them, and pydantic documents that output as compliant with Draft 2020-12 of JSON Schema ([pydantic's JSON Schema page](https://pydantic.dev/docs/validation/latest/concepts/json_schema/)). The page describes pydantic's output in general, and the example runs pydantic {{version:pydantic}}. So what the example prints is what the grammar is built from, once the book has sorted the keys.
+
+[Example: schema-to-json-schema](../examples/schema-to-json-schema.py)
+
+Pydantic lists every key as required, because no field has a default, and a field with a default would drop out of that list. So the required list cannot tell the optional keys apart, and null can. {{out:schema-to-json-schema:receipt allowing null}} of the receipt's keys allow null, and {{out:schema-to-json-schema:invoice allowing null}} of the invoice's do. The rest must hold a value: {{out:schema-to-json-schema:receipt must hold a value}} of the receipt's and {{out:schema-to-json-schema:invoice must hold a value}} of the invoice's.
+
+Currency is the only enum, which pydantic writes as a list of allowed values. The schema has no `pattern` or `format` keyword, and the reason lies in the runtime, not the schema. In llama-cpp-python 0.3.38, the converter turns a `pattern` into a rule that does not match an amount such as `138.195`, and its `format: date` rule checks the month and the day range but not the days in each month. The two translations are `_visit_pattern` and `STRING_FORMAT_RULES` in the package's `llama_grammar.py`, and a probe on the pinned version confirmed the mismatch. The [book's validators](../01-receipt-to-checked-fields.md#ask-a-model-for-fields) check those shapes instead.
+
+Amounts are strings, as [chapter 1 sets them](../01-receipt-to-checked-fields.md#ask-a-model-for-fields), because a `Decimal` field has a different schema. It has two branches, a number and a string, so a reply could write its amount as a JSON number. A number would lose the amount as printed before the normalizer reads it. Printed in the schema example, the two branches come from a one-field model built to show the difference.
+
+The grammar takes its key order from the schema, and the book sorts that order. `schemas.dumps` writes the schema with its keys sorted before the grammar is built, and the converter keeps the order it is given. The sorted order puts `line_items` before the invoice's money fields: {{out:schema-to-json-schema:money fields after line_items}} of the {{out:schema-to-json-schema:invoice fields after line_items}} keys after `line_items` are `subtotal`, `tax` and `total`. Pydantic declares its fields in another order, and it too puts those three after `line_items` ({{out:schema-to-json-schema:money fields after line_items as pydantic declares them}} of them). So the position of the totals comes from the schema, not from the grammar. The reader can change it. Declaring `subtotal`, `tax` and `total` before `line_items`, or passing the converter a property order, would put the totals ahead of the items, so a reply cut off inside the items would still hold them. That is advice, not a measurement: this book has no recording of that schema. The [last section](#what-a-constraint-cannot-fix) returns to what the order costs.
+
+## Count free output failures {#count-free-output-failures}
+
+Chapter 1's free route is a prompt that describes the schema in words and asks for JSON, with nothing to constrain the reply. The 4B model's free recording holds {{out:constrained-against-free:replies in the free recording}} replies, one for each of the [dev](../01-receipt-to-checked-fields.md#what-this-chapter-decided) documents, and this chapter runs on all of them. Chapter 1 scored {{out:score-rough-set:documents scored}} of those documents. The [recordings](../01-receipt-to-checked-fields.md#ask-a-model-for-fields) keep every reply, including the ones that reached the limit, so each failure can be counted.
+
+The 0.6B model is Qwen3-0.6B, a smaller model from the same family. We run its GGUF file, `Qwen3-0.6B-Q8_0`, from the Qwen/Qwen3-0.6B-GGUF repository at revision 23749fef (Apache-2.0), on llama-cpp-python, with thinking turned off by a `/no_think` line. It is here for one reason. It is the one model in this chapter whose free replies fail to parse, so a grammar's parse guarantee matters most for it. It also has a constrained recording, on the same 100 documents, so the guarantee is tested where it should count most.
+
+[Example: free-output-failures](../examples/free-output-failures.py)
+
+Count the think block first, because it is a failure of its own. A think block is the `<think>…</think>` span in which Qwen3 writes its reasoning before its answer. The `/no_think` line is meant to turn that reasoning off, but the 0.6B model's replies still open with a block: all {{out:free-output-failures:text-06b-free with a think block}} of them do. None of those blocks holds any text, since {{out:free-output-failures:text-06b-free with a non-empty think block}} are non-empty, so the strip removes only the tags. Before the block is stripped, {{out:free-output-failures:text-06b-free read as JSON before stripping}} of its replies parse. With a one-line strip that removes the block, {{out:free-output-failures:text-06b-free read as JSON after stripping}} parse. The 4B model writes no block, {{out:free-output-failures:text-4b-free with a think block}} of its replies, so its replies need no strip.
+
+The 4B model's free replies fail in two ways, and they are about as common as each other. {{out:free-output-failures:text-4b-free, failed on a rule}} broke at least one rule, and {{out:free-output-failures:text-4b-free, rule broken on discount, receipts}} of them broke it on `discount` in receipts. {{out:free-output-failures:text-4b-free, failed by cut-off}} reached the token limit before their JSON closed, all of them invoices. {{out:free-output-failures:text-4b-free valid}} replies are valid.
+
+A rule break is simple to state. The discount must be a money string, as the document prints it, and a percentage is not one. Here is one reply from the 4B free recording, cut to the line that breaks the rule, for `rcp-dev-0002`, a receipt:
+
+```
+"discount": "50%",
+```
+
+pydantic's message is `Value error, not an amount as printed: '50%'`. The message comes from the book's amount validator, which accepts a string only when it parses as money in the document's currency. The shape is right, since `discount` is a string, and a grammar that says "string" lets this reply through. Only a check on the value catches it.
+
+Each rule break is counted under the first field that pydantic reports, and that undercounts the breaks. {{out:free-output-failures:text-4b-free, failed on a rule, on more than one field}} of the 4B model's rule breaks touch a second field, and {{out:free-output-failures:text-06b-free, failed on a rule, on more than one field}} of the 0.6B model's do.
+
+The 0.6B model fails more often, and by breaking a rule most often. Its rule breaks most often fall on `invoice_date`, in {{out:free-output-failures:text-06b-free, rule broken on invoice_date, invoices}} invoices. {{out:free-output-failures:text-06b-free, failed by cut-off}} replies reached the token limit before their JSON closed, all of them invoices, and {{out:free-output-failures:text-06b-free, failed as not valid JSON}} receipts do not parse. One more reply reached the limit, {{out:free-output-failures:text-06b-free, cut off at the token limit but valid, IDs}}, but its JSON closed in time and it passes the schema, so it counts as valid.
+
+## Constrain decoding with a grammar {#constrain-decoding-with-a-grammar}
+
+A grammar is a set of rules for which tokens may come next, so it changes what the model can write, not what it should write. At each step the decoder keeps only the tokens that the grammar allows next, and the model chooses among those. Geng and colleagues describe this as pruning the model's next-token distribution to the tokens that an incremental parser allows ([Geng et al., 2023](https://arxiv.org/abs/2305.13971)). Their paper, published at EMNLP 2023, tested three tasks: information extraction, entity disambiguation and constituency parsing. None of them is about receipts or invoices, so the book measures the effect on its own documents.
+
+The constrained recording builds its grammar from the sorted schema of the previous section, with llama-cpp-python's `LlamaGrammar.from_json_schema`. It shares its prompts with the free recording, and it decodes at the same settings and the same token limit. The 0.6B model has a constrained recording at the same settings, compared at the end of the chapter.
+
+[Example: constrained-against-free](../examples/constrained-against-free.py)
+
+The pairing uses the {{out:constrained-against-free:documents both recordings hold}} dev documents that the two routes share, with the same text, from the same text reader, on each. On the {{out:constrained-against-free:documents both recordings hold}} documents, the grammar makes no difference that the data can establish: {{out:constrained-against-free:valid replies, free, on those documents}} replies are valid without it and {{out:constrained-against-free:valid replies, constrained, on those documents}} with it, and the interval for the difference runs from {{out:constrained-against-free:95% interval low}} to {{out:constrained-against-free:95% interval high}}, so it includes zero.
+
+Each document gives one difference, constrained minus free, in whether its reply is valid, and the mean of those differences is the paired difference. On these documents that mean is {{out:constrained-against-free:paired difference in the valid share, constrained minus free}}. Its interval is a 95% percentile bootstrap over the documents, with 2,000 resamples drawn from a generator seeded with {{out:constrained-against-free:bootstrap seed}}, and a difference is established only when the interval excludes zero. The idea of an interval over documents is the one [chapter 2 introduces](../02-score-extraction-by-field.md#intervals-over-documents), and [chapter 6](../06-recover-layout-and-tables.md#table-structure) applies the same rule to its paired comparison of table structure.
+
+The difference rests on the documents where the routes disagree. Most land the same way: both routes are valid on {{out:constrained-against-free:documents where both routes are valid}} documents, and both are invalid on {{out:constrained-against-free:documents where both routes are invalid}}. The other {{out:constrained-against-free:discordant documents}} differ. Four are valid only under the grammar, and two only on the free route. Printed one by one, these are the first errors the two routes make on the six.
+
+One of the six is a type that the grammar fixed. On `inv-dev-0046`, the free reply writes `tax` in a form that pydantic reports as `Input should be a valid string`, and the grammar's reply is valid. The grammar cannot write that error at all: the free route has {{out:constrained-against-free:free replies with a type error, string_type}} reply with a string-type error across these documents, and the constrained route has {{out:constrained-against-free:constrained replies with a type error, string_type}}.
+
+The other five differ in amounts. Each one fails on a string that the validator does not read as money, such as `1399.500` on `inv-dev-0016` or `PB1 10% 1,500` on `rcp-dev-0020`. The grammar checks no amount, so those errors come from two decodes that disagree, not from the grammar. Three of the flips go one way and two go the other. We read them as noise from a different decode, not as a gain. The paired difference of {{out:constrained-against-free:paired difference in the valid share, constrained minus free}} is the net of four documents one way and two the other.
+
+The grammar does not repair the discount break above either. On `rcp-dev-0002` the constrained reply writes the same `"discount": "50%"`, and pydantic gives the same message.
+
+On the 4B documents, the free route already parsed every reply that stopped: {{out:free-output-failures:text-4b-free, failed as not valid JSON}} of its replies failed to parse. So the grammar's guarantee covered a failure that did not occur here, and the measured change is the paired difference and nothing else. What the grammar does guarantee is wider than parsing. A reply that stops parses, has every key, has the right types, and uses only the values of `currency`'s enum. It checks no amount. Here, "valid against the grammar" names what the grammar guarantees, and "valid" alone means that the reply passes the validators.
+
+As on the free route, every constrained reply that stopped also parses, and each lists its keys in the order the schema gave the grammar. A check in the script confirms that the replies that parse are the replies that stopped, document for document. {{out:constrained-against-free:constrained replies read as JSON}} constrained replies parse, and {{out:constrained-against-free:stopped constrained replies in grammar key order}} of the {{out:constrained-against-free:constrained replies that stopped}} that stopped list their keys in the grammar's order.
+
+## Validate and retry with Instructor {#validate-and-retry-with-instructor}
+
+Instructor is a Python library, version {{version:instructor}}, released under the MIT license. It wraps a model call with a Pydantic model: it sends the schema with the request and validates the reply. The retry loop sends a failed reply back with pydantic's error message and asks again, until a reply validates or the caller's limit runs out. Each repair is one more request, so the retry loop trades requests for valid replies.
+
+The recording runs Instructor in TOOLS mode against the llama.cpp server, because that is the only Instructor mode that worked at this version against that server. Its receipts are the first dev receipts, read from the same [OCR](#detect-rotate-recognize) text as chapter 1. The example prints each receipt's attempts, the finish reason and error of each attempt, and the forced retry that follows.
+
+[Example: instructor-retries](../examples/instructor-retries.py)
+
+The recorded rows take {{out:instructor-retries:requests across the 5 rows}} requests, one for each attempt. Two of the {{out:instructor-retries:distinct receipts}} receipts needed a retry, and both first replies broke the same rule as chapter 1's free route: each wrote its discount as a percentage, `50%` on `rcp-dev-0002` and `70%` on `rcp-dev-0003`. Pydantic rejected both with `not an amount as printed`, and the second attempt validated in each case.
+
+To test a retry on a reply that cannot parse, the example caps the first request on `rcp-dev-0000` at {{out:instructor-retries:forced first reply, completion tokens}} tokens. The reply stops inside its arguments after {{out:instructor-retries:forced first reply, arguments characters}} characters and is not valid JSON. The server reports that reply's finish reason as `tool_calls`, not as a length limit. On this route, then, the finish-reason check in this chapter's working rule would not have seen the cut-off, and the parse error did. The message Instructor adds, trimmed to {{out:instructor-retries:forced retry message limit, characters}} characters, starts with `Validation Error found` and carries the JSON parser's error. The second attempt validated.
+
+The grammar route is the constrained recording, which uses the library path rather than the server, on the same receipts and the same OCR text. It gives {{out:instructor-retries:grammar route, valid replies on the same receipts}} valid replies out of {{out:instructor-retries:distinct receipts}}, one request each, and the two invalid ones are the discount breaks shown above. A grammar guarantees that a reply parses and has the right shape. It checks no value, so `50%` passes the grammar and fails the validator. The retry loop repairs that kind of break, at the cost of a second request.
+
+The two routes therefore do different jobs. The grammar stops a reply that cannot be read, and leaves a value break to a check. The retry loop repairs a value break that a check has caught, and it cannot prevent the reply from failing in the first place.
+
+These {{out:instructor-retries:distinct receipts}} receipts establish nothing about how often either route fails. With one run each and no interval, the counts above are not a rate. The final results all validate, and they score {{out:instructor-retries:final fields right}} of {{out:instructor-retries:final fields}} fields right against the truth with chapter 2's field scores. That scores the final results, not either route's failure rate. This section does not measure time.
+
+**Working rule:** Use a retry loop for a reply that parses and breaks a rule, and count its requests beside the valid share it buys. A grammar still removes replies that cannot be read, so keep it where the runtime offers one. Where the runtime reports no cut-off in its finish reason, the validator's parse error is the check, and the token limit must be high enough that a reply is not cut off to begin with.
+
+## What a constraint cannot fix {#what-a-constraint-cannot-fix}
+
+A grammar does not stop a reply at the token limit. The constrained route has {{out:constrained-against-free:constrained replies cut off at the token limit}} cut-off replies. All {{out:constrained-against-free:cut-off constrained replies that are invoices}} are invoices that stop inside `line_items`, and none reaches the totals: {{out:constrained-against-free:cut-off constrained replies that reach subtotal, tax or total}} of them reach `subtotal`, `tax` or `total`. The order from the schema explains it, as the [JSON Schema section](#the-json-schema-pydantic-writes) shows. The money fields come after `line_items`, so a reply that runs out inside the items cannot have written the totals. The [replay in chapter 1](../01-receipt-to-checked-fields.md#replay-the-cut-off-reply) stopped in the same place.
+
+The book does not raise the limit to fix this. Every route uses the same {{out:replay-a-failure:token limit}} tokens, so the routes compare on equal terms. A grammar cannot supply the closing brackets that the limit withholds.
+
+A grammar also leaves values to the validators. Of the {{out:constrained-against-free:constrained replies that stopped}} replies that stopped, {{out:constrained-against-free:constrained replies that stopped and broke a rule}} still break a rule, {{out:constrained-against-free:constrained, rule broken on discount, receipts}} of them on `discount` in receipts, the failure shown above.
+
+[Example: required-field-invented](../examples/required-field-invented.py)
+
+The grammar also changes how many keys a reply fills, because it makes the reply write every key. We counted the invented keys on both routes. On the 4B documents, the reply fills {{out:required-field-invented:text-4b-constrained, optional fields the reply fills anyway}} optional keys that the truth leaves empty under the grammar, against {{out:required-field-invented:text-4b-free, optional fields the reply fills anyway}} on the free route. Both routes fill the same {{out:required-field-invented:text-4b-constrained, required fields the reply fills anyway}} required key: `total` on `rcp-dev-0029`, the only dev receipt with no total. The schema forces a value there, and both replies write one. That is one document, not a rate. The discount breaks go from {{out:free-output-failures:text-4b-free, rule broken on discount, receipts}} on the free route to {{out:constrained-against-free:constrained, rule broken on discount, receipts}} under the grammar, and these counts do not say why. A required key whose value the document lacks has to be filled, with or without a grammar. Only a [check against the page](../08-check-values-against-the-page.md#find-each-value-on-the-page) can catch that, and the validators in this chapter do not make that comparison. An optional field can be left null, and [chapter 8](../08-check-values-against-the-page.md#not-found-is-an-answer) treats that null as an answer: the page has no such value.
+
+**Working rule:** Keep the grammar where the runtime offers one, because it removes replies that cannot parse and replies with a wrong type. Do not count on it for completeness or for values. Check `finish_reason` before reading any reply, and also try to parse it, because in TOOLS mode a cut-off reply reported `tool_calls`, not `length`. Count the cut-off replies apart from the rule breaks, and run the schema's validators on every reply, whatever decoding produced it. Where the runtime offers no grammar, the checks stay the same, and a reply that cannot be read counts as a failure. Even for a model whose free replies fail to parse, such as the 0.6B model here, stripping the think block recovers about as much as the grammar does. The grammar's speed is not measured in this chapter.
+
+## What this chapter decided {#what-the-chapter-decided}
+
+Later chapters take five of this chapter's choices as settled, and they are set out here.
+
+- A reply is read only after its `finish_reason` is checked and it parses, because a reply at the token limit can look like a broken one, and in TOOLS mode the finish reason alone missed a cut-off.
+- Cut-off replies are counted apart from parse failures and rule breaks, since a grammar does not fix them.
+- Every route uses the same token limit, so the routes compare on equal terms.
+- The key order is the schema's. The book sorts it, and a reader who wants the totals to survive a cut-off reply can declare them before the items. That is untested here.
+- Every reply goes through the validators, whatever decoding produced it.
+
+What the chapter learned is narrower than the grammar's promise. On the 4B documents the free route already parsed every reply that stopped, so the grammar's parse guarantee changed nothing there, and it removed one type error. The 0.6B model is where the guarantee should count, and it barely moves the count there either. Its grammar replies are cut off at the token limit as often as the free ones, so with the think block stripped the two routes parse about as many replies. The grammar gives {{out:constrained-against-free:0.6B, valid replies, constrained}} valid replies against {{out:constrained-against-free:0.6B, valid replies, free after stripping}} free, with an interval from {{out:constrained-against-free:0.6B, 95% interval low}} to {{out:constrained-against-free:0.6B, 95% interval high}} on the paired difference, so no gain is established for the smaller model either.

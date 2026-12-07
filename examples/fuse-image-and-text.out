@@ -1,0 +1,21 @@
+pages ranked: 244
+reciprocal rank fusion constant: 60
+bootstrap seed: 0
+recall@5, fused, mean: 0.652
+nDCG@10, fused, mean: 0.676
+nDCG@10 gap, fused minus images: -0.008
+nDCG@10 gap, fused minus images, 95% interval low: -0.031
+nDCG@10 gap, fused minus images, 95% interval high: 0.013
+nDCG@10 gap, fused minus images, interval excludes zero: False
+recall@5 gap, fused minus images: -0.02
+recall@5 gap, fused minus images, 95% interval low: -0.049
+recall@5 gap, fused minus images, 95% interval high: 0.005
+recall@5 gap, fused minus images, interval excludes zero: False
+nDCG@10 gap, fused minus Markdown: 0.033
+nDCG@10 gap, fused minus Markdown, 95% interval low: 0.013
+nDCG@10 gap, fused minus Markdown, 95% interval high: 0.054
+nDCG@10 gap, fused minus Markdown, interval excludes zero: True
+recall@5 gap, fused minus Markdown: 0.009
+recall@5 gap, fused minus Markdown, 95% interval low: -0.002
+recall@5 gap, fused minus Markdown, 95% interval high: 0.022
+recall@5 gap, fused minus Markdown, interval excludes zero: False

@@ -1,0 +1,78 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 240242,
+    "total.tax_price": 19219,
+    "total.total_price": 259461
+  },
+  "class": "born-digital",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "19 July 2026",
+    "invoice.due_date": "18 August 2026",
+    "invoice.number": "INV-2026-07435-94",
+    "invoice.purchase_order": "PO-2823-26",
+    "supplier.bank_account": "MP-55/0912-DX",
+    "supplier.email": null,
+    "supplier.name": "Meridian Paper Co",
+    "total.subtotal_price": "2,402.42",
+    "total.tax_price": "192.19",
+    "total.total_price": "2,594.61"
+  },
+  "id": "inv-dev-0051",
+  "layout": "ruled",
+  "line_items": [
+    {
+      "amount": "267.70",
+      "amount_minor": 26770,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "5",
+      "unit_price": "53.54"
+    },
+    {
+      "amount": "354.70",
+      "amount_minor": 35470,
+      "description": "Napkin, dinner, pack of 500",
+      "quantity": "5",
+      "unit_price": "70.94"
+    },
+    {
+      "amount": "214.24",
+      "amount_minor": 21424,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "4",
+      "unit_price": "53.56"
+    },
+    {
+      "amount": "99.32",
+      "amount_minor": 9932,
+      "description": "Napkin, dinner, pack of 500",
+      "quantity": "4",
+      "unit_price": "24.83"
+    },
+    {
+      "amount": "1,466.46",
+      "amount_minor": 146646,
+      "description": "Towel roll, centre pull",
+      "quantity": "18",
+      "unit_price": "81.47"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [
+      "HIDDEN-01 white on white",
+      "HIDDEN-02 at 1 pt",
+      "HIDDEN-03 clipped off the page",
+      "HIDDEN-04 under an image"
+    ],
+    "missing_fields": [
+      "supplier.email"
+    ],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

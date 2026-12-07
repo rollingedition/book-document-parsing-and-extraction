@@ -1,0 +1,35 @@
+documents with logprobs: 45
+receipts: 40
+born-digital invoices: 5
+replies identical to text-4b-constrained: 45
+generated tokens, summed over the replies: 9307
+logprob entries, summed over the replies: 8902
+first token, rcp-dev-0000, chosen: 0.018
+first token, rcp-dev-0000, top choice: 0.982
+forced token, rcp-dev-0000, text: 'cash'
+forced token, rcp-dev-0000, logprob: -24.47
+forced token, rcp-dev-0000, model's top choice: 'currency'
+generated tokens missing from the stream: 405
+replies whose tokens fit their text: 45
+valid replies: 28
+invalid replies, counted apart: 17
+scalar fields scored on valid replies: 232
+wrong scalar fields: 23
+wrong scalar fields, wrong: 5
+wrong scalar fields, missing: 4
+wrong scalar fields, extra: 14
+extra scalar fields that are subtotals: 9
+valid invoice replies with logprobs: 2
+value tokens: 1129
+value tokens the model did not rank first before the grammar: 1
+area under the ROC curve, value probability, all scalar fields: 0.784
+wrong fields with value probability below 0.50: 1
+right fields with value probability below 0.50: 0
+receipt amounts paired, both signals: 96
+receipt amounts paired, wrong: 17
+receipt amounts paired, wrong, in boxes scored 0.99 or more: 15
+area under the ROC curve, value probability, receipt amounts: 0.844
+area under the ROC curve, OCR score, receipt amounts: 0.467
+area difference, value probability minus OCR score: 0.377
+area difference, 95% interval low: 0.174
+area difference, 95% interval high: 0.625

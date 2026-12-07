@@ -1,0 +1,57 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 282440,
+    "total.tax_price": 22595,
+    "total.total_price": 305035
+  },
+  "class": "photo",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "2026.06.17",
+    "invoice.due_date": "2026.07.01",
+    "invoice.number": "INV-2026-06453-56",
+    "invoice.purchase_order": "PO-5937-69",
+    "supplier.bank_account": "LB_0717-3345/RT",
+    "supplier.email": "accounts-receivable@tanjung-lab.example",
+    "supplier.name": "Tanjung Lab Equipment",
+    "total.subtotal_price": "2,824.40",
+    "total.tax_price": "225.95",
+    "total.total_price": "3,050.35"
+  },
+  "id": "inv-dev-0001",
+  "layout": "terse",
+  "line_items": [
+    {
+      "amount": "119.10",
+      "amount_minor": 11910,
+      "description": "Lab coat, cotton",
+      "quantity": "15",
+      "unit_price": "7.94"
+    },
+    {
+      "amount": "1,615.38",
+      "amount_minor": 161538,
+      "description": "Lab coat, cotton",
+      "quantity": "19",
+      "unit_price": "85.02"
+    },
+    {
+      "amount": "1,089.92",
+      "amount_minor": 108992,
+      "description": "Microcentrifuge tube 1.5 ml, bag",
+      "quantity": "16",
+      "unit_price": "68.12"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

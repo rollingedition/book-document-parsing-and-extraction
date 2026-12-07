@@ -1,0 +1,49 @@
+{
+ "script": "recordings/kind_text_06b_constrained.py",
+ "model": "Qwen/Qwen3-0.6B-GGUF Qwen3-0.6B-Q8_0.gguf (head 23749fef, sha256 9465e63a) with a /no_think line before the prompt + JSON-schema grammar (recordings/schema.py)",
+ "model_version": "23749fef",
+ "prompt_sha256": "receipt:afcff145ce03ea34dd59b60d0f2facb32dd8a3b2bc93d9d2badb229e13574b14 invoice:af44f8503f451d40a8fdf8bd7e3d5082f786721dd34a8b2df81ab702c0f90354",
+ "runtime": "llama-cpp-python 0.3.38",
+ "quantisation": "Q8_0",
+ "decoding": "llama.cpp JSON-schema grammar",
+ "schema_sha256": {
+  "receipt": "940eeedc80acb644d9d2f297ab580f23aa4f3369552cda99ec5a0df56c48519f",
+  "invoice": "fec0a48f32d132b2733e2e01ceff2ee83977e422ce102610c4755c0d636cd059"
+ },
+ "sampling": {
+  "temperature": 0,
+  "seed": 42,
+  "n_threads": 4,
+  "n_ctx": 4096,
+  "n_batch": 512
+ },
+ "logprobs": false,
+ "max_tokens": 1024,
+ "thinking": "off, /no_think line",
+ "machine": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "vcpus": 4,
+  "threads": 4
+ },
+ "llama_build": {
+  "llama_cpp_python": "0.3.38",
+  "system_info": "CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 |"
+ },
+ "packages": {
+  "llama-cpp-python": "0.3.38",
+  "pypdf": "7.2.0",
+  "pypdfium2": "5.15.2",
+  "rapidocr": "3.10.0",
+  "onnxruntime": "1.32.0",
+  "instructor": "1.18.0",
+  "openai": "3.61.0",
+  "httpx": "0.29.0",
+  "pydantic": "2.14.4",
+  "numpy": "2.5.5",
+  "Pillow": "13.0.0"
+ },
+ "created": "2026-12-05",
+ "outputs": [
+  "replies.jsonl"
+ ]
+}

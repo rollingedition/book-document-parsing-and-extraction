@@ -1,0 +1,11 @@
+<doctag><section_header_level_1><loc_67><loc_44><loc_146><loc_60>Dermaga Print Works INVOICE</section_header_level_1>
+<text><loc_67><loc_70><loc_216><loc_76>Email: accounts-receivable@dermaga-print.example</text>
+<text><loc_67><loc_76><loc_132><loc_82>Bank: PN:7730/1184-K</text>
+<text><loc_67><loc_84><loc_232><loc_90>Bill to: Lentera Kesehatan Komunitas, attn. Finance officer</text>
+<text><loc_335><loc_70><loc_429><loc_76>Invoice no. INV-2026-08501-87</text>
+<text><loc_353><loc_76><loc_419><loc_82>Date 06 August 2026</text>
+<text><loc_353><loc_83><loc_419><loc_89>Due 20 August 2026</text>
+<text><loc_342><loc_90><loc_407><loc_96>Your PO PO-5088-12</text>
+<otsl><loc_66><loc_123><loc_426><loc_190><fcel>Description<fcel>Qty<fcel>Unit price<fcel>Amount<nl><fcel>Letterhead, 100 sheets<fcel>8<fcel>221.500<fcel>1.772.000<nl><fcel>Poster A2, matte<fcel>12<fcel>345.000<fcel>4.140.000<nl><fcel>Poster A2, matte<fcel>8<fcel>359.000<fcel>2.872.000<nl><fcel>Flyer A5, full colour, 500<fcel>20<fcel>413.500<fcel>8.270.000<nl><fcel>Subtotal<ecel><fcel>17.054.000<ecel><nl><fcel>Tax<ecel><fcel>1.875.940<ecel><nl><fcel>Total due<ecel><fcel>18.929.940<ecel><nl></otsl>
+<page_footer><loc_227><loc_444><loc_261><loc_450>Page 1 of 1</page_footer>
+</doctag>

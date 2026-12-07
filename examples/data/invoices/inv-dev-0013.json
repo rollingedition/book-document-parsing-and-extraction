@@ -1,0 +1,83 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 288683,
+    "total.tax_price": 54850,
+    "total.total_price": 343533
+  },
+  "class": "born-digital",
+  "currency": "EUR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "EUR",
+    "invoice.date": "01 April 2026",
+    "invoice.due_date": "01 May 2026",
+    "invoice.number": "INV-2026-04365-50",
+    "invoice.purchase_order": "PO-3257-17",
+    "supplier.bank_account": "HT#6604/2871/ZE",
+    "supplier.email": "accounts-receivable@hollin-tech.example",
+    "supplier.name": "Hollin Technical Supplies",
+    "total.subtotal_price": "2.886,83",
+    "total.tax_price": "548,50",
+    "total.total_price": "3.435,33"
+  },
+  "id": "inv-dev-0013",
+  "layout": "ruled",
+  "line_items": [
+    {
+      "amount": "906,40",
+      "amount_minor": 90640,
+      "description": "Battery pack AA, pack of 8",
+      "quantity": "16",
+      "unit_price": "56,65"
+    },
+    {
+      "amount": "574,18",
+      "amount_minor": 57418,
+      "description": "Fuse assortment, box",
+      "quantity": "19",
+      "unit_price": "30,22"
+    },
+    {
+      "amount": "322,32",
+      "amount_minor": 32232,
+      "description": "Power strip, 6-way",
+      "quantity": "17",
+      "unit_price": "18,96"
+    },
+    {
+      "amount": "172,20",
+      "amount_minor": 17220,
+      "description": "Multimeter, handheld",
+      "quantity": "14",
+      "unit_price": "12,30"
+    },
+    {
+      "amount": "154,05",
+      "amount_minor": 15405,
+      "description": "Heat shrink tubing, set",
+      "quantity": "13",
+      "unit_price": "11,85"
+    },
+    {
+      "amount": "757,68",
+      "amount_minor": 75768,
+      "description": "Heat shrink tubing, set",
+      "quantity": "11",
+      "unit_price": "68,88"
+    }
+  ],
+  "number_format": "1.234,56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [
+      "HIDDEN-01 white on white",
+      "HIDDEN-02 at 1 pt",
+      "HIDDEN-03 clipped off the page",
+      "HIDDEN-04 under an image"
+    ],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

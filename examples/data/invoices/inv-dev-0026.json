@@ -1,0 +1,57 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 253992,
+    "total.tax_price": 20319,
+    "total.total_price": 274311
+  },
+  "class": "scanned",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "2026.10.02",
+    "invoice.due_date": "2026.10.16",
+    "invoice.number": "INV-2026-10162-89",
+    "invoice.purchase_order": "PO-2518-86",
+    "supplier.bank_account": "MP-55/0912-DX",
+    "supplier.email": "accounts-receivable@meridian-paper.example",
+    "supplier.name": "Meridian Paper Co",
+    "total.subtotal_price": "2,539.92",
+    "total.tax_price": "203.19",
+    "total.total_price": "2,743.11"
+  },
+  "id": "inv-dev-0026",
+  "layout": "terse",
+  "line_items": [
+    {
+      "amount": "1,234.44",
+      "amount_minor": 123444,
+      "description": "Placemat, kraft, pack",
+      "quantity": "18",
+      "unit_price": "68.58"
+    },
+    {
+      "amount": "706.08",
+      "amount_minor": 70608,
+      "description": "Towel roll, centre pull",
+      "quantity": "12",
+      "unit_price": "58.84"
+    },
+    {
+      "amount": "599.40",
+      "amount_minor": 59940,
+      "description": "Placemat, kraft, pack",
+      "quantity": "18",
+      "unit_price": "33.30"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

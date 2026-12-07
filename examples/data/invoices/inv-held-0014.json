@@ -1,0 +1,64 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 9302000,
+    "total.tax_price": 1023220,
+    "total.total_price": 10325220
+  },
+  "class": "photo",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "23 Mar 2026",
+    "invoice.due_date": "22 Apr 2026",
+    "invoice.number": "INV-2026-03318-24",
+    "invoice.purchase_order": "PO-1859-19",
+    "supplier.bank_account": "CL.9902-4413:V",
+    "supplier.email": "accounts-receivable@quillon-clean.example",
+    "supplier.name": "Quillon Cleaning Services",
+    "total.subtotal_price": "9.302.000",
+    "total.tax_price": "1.023.220",
+    "total.total_price": "10.325.220"
+  },
+  "id": "inv-held-0014",
+  "layout": "stacked",
+  "line_items": [
+    {
+      "amount": "4.240.000",
+      "amount_minor": 4240000,
+      "description": "Disinfectant spray 400 ml",
+      "quantity": "16",
+      "unit_price": "265.000"
+    },
+    {
+      "amount": "768.000",
+      "amount_minor": 768000,
+      "description": "Bin liner 120 l, roll",
+      "quantity": "12",
+      "unit_price": "64.000"
+    },
+    {
+      "amount": "3.924.000",
+      "amount_minor": 3924000,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "9",
+      "unit_price": "436.000"
+    },
+    {
+      "amount": "370.000",
+      "amount_minor": 370000,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "20",
+      "unit_price": "18.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

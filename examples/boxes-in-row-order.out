@@ -1,0 +1,8 @@
+receipts: 20
+RapidOCR line-matched CER: 6.2%
+whole-page CER, boxes sorted by center: 21.1%
+whole-page CER, boxes in row order: 5.5%
+joined lines: 136
+joined lines spanning more than one printed row: 2
+rcp-dev-0007, joined line spanning printed rows: SubTotal: 63,636 epes
+printed rows on that joined line: 2

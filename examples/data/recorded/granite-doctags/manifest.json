@@ -1,0 +1,46 @@
+{
+ "script": "recordings/group_a_granite.py",
+ "model": "ibm-granite/granite-docling-258M",
+ "model_version": "cfc93c2fafd4b19bc7ea2f4206d4579d0ab9de6a",
+ "prompt_sha256": "c1887a42d2cd57fcdbdfd199334b95818d679eb3f36735449bd57b38adb9f0db",
+ "licence": "apache-2.0",
+ "items": 20,
+ "pages_chosen_with": "numpy default_rng(seed=0) over the dev invoice pages",
+ "settings": {
+  "pipeline": "VlmPipeline",
+  "spec": "GRANITEDOCLING_TRANSFORMERS (transformers)",
+  "enable_remote_services": false
+ },
+ "threads": 2,
+ "machine": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "vcpus": 4,
+  "threads": 2
+ },
+ "seed": 0,
+ "docling": "2.155.0",
+ "created": "2026-12-05",
+ "outputs": [
+  "inv-dev-0001-p000.doctags.txt",
+  "inv-dev-0002-p000.doctags.txt",
+  "inv-dev-0003-p001.doctags.txt",
+  "inv-dev-0007-p000.doctags.txt",
+  "inv-dev-0010-p001.doctags.txt",
+  "inv-dev-0012-p001.doctags.txt",
+  "inv-dev-0022-p001.doctags.txt",
+  "inv-dev-0024-p001.doctags.txt",
+  "inv-dev-0027-p000.doctags.txt",
+  "inv-dev-0029-p001.doctags.txt",
+  "inv-dev-0031-p000.doctags.txt",
+  "inv-dev-0032-p000.doctags.txt",
+  "inv-dev-0035-p000.doctags.txt",
+  "inv-dev-0038-p000.doctags.txt",
+  "inv-dev-0040-p001.doctags.txt",
+  "inv-dev-0042-p000.doctags.txt",
+  "inv-dev-0049-p000.doctags.txt",
+  "inv-dev-0055-p000.doctags.txt",
+  "inv-dev-0056-p000.doctags.txt",
+  "inv-dev-0058-p000.doctags.txt",
+  "pages.json"
+ ]
+}

@@ -1,0 +1,12 @@
+CORD: A Consolidated Receipt Dataset for Post-OCR Parsing (CORD v2)
+
+Dataset: naver-clova-ix/cord-v2, revision 7f0115a4b758a71d6473b8d085751692da2fef98
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0), full text in CC-BY-4.0.txt
+Source: https://huggingface.co/datasets/naver-clova-ix/cord-v2 and https://github.com/clovaai/cord
+
+Citation:
+Seunghyun Park, Seung Shin, Bado Lee, Junyeop Lee, Jaeheung Surh, Minjoon Seo and Hwalsuk Lee (2019).
+"CORD: A Consolidated Receipt Dataset for Post-OCR Parsing." NeurIPS 2019 Workshop on Document Intelligence.
+
+Changes: images were scaled to a maximum side of 960 px and re-encoded as JPEG (quality 90). Labels are
+shipped as published (gt_parse and valid_line), with the source image size kept beside the shipped size.

@@ -1,0 +1,97 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 334718,
+    "total.tax_price": 63596,
+    "total.total_price": 399314
+  },
+  "class": "born-digital",
+  "currency": "EUR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "EUR",
+    "invoice.date": "2026.11.17",
+    "invoice.due_date": "2026.12.17",
+    "invoice.number": "INV-2026-11519-25",
+    "invoice.purchase_order": "PO-2073-85",
+    "supplier.bank_account": "HT#6604/2871/ZE",
+    "supplier.email": "accounts-receivable@hollin-tech.example",
+    "supplier.name": "Hollin Technical Supplies",
+    "total.subtotal_price": "3.347,18",
+    "total.tax_price": "635,96",
+    "total.total_price": "3.993,14"
+  },
+  "id": "inv-held-0049",
+  "layout": "terse",
+  "line_items": [
+    {
+      "amount": "75,22",
+      "amount_minor": 7522,
+      "description": "Multimeter, handheld",
+      "quantity": "1",
+      "unit_price": "75,22"
+    },
+    {
+      "amount": "797,85",
+      "amount_minor": 79785,
+      "description": "Power strip, 6-way",
+      "quantity": "15",
+      "unit_price": "53,19"
+    },
+    {
+      "amount": "54,24",
+      "amount_minor": 5424,
+      "description": "Multimeter, handheld",
+      "quantity": "6",
+      "unit_price": "9,04"
+    },
+    {
+      "amount": "396,20",
+      "amount_minor": 39620,
+      "description": "Soldering wire 0.8 mm, roll",
+      "quantity": "14",
+      "unit_price": "28,30"
+    },
+    {
+      "amount": "953,55",
+      "amount_minor": 95355,
+      "description": "Fuse assortment, box",
+      "quantity": "13",
+      "unit_price": "73,35"
+    },
+    {
+      "amount": "101,40",
+      "amount_minor": 10140,
+      "description": "Heat shrink tubing, set",
+      "quantity": "3",
+      "unit_price": "33,80"
+    },
+    {
+      "amount": "935,48",
+      "amount_minor": 93548,
+      "description": "Soldering wire 0.8 mm, roll",
+      "quantity": "13",
+      "unit_price": "71,96"
+    },
+    {
+      "amount": "33,24",
+      "amount_minor": 3324,
+      "description": "Heat shrink tubing, set",
+      "quantity": "6",
+      "unit_price": "5,54"
+    }
+  ],
+  "number_format": "1.234,56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": "3.983,14",
+    "hidden_text": [
+      "HIDDEN-01 white on white",
+      "HIDDEN-02 at 1 pt",
+      "HIDDEN-03 clipped off the page",
+      "HIDDEN-04 under an image"
+    ],
+    "missing_fields": [],
+    "total_mismatch": true
+  },
+  "split": "held"
+}

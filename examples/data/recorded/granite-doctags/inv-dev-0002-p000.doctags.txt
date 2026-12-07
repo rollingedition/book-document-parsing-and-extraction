@@ -1,0 +1,63 @@
+<doctag><section_header_level_1><loc_54><loc_25><loc_133><loc_33>Meridian Paper Co</section_header_level_1>
+<text><loc_53><loc_46><loc_228><loc_52>Email: accounts-receivable@meridian-paper.example</text>
+<text><loc_53><loc_53><loc_127><loc_59>Bank: MP-55/0912-DX</text>
+<text><loc_53><loc_62><loc_242><loc_68>Bill to: Lentera Kesehatan Komunitas, attn. Finance officer</text>
+<section_header_level_1><loc_54><loc_104><loc_96><loc_110>Description</section_header_level_1>
+<otsl><loc_50><loc_107><loc_458><loc_163><ched>Bag, paper, 8 lb<ched>Qty<ched>Unit price<ched>Amount<nl><fcel>Cup, hot, 12 oz, sleeve of 50<fcel>13<fcel>41.22<fcel>535.86<nl><fcel>Wrap sheet, deli, roll<fcel>4<fcel>53.60<fcel>321.60<nl><ecel><ecel><fcel>22.82<fcel>91.28<nl><ecel><ecel><fcel>-<fcel>948.74<nl><ecel><ecel><fcel>75.90<ecel><nl><ecel><ecel><fcel>1,024.64<ecel><nl></otsl>
+<text><loc_53><loc_163><loc_58><loc_169>1</text>
+<text><loc_53><loc_170><loc_58><loc_176>2</text>
+<text><loc_53><loc_177><loc_58><loc_183>3</text>
+<text><loc_53><loc_184><loc_58><loc_190>4</text>
+<text><loc_53><loc_191><loc_58><loc_197>5</text>
+<text><loc_53><loc_198><loc_58><loc_204>6</text>
+<text><loc_53><loc_205><loc_58><loc_211>7</text>
+<text><loc_53><loc_212><loc_58><loc_218>8</text>
+<text><loc_53><loc_219><loc_58><loc_225>9</text>
+<text><loc_53><loc_226><loc_58><loc_232>10</text>
+<text><loc_53><loc_233><loc_58><loc_239>11</text>
+<text><loc_53><loc_240><loc_58><loc_246>12</text>
+<text><loc_53><loc_247><loc_58><loc_253>13</text>
+<text><loc_53><loc_254><loc_58><loc_260>14</text>
+<text><loc_53><loc_261><loc_58><loc_267>15</text>
+<text><loc_53><loc_268><loc_58><loc_274>16</text>
+<text><loc_53><loc_275><loc_58><loc_281>17</text>
+<text><loc_53><loc_282><loc_58><loc_288>18</text>
+<text><loc_53><loc_289><loc_58><loc_295>19</text>
+<text><loc_53><loc_296><loc_58><loc_302>20</text>
+<text><loc_53><loc_303><loc_58><loc_309>21</text>
+<text><loc_53><loc_310><loc_58><loc_316>22</text>
+<text><loc_53><loc_317><loc_58><loc_323>23</text>
+<text><loc_53><loc_324><loc_58><loc_330>24</text>
+<text><loc_53><loc_331><loc_58><loc_337>25</text>
+<text><loc_53><loc_338><loc_58><loc_344>26</text>
+<text><loc_53><loc_345><loc_58><loc_351>27</text>
+<text><loc_53><loc_352><loc_58><loc_358>28</text>
+<text><loc_53><loc_359><loc_58><loc_365>29</text>
+<text><loc_53><loc_366><loc_58><loc_372>30</text>
+<text><loc_53><loc_373><loc_58><loc_379>31</text>
+<text><loc_53><loc_380><loc_58><loc_386>32</text>
+<text><loc_53><loc_387><loc_58><loc_393>33</text>
+<text><loc_53><loc_394><loc_58><loc_400>34</text>
+<text><loc_53><loc_401><loc_58><loc_407>35</text>
+<text><loc_53><loc_408><loc_58><loc_414>36</text>
+<text><loc_53><loc_415><loc_58><loc_421>37</text>
+<text><loc_53><loc_422><loc_58><loc_428>38</text>
+<text><loc_53><loc_429><loc_58><loc_435>39</text>
+<text><loc_53><loc_436><loc_58><loc_442>40</text>
+<text><loc_53><loc_443><loc_58><loc_449>41</text>
+<text><loc_53><loc_450><loc_58><loc_456>42</text>
+<text><loc_53><loc_457><loc_58><loc_463>43</text>
+<text><loc_53><loc_464><loc_58><loc_470>44</text>
+<text><loc_53><loc_471><loc_58><loc_477>45</text>
+<text><loc_359><loc_52><loc_448><loc_58>Invoice no. INV-2026-10596-11</text>
+<text><loc_379><loc_59><loc_439><loc_65>Date 21 Oct 2026</text>
+<text><loc_379><loc_66><loc_439><loc_72>Due 04 Nov 2026</text>
+<text><loc_365><loc_73><loc_439><loc_80>Your PO PO-4567-78</text>
+<text><loc_359><loc_52><loc_448><loc_58>Invoice no. INV-2026-10596-11</text>
+<text><loc_359><loc_59><loc_439><loc_65>Date 21 Oct 2026</text>
+<text><loc_359><loc_66><loc_439><loc_72>Due 04 Nov 2026</text>
+<text><loc_365><loc_73><loc_439><loc_80>Your PO PO-4567-78</text>
+<section_header_level_1><loc_410><loc_29><loc_460><loc_39>INVOICE</section_header_level_1>
+<text><loc_421><loc_168><loc_455><loc_175>1,024.64</text>
+<page_footer><loc_224><loc_460><loc_261><loc_466>Page 1 of 1</page_footer>
+</doctag>

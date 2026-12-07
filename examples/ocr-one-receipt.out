@@ -1,0 +1,15 @@
+receipt: rcp-dev-0000
+text boxes found: 12
+lines read: 6
+mean confidence: 0.988
+lines below the cut-off of 0.8: 0
+model input, one line per row:
+1 REAL GANACHE 16,500
+1 EGG TART 13,000
+1 PIZZA TOAST 16,000
+TOTAL 45,500
+CASH 50,000
+CHANGE 4,500
+total's line: 4 of 6
+total's line text: TOTAL 45,500
+total's line confidence: 1.000

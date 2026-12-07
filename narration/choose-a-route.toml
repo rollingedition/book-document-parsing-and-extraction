@@ -1,0 +1,65 @@
+# Chapter choose-a-route's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so
+# writers working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[terms]
+"4B" = "four B"
+"0.6B" = "zero point six B"
+"0.002" = "zero point zero zero two"
+"95%" = "95 percent"
+"chapter-1-4b" = "chapter one, four B"
+"chapter-1-06b" = "chapter one, zero point six B"
+"docling-4b" = "Docling, four B"
+"docling-slim" = "docling slim"
+"vlm-2b" = "V L M, two B"
+"Qwen3-4B-Instruct-2507" = "Qwen three, four B, instruct, twenty five oh seven"
+"Qwen3-0.6B" = "Qwen three, zero point six B"
+"Qwen3.5-2B" = "Qwen three point five, two B"
+"pypdf" = "pie P D F"
+"RapidOCR" = "Rapid O C R"
+"logprobs" = "log probs"
+"1,024" = "one thousand twenty-four"
+"1024" = "one thousand twenty-four"
+
+[words]
+
+[examples.route-scoreboard]
+say = "This example scores every route on the one hundred dev documents, and pairs each route against the best single route on the documents both cover. It prints each route's valid replies, its replies cut off at the token limit, and its document accuracy. For each route it also prints the difference in validity and in document accuracy, with a 95 percent interval over documents, and the field difference on the documents that both routes parse validly. A difference counts as established only where its interval excludes zero, and the example prints the interval beside it so the reader can check."
+
+[examples.route-by-class]
+say = "This example breaks the dev documents into three classes: receipts, born-digital invoices and invoice images, which are the scanned and photographed invoices together. For each class and route it prints the number of documents, the valid replies, the replies cut off at the token limit, and, for every field, the number of documents on which that field is right. Its paired document-accuracy differences carry an interval beside them. The per-field counts are descriptive. The example names no winner from them."
+
+[examples.held-out-once]
+say = "This example runs the router and the single route once on the one hundred held-out documents. It first reads each class's route from the dev scores, and it stops if a dev route was never recorded on held-out for its class. It prints the recording each class's held-out replies came from, then the two runs' valid replies and document accuracy, and the router minus single route differences in validity, in document accuracy, and in fields on the documents both runs read validly, each with its interval. Then it runs the review queue on the held-out receipts at the cut chosen on dev. The queue reads the 4B receipts, because the vision model has no logprobs, and it is reported as its own result. It counts the receipts sent to a person, split into invalid replies sent whole and valid receipts sent at the cut. It counts the wrong fields the queue catches and misses, and the receipts that pass with a wrong field. It compares those with a random pick of the same number of receipts, taken in expectation, and it prints the queue's paired difference with its interval."
+
+[examples.seconds-per-page]
+say = "This example times the model calls for each route and class on the dev documents, in a timing pass recorded after the other recordings on the machine it names. It counts model calls only, per page, and it does not time reading the file, such as OCR or Docling. For each route and class it prints the documents timed, the median seconds per page, and the median prompt, completion and image tokens per page. The vision route's image tokens are counted here, beside its text prompt tokens. It prints the router's median seconds for each class, and its dev-weighted mean over the one hundred dev documents."
+
+[examples.route-accuracy-by-seconds]
+say = "This example draws the figure. It plots one point for each route and class: the dev document accuracy on the vertical axis, against the median seconds per page across. Each point carries its documents timed beside its median. The router's routes are in the accent color and the other routes are in ink, so the figure shows the trade between accuracy and time that the router makes. The example prints the same points as text, so the figure's numbers can be checked."
+
+[[tables]]
+section = "routes-side-by-side"
+starts = "| Route |"
+say = "A table of four routes, one row each: the 4B route, the 0.6B route, Docling and the vision model. Each row gives the number of documents the route covers, its valid replies out of that number, and its replies cut off at the token limit out of that number."
+
+[[tables]]
+section = "routes-side-by-side"
+starts = "| Comparison, dev |"
+say = "A table of the paired differences on the dev set, each against the 4B route. Four rows: the 0.6B route's validity and its document accuracy against all one hundred documents, then Docling's document accuracy on its sixty invoices, and Docling's field accuracy on the documents both routes read validly. Each row gives the difference, its 95 percent interval from low to high, and the number of documents it covers."
+
+[[tables]]
+section = "winners-by-field-and-class"
+starts = "| Class and comparison |"
+say = "A table of the paired differences by class. Receipts come first: the vision model against the 4B route on validity, on document accuracy, and on fields on the documents both read validly, then the 0.6B route against the 4B route. Born-digital invoices come next, with Docling and then the 0.6B route against the 4B route, on document accuracy. Invoice images come last, with Docling and the 0.6B route against the 4B route on document accuracy. Each row gives the difference, its 95 percent interval, and the number of documents."
+
+[[tables]]
+section = "report-held-out-once"
+starts = "| Measure, held-out |"
+say = "A table of the router against the single route on the one hundred held-out documents. Three rows: validity, document accuracy, and field accuracy on the documents both runs read validly. Each row gives the router minus single route difference, its 95 percent interval from low to high, and the number of documents it covers."
+
+[[tables]]
+section = "report-held-out-once"
+starts = "| Queue measure, held-out receipts |"
+say = "A table of the review queue's counts on the held-out receipts, one row each. It gives the receipts sent to a person, the invalid replies sent whole, and the valid receipts sent at the cut. It gives the wrong scalar fields on the valid receipts, the wrong fields the queue caught and missed, and the receipts with a wrong field with no queue, with the queue, and left unsent by a random pick of the same size. The random count is an expected value."

@@ -1,0 +1,331 @@
+# The terms this book defines, each quoted from its own section (writing standards W-77 to W-80).
+
+context = "document-parsing"                 # the context of every concept below that names none of its own
+
+
+[[concepts]]
+id = "route"
+term = "route"
+definition = "A way to read the page, a model and a decoding, joined together, make a route."
+section = "the-rough-pipeline"
+
+[concepts.relations]
+prerequisite-of = ["router"]
+
+[[concepts]]
+id = "router"
+term = "router"
+definition = "A router is a rule that reads a document's class and sends it to one route."
+section = "route-with-triage"
+
+[[concepts]]
+id = "text-layer"
+term = "text layer"
+definition = "A born-digital PDF stores its characters with their positions on the page, and that stored set of characters is the text layer."
+section = "the-rough-pipeline"
+
+[concepts.relations]
+prerequisite-of = ["born-digital", "hidden-text"]
+
+[[concepts]]
+id = "constrained-decoding"
+term = "constrained decoding"
+definition = "Constrained decoding means the model may choose only tokens that keep the reply valid against a grammar."
+section = "ask-a-model-for-fields"
+
+[concepts.relations]
+contrasts-with = ["free-decoding"]
+
+[[concepts]]
+id = "free-decoding"
+term = "free decoding"
+definition = "Free decoding means nothing constrains the output: the prompt describes a JSON reply, and the model may write any token."
+section = "ask-a-model-for-fields"
+
+[concepts.relations]
+close-to = ["https://rollingedition.com/concepts/large-language-models/free-decoding"]
+
+[[concepts]]
+id = "required-field"
+term = "required field"
+aliases = ["required key"]
+definition = "A required field must hold a value."
+section = "ask-a-model-for-fields"
+
+[concepts.relations]
+prerequisite-of = ["invalid-reply"]
+
+[[concepts]]
+id = "invalid-reply"
+term = "invalid reply"
+definition = "If the reply does not parse, or it breaks the schema, the reply is invalid"
+section = "ask-a-model-for-fields"
+
+[[concepts]]
+id = "line-item"
+term = "line item"
+definition = "A line item is a description and an amount"
+section = "match-line-items-one-to-one"
+
+[[concepts]]
+id = "missing-value"
+term = "missing value"
+aliases = ["missing field"]
+definition = "When the truth has a value and the reply has none, the field is missing."
+section = "a-match-rule-for-each-field"
+
+[[concepts]]
+id = "wrong-value"
+term = "wrong value"
+aliases = ["wrong field"]
+definition = "When both have values and the values differ, the field is wrong."
+section = "a-match-rule-for-each-field"
+
+[[concepts]]
+id = "extra-value"
+term = "extra value"
+definition = "An extra value is a value the truth does not have under that field."
+section = "missing-wrong-and-extra"
+
+[[concepts]]
+id = "interval"
+term = "interval"
+definition = "an interval says how far the score could move from one sample to another"
+section = "intervals-over-documents"
+
+[concepts.relations]
+prerequisite-of = ["bootstrap"]
+close-to = ["https://rollingedition.com/concepts/artificial-intelligence/interval", "https://rollingedition.com/concepts/llm-observability/interval"]
+
+[[concepts]]
+id = "bootstrap"
+term = "bootstrap"
+definition = "The interval here is a 95% percentile bootstrap over documents, which follows the companion book *Evaluating LLM Applications*, chapter 8: we draw the documents with replacement, 2,000 times, take the mean of each draw, and report the 2.5th and 97.5th percentiles of those means."
+section = "intervals-over-documents"
+
+[concepts.relations]
+close-to = ["https://rollingedition.com/concepts/search-and-recommendation/bootstrap"]
+
+[[concepts]]
+id = "grammar"
+term = "grammar"
+definition = "A grammar is a set of rules for which tokens may come next, so it changes what the model can write, not what it should write."
+section = "constrain-decoding-with-a-grammar"
+
+[concepts.relations]
+prerequisite-of = ["constrained-decoding"]
+
+[[concepts]]
+id = "paired-difference"
+term = "paired difference"
+definition = "Each document gives one difference, constrained minus free, in whether its reply is valid, and the mean of those differences is the paired difference."
+section = "constrain-decoding-with-a-grammar"
+
+[concepts.relations]
+same-as = ["https://rollingedition.com/concepts/artificial-intelligence/paired-difference"]
+close-to = ["https://rollingedition.com/concepts/artificial-intelligence/paired-comparison", "https://rollingedition.com/concepts/llm-evaluation/paired-difference"]
+
+[[concepts]]
+id = "retry-loop"
+term = "retry loop"
+definition = "The retry loop sends a failed reply back with pydantic's error message and asks again, until a reply validates or the caller's limit runs out."
+section = "validate-and-retry-with-instructor"
+applies_to = ["instructor"]
+
+[[concepts]]
+id = "content-stream"
+term = "content stream"
+definition = "A PDF file is a set of pages, and each page is drawn by a content stream: a list of operators that place text, paths and images at positions on the page."
+section = "what-a-pdf-holds"
+
+[concepts.relations]
+prerequisite-of = ["text-layer", "triage"]
+
+[[concepts]]
+id = "born-digital"
+term = "born-digital"
+definition = "A born-digital document has a text layer and no large image over it."
+section = "triage-the-inbox"
+
+[concepts.relations]
+contrasts-with = ["scanned-document"]
+
+[[concepts]]
+id = "scanned-document"
+term = "scanned document"
+definition = "A scanned document is a page image with no text layer."
+section = "triage-the-inbox"
+
+[[concepts]]
+id = "triage"
+term = "triage"
+definition = "Triage sorts each document as born-digital or scanned, from two things it reads on each page with pdfplumber: the number of text characters on the page, and the share of the page the largest image covers."
+section = "triage-the-inbox"
+applies_to = ["pdfplumber"]
+
+[[concepts]]
+id = "nfkc"
+term = "NFKC"
+definition = "Each text is folded with NFKC, a Unicode normalization that maps compatibility characters, such as ligatures, to the plain letters they stand for."
+section = "reading-order-and-ligatures"
+
+[[concepts]]
+id = "hidden-text"
+term = "hidden text"
+definition = "Hidden text is text in a born-digital PDF's text layer that the page does not show."
+section = "hidden-text"
+
+[[concepts]]
+id = "detector"
+term = "detector"
+definition = "A detector finds the regions of the page that hold text and draws a box around each one."
+section = "detect-rotate-recognize"
+
+[[concepts]]
+id = "ocr"
+term = "optical character recognition"
+aliases = ["OCR"]
+definition = "An optical character recognition (OCR) engine reads the text in a page image: a detector finds the text regions, a direction classifier turns any upside-down region, and a recognizer reads each one."
+section = "detect-rotate-recognize"
+
+[[concepts]]
+id = "character-error-rate"
+term = "character error rate"
+aliases = ["CER"]
+definition = "The character error rate, or CER, is the number of edits needed to turn what the engine read into what the page printed, divided by the number of characters printed."
+section = "character-error-rate"
+
+[[concepts]]
+id = "layout-model"
+term = "layout model"
+definition = "A layout model first draws a box around each block on the page and gives it a label, such as a section header, a text block, a list item, a table or a footnote."
+section = "doclings-standard-pipeline"
+
+[concepts.relations]
+prerequisite-of = ["docling-document"]
+
+[[concepts]]
+id = "docling-document"
+term = "DoclingDocument"
+definition = "The DoclingDocument is a tree of elements."
+section = "the-docling-document"
+applies_to = ["docling-core"]
+
+[concepts.relations]
+prerequisite-of = ["doctags"]
+
+[[concepts]]
+id = "provenance"
+term = "provenance"
+definition = "An element's page number and box are its provenance."
+section = "the-docling-document"
+applies_to = ["docling-core"]
+
+[concepts.relations]
+close-to = ["https://rollingedition.com/concepts/data-governance/provenance"]
+
+[[concepts]]
+id = "tableformer"
+term = "TableFormer"
+definition = "TableFormer, the accurate variant used here, predicts each table's cells from the table's image."
+section = "table-structure"
+applies_to = ["docling-ibm-models"]
+
+[[concepts]]
+id = "doctags"
+term = "DocTags"
+definition = "DocTags, a markup that records each element with its content and its location"
+section = "a-vision-model-as-parser"
+
+[[concepts]]
+id = "image-tokens"
+term = "image tokens"
+definition = "Image tokens are the units the model's processor makes from the picture before the text is read"
+section = "seconds-and-tokens-per-page"
+
+[[concepts]]
+id = "null"
+term = "null"
+aliases = ["optional key"]
+definition = "An optional field holds null, and null means one thing only: the value is not on the document."
+section = "ask-a-model-for-fields"
+
+[[concepts]]
+id = "confidence-for-each-field"
+term = "confidence for each field"
+definition = "A confidence for each field ranks the fields, so that a queue can send the least certain ones to a person."
+section = "a-confidence-for-each-field"
+
+[[concepts]]
+id = "held-out-set"
+term = "held-out set"
+definition = "The held-out set is the share of documents kept out of every choice: no rule or cut is set on it, and it is read only for the book's final check."
+section = "report-held-out-once"
+
+[concepts.relations]
+close-to = ["https://rollingedition.com/concepts/llm-evaluation/held-out"]
+
+[[concepts]]
+id = "late-interaction"
+term = "late interaction"
+definition = "Late interaction keeps one vector per token instead and postpones the comparison until a query arrives."
+section = "late-interaction-on-page-images"
+
+[concepts.relations]
+prerequisite-of = ["maxsim", "pool-factor", "skipping-extraction"]
+same-as = ["https://rollingedition.com/concepts/search-and-recommendation/late-interaction"]
+
+[[concepts]]
+id = "maxsim"
+term = "MaxSim"
+definition = "MaxSim is the score in which each query vector finds its best match among the page's vectors and the best matches are added up ([the Primer's MaxSim](https://rollingedition.com/concepts/search-and-recommendation/maxsim))."
+section = "late-interaction-on-page-images"
+
+[concepts.relations]
+same-as = ["https://rollingedition.com/concepts/search-and-recommendation/maxsim"]
+
+[[concepts]]
+id = "recall-at-five"
+term = "Recall at five"
+aliases = ["recall@5"]
+definition = "Recall at five is the share of a query's relevant pages that land in the top five ([the Primer's recall at k](https://rollingedition.com/concepts/search-and-recommendation/recall-at-k))."
+section = "one-model-two-inputs"
+
+[concepts.relations]
+close-to = ["https://rollingedition.com/concepts/search-and-recommendation/recall-at-k"]
+
+[[concepts]]
+id = "pool-factor"
+term = "pool factor"
+definition = "The pool factor says how many page vectors are merged into each stored vector: factor 2 keeps about half of them, and factor 4 about a quarter."
+section = "the-index-size"
+
+[[concepts]]
+id = "skipping-extraction"
+term = "skipping extraction"
+aliases = ["skip extraction"]
+definition = "Skipping extraction means indexing the page image instead of the text that parsing writes out."
+section = "when-to-skip-extraction"
+
+[[concepts]]
+id = "untrusted-file"
+term = "untrusted file"
+definition = "An untrusted file, such as an invoice from a supplier, is one whose page count, size and reading time the pipeline cannot vouch for, so it must reject the file or stop reading it."
+section = "limit-untrusted-files"
+
+[[concepts]]
+id = "document-accuracy"
+term = "document accuracy"
+definition = "Document accuracy is the share of scored fields that are right on each document, averaged over the documents."
+section = "intervals-over-documents"
+
+[[concepts]]
+id = "gate"
+term = "gate"
+definition = "A gate is a rule that stops a change from merging"
+section = "gate-on-field-accuracy-and-recall"
+
+[concepts.relations]
+same-as = ["https://rollingedition.com/concepts/llm-evaluation/gate"]
+close-to = ["https://rollingedition.com/concepts/data-governance/gate"]
+

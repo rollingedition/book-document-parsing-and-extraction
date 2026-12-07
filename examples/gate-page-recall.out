@@ -1,0 +1,10 @@
+judged queries: 133
+pages in index: 244
+vectors per page, current: 684.238
+vectors per page, release: 171.496
+recall@5, current (mean over queries): 0.671
+recall@5, release (mean over queries): 0.667
+paired difference, release minus current: -0.005
+95% interval low: -0.013
+95% interval high: 0.001
+gate verdict: passes

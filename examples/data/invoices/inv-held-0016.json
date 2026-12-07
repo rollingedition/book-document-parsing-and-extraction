@@ -1,0 +1,73 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 9378000,
+    "total.tax_price": 1031580,
+    "total.total_price": 10409580
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "2026-02-22",
+    "invoice.due_date": "2026-04-08",
+    "invoice.number": "INV-2026-02224-79",
+    "invoice.purchase_order": null,
+    "supplier.bank_account": "AG~3081.5520.P",
+    "supplier.email": "accounts-receivable@anggrek-mart.example",
+    "supplier.name": "Mart Kantor Anggrek",
+    "total.subtotal_price": "9.378.000",
+    "total.tax_price": "1.031.580",
+    "total.total_price": "10.409.580"
+  },
+  "id": "inv-held-0016",
+  "layout": "band",
+  "line_items": [
+    {
+      "amount": "1.080.000",
+      "amount_minor": 1080000,
+      "description": "Tissue box, 2-ply",
+      "quantity": "16",
+      "unit_price": "67.500"
+    },
+    {
+      "amount": "1.071.000",
+      "amount_minor": 1071000,
+      "description": "Kitchen towel, roll",
+      "quantity": "7",
+      "unit_price": "153.000"
+    },
+    {
+      "amount": "6.090.000",
+      "amount_minor": 6090000,
+      "description": "Sugar, sachet box",
+      "quantity": "14",
+      "unit_price": "435.000"
+    },
+    {
+      "amount": "225.000",
+      "amount_minor": 225000,
+      "description": "Sugar, sachet box",
+      "quantity": "15",
+      "unit_price": "15.000"
+    },
+    {
+      "amount": "912.000",
+      "amount_minor": 912000,
+      "description": "Drinking water, 19 l",
+      "quantity": "19",
+      "unit_price": "48.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [
+      "invoice.purchase_order"
+    ],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

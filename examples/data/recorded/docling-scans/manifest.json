@@ -1,0 +1,48 @@
+{
+ "script": "recordings/group_a_docling.py",
+ "model": "docling-project/docling-layout-heron + docling-project/docling-models (TableFormer accurate)",
+ "model_version": "layout 8f39ad3c0b4c58e9c2d2c84a38465abf757272d8; models fc0f2d45e2218ea24bce5045f58a389aed16dc23",
+ "prompt_sha256": "none",
+ "items": 20,
+ "pages": 26,
+ "licence": "apache-2.0 (Heron); cdla-permissive-2.0 (TableFormer); OCR engine per its package",
+ "docling": "2.155.0",
+ "ocr_engine": "auto",
+ "ocr_resolved": "rapidocr, onnxruntime backend (the log names it; the rapidocr models ship in its package)",
+ "settings": {
+  "do_table_structure": true,
+  "table_mode": "accurate",
+  "do_ocr": true,
+  "enable_remote_services": false
+ },
+ "threads": 2,
+ "machine": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "vcpus": 4,
+  "threads": 2
+ },
+ "seed": 0,
+ "created": "2026-12-05",
+ "outputs": [
+  "inv-dev-0000.json.gz",
+  "inv-dev-0002.json.gz",
+  "inv-dev-0005.json.gz",
+  "inv-dev-0007.json.gz",
+  "inv-dev-0008.json.gz",
+  "inv-dev-0011.json.gz",
+  "inv-dev-0019.json.gz",
+  "inv-dev-0024.json.gz",
+  "inv-dev-0025.json.gz",
+  "inv-dev-0026.json.gz",
+  "inv-dev-0028.json.gz",
+  "inv-dev-0029.json.gz",
+  "inv-dev-0031.json.gz",
+  "inv-dev-0034.json.gz",
+  "inv-dev-0039.json.gz",
+  "inv-dev-0042.json.gz",
+  "inv-dev-0043.json.gz",
+  "inv-dev-0044.json.gz",
+  "inv-dev-0053.json.gz",
+  "inv-dev-0054.json.gz"
+ ]
+}

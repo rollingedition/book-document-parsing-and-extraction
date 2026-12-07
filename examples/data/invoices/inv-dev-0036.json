@@ -1,0 +1,94 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 270738,
+    "total.tax_price": 21659,
+    "total.total_price": 292397
+  },
+  "class": "photo",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "2026.01.04",
+    "invoice.due_date": "2026.02.03",
+    "invoice.number": "INV-2026-01409-39",
+    "invoice.purchase_order": null,
+    "supplier.bank_account": "LB_0717-3345/RT",
+    "supplier.email": "accounts-receivable@tanjung-lab.example",
+    "supplier.name": "Tanjung Lab Equipment",
+    "total.subtotal_price": "2,707.38",
+    "total.tax_price": "216.59",
+    "total.total_price": "2,923.97"
+  },
+  "id": "inv-dev-0036",
+  "layout": "terse",
+  "line_items": [
+    {
+      "amount": "311.16",
+      "amount_minor": 31116,
+      "description": "Beaker 250 ml, glass",
+      "quantity": "4",
+      "unit_price": "77.79"
+    },
+    {
+      "amount": "886.72",
+      "amount_minor": 88672,
+      "description": "Microcentrifuge tube 1.5 ml, bag",
+      "quantity": "16",
+      "unit_price": "55.42"
+    },
+    {
+      "amount": "82.95",
+      "amount_minor": 8295,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "1",
+      "unit_price": "82.95"
+    },
+    {
+      "amount": "202.96",
+      "amount_minor": 20296,
+      "description": "Lab coat, cotton",
+      "quantity": "4",
+      "unit_price": "50.74"
+    },
+    {
+      "amount": "31.79",
+      "amount_minor": 3179,
+      "description": "Microcentrifuge tube 1.5 ml, bag",
+      "quantity": "11",
+      "unit_price": "2.89"
+    },
+    {
+      "amount": "398.32",
+      "amount_minor": 39832,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "8",
+      "unit_price": "49.79"
+    },
+    {
+      "amount": "343.80",
+      "amount_minor": 34380,
+      "description": "pH strip, range 4-7",
+      "quantity": "10",
+      "unit_price": "34.38"
+    },
+    {
+      "amount": "449.68",
+      "amount_minor": 44968,
+      "description": "Weighing boat, pack",
+      "quantity": "7",
+      "unit_price": "64.24"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [
+      "invoice.purchase_order"
+    ],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

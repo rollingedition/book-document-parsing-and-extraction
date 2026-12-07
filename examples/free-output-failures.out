@@ -1,0 +1,43 @@
+text-4b-free replies: 100
+text-4b-free with a think block: 0
+text-4b-free with a non-empty think block: 0
+text-4b-free read as JSON before stripping: 82
+text-4b-free read as JSON after stripping: 82
+text-4b-free valid: 64
+text-4b-free, reached the token limit: 18
+text-4b-free, cut off at the token limit but valid: 0
+text-4b-free, cut off at the token limit but valid, IDs: none
+text-4b-free, failed by cut-off: 18
+text-4b-free, failed as not valid JSON: 0
+text-4b-free, failed on a rule: 18
+text-4b-free, failed on a rule, on more than one field: 3
+text-4b-free, cut off at the token limit, invoices: 18
+text-4b-free, rule broken on cash_paid, receipts: 2
+text-4b-free, rule broken on discount, receipts: 6
+text-4b-free, rule broken on line_items, invoices: 2
+text-4b-free, rule broken on service_charge, receipts: 2
+text-4b-free, rule broken on tax, invoices: 1
+text-4b-free, rule broken on tax, receipts: 2
+text-4b-free, rule broken on total, receipts: 3
+text-06b-free replies: 100
+text-06b-free with a think block: 100
+text-06b-free with a non-empty think block: 0
+text-06b-free read as JSON before stripping: 0
+text-06b-free read as JSON after stripping: 81
+text-06b-free valid: 45
+text-06b-free, reached the token limit: 16
+text-06b-free, cut off at the token limit but valid: 1
+text-06b-free, cut off at the token limit but valid, IDs: inv-dev-0005
+text-06b-free, failed by cut-off: 15
+text-06b-free, failed as not valid JSON: 4
+text-06b-free, failed on a rule: 36
+text-06b-free, failed on a rule, on more than one field: 26
+text-06b-free, cut off at the token limit, invoices: 15
+text-06b-free, not valid JSON, receipts: 4
+text-06b-free, rule broken on cash_paid, receipts: 1
+text-06b-free, rule broken on discount, receipts: 11
+text-06b-free, rule broken on invoice_date, invoices: 19
+text-06b-free, rule broken on line_items, invoices: 4
+text-06b-free, rule broken on subtotal, receipts: 1
+broken reply, text-4b-free, rcp-dev-0002, reply line: "discount": "50%",
+broken reply, text-4b-free, rcp-dev-0002, pydantic: Value error, not an amount as printed: '50%'

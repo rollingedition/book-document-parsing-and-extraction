@@ -1,0 +1,56 @@
+# Chapter retrieve-page-images's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so
+# writers working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[terms]
+"0.6B" = "zero point six B"
+"V3" = "V three"
+"FDA" = "F D A"
+"ColBERT" = "Colbert"
+"ColPali" = "Col Pali"
+"ICLR" = "I C L R"
+"RAG" = "R A G"
+"float16" = "float sixteen"
+"NanoViDoRe" = "Nano Vi Do Re"
+"pplx-embed-v2-late-0.6b" = "p p l x embed v two late zero point six b"
+"7bba8e7cf2075dec747fa8557f41eb90e70361ed" = "seven B B A eight E seven C F two zero seven five D E C seven four seven F A eight five five seven F four one E B nine zero E seven zero three six one E D"
+"JPEG" = "J PEG"
+"4B" = "four B"
+"HierarchicalTokenPooling" = "Hierarchical Token Pooling"
+
+[words]
+
+[examples.page-vectors]
+say = "This example opens the recorded page-image vectors of the pplx model and prints what one page's vectors are. It counts the pages and the queries by set and by generator, the pages left out of the sample for their license, and the page images shipped and not shipped. It checks that every vector has the same width, reports how many bytes each vector takes when stored as float sixteen, and prints the fewest, the median and the most vectors that a page holds. Last, it checks that every vector and every query vector has a length of one, within rounding."
+
+[examples.image-against-text]
+say = "This example scores each of the {{out:image-against-text:queries judged}} queries against the page images, and then against the Markdown of the same pages, using the same query vectors. It prints the mean recall at five and the mean nDCG at ten for each input. Then it prints the paired difference per query, images minus Markdown, with its 95 percent interval. It prints whether each interval excludes zero. On this sample the recall interval includes zero, and the nDCG interval excludes it. It also counts the queries each input wins on nDCG at ten, and the storage each input takes."
+
+[examples.by-content-type]
+say = "This example scores the queries by content type. Each query counts in every type its relevant pages show, so the groups overlap. For each type it prints the query count, the mean nDCG at ten for page images and for Markdown, and the paired difference with its 95 percent interval. It prints the same verdict for each type. The infographic and text intervals lie above zero, and the chart and table intervals include zero."
+
+[[tables]]
+section = "one-model-two-inputs"
+starts = "| Content type |"
+say = "A table of the five content types, with the number of queries of each type and its mean nDCG at ten for page images and for Markdown. Text, chart and infographic queries show higher rates for page images. Table queries show the two rates level. Image queries are too few to read."
+
+[[tables]]
+section = "the-index-size"
+starts = "| Pool factor |"
+say = "A table of the three pool factors. For each, the average number of vectors a page keeps, the storage the index takes, and the paired change from pool one in recall at five and in nDCG at ten, each with its 95 percent interval. Factor two keeps about half the vectors and halves the storage, and both of its intervals include zero. Factor four keeps about a quarter, and its nDCG at ten interval lies below zero."
+
+[examples.fuse-image-and-text]
+say = "This example merges the page-image ranking and the Markdown ranking with reciprocal rank fusion, at the constant {{out:fuse-image-and-text:reciprocal rank fusion constant}}, which is not tuned. It prints the fused means, then the paired difference between the fused ranking and each input alone, with its 95 percent interval. It prints whether each interval excludes zero, for the nDCG and recall gaps against each input. The nDCG interval against the Markdown excludes zero, and the nDCG interval against the page images includes it."
+
+[examples.token-pooling]
+say = "This example pools the recorded page-image vectors at factors 1, 2 and 4, with sentence-transformers' hierarchical token pooler, which clusters each page's vectors and averages each cluster. For each factor it prints the vectors per page, the storage in megabytes, and the paired change from pool 1 in recall at five and nDCG at ten, each with its 95 percent interval. It prints the largest factor whose two intervals both span zero, and that factor's storage. Every interval in the table includes zero, the factor two recall interval only at its end. It prints a verdict for each factor, then the largest factor whose two intervals include zero, with that factor's storage."
+
+
+[examples.answer-from-page]
+say = "This example asks a vision model to answer each of twenty value-bearing queries from the retrieved page image, and asks a four-billion-parameter text model to answer the same query from that page's Markdown. It scores each answer by whether every number in the reference answer appears in it. It prints how many of the twenty retrieved pages are judged relevant to their query, and how many answers from each route match the reference value. Then it prints the paired difference per query, page image minus Markdown, with its 95 percent interval. On this sample the interval includes zero, so the difference is not established. It prints one query where the two routes disagree, with both answers."
+
+[[tables]]
+section = "answer-from-the-page"
+starts = "| Route |"
+say = "A table of the two routes, the vision model on the page image and the 4B model on the page's Markdown. For each route it gives how many of the twenty answers match the reference, how many contain any number, and how many say the page does not hold the answer. The page-image route matches one answer, and the Markdown route none."

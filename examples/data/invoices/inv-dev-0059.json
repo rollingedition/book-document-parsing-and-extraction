@@ -1,0 +1,71 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 12686500,
+    "total.tax_price": 1395515,
+    "total.total_price": 14082015
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "Oct 16, 2026",
+    "invoice.due_date": "Nov 15, 2026",
+    "invoice.number": "INV-2026-10552-29",
+    "invoice.purchase_order": "PO-9395-43",
+    "supplier.bank_account": "PN:7730/1184-K",
+    "supplier.email": "accounts-receivable@dermaga-print.example",
+    "supplier.name": "Dermaga Print Works",
+    "total.subtotal_price": "12.686.500",
+    "total.tax_price": "1.395.515",
+    "total.total_price": "14.082.015"
+  },
+  "id": "inv-dev-0059",
+  "layout": "compact",
+  "line_items": [
+    {
+      "amount": "2.855.000",
+      "amount_minor": 2855000,
+      "description": "Business card, 350 gsm, 100",
+      "quantity": "10",
+      "unit_price": "285.500"
+    },
+    {
+      "amount": "768.000",
+      "amount_minor": 768000,
+      "description": "Sticker roll, weatherproof",
+      "quantity": "12",
+      "unit_price": "64.000"
+    },
+    {
+      "amount": "5.901.000",
+      "amount_minor": 5901000,
+      "description": "Poster A2, matte",
+      "quantity": "14",
+      "unit_price": "421.500"
+    },
+    {
+      "amount": "3.118.500",
+      "amount_minor": 3118500,
+      "description": "Proof print, per page",
+      "quantity": "11",
+      "unit_price": "283.500"
+    },
+    {
+      "amount": "44.000",
+      "amount_minor": 44000,
+      "description": "Business card, 350 gsm, 100",
+      "quantity": "4",
+      "unit_price": "11.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

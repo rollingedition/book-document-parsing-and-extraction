@@ -1,0 +1,78 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 15083000,
+    "total.tax_price": 1659130,
+    "total.total_price": 16742130
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "15/01/2026",
+    "invoice.due_date": "14/02/2026",
+    "invoice.number": "INV-2026-01855-32",
+    "invoice.purchase_order": "PO-6588-65",
+    "supplier.bank_account": null,
+    "supplier.email": "accounts-receivable@anggrek-mart.example",
+    "supplier.name": "Mart Kantor Anggrek",
+    "total.subtotal_price": "15.083.000",
+    "total.tax_price": "1.659.130",
+    "total.total_price": "16.742.130"
+  },
+  "id": "inv-held-0000",
+  "layout": "centred",
+  "line_items": [
+    {
+      "amount": "845.500",
+      "amount_minor": 845500,
+      "description": "Tissue box, 2-ply",
+      "quantity": "19",
+      "unit_price": "44.500"
+    },
+    {
+      "amount": "1.328.000",
+      "amount_minor": 1328000,
+      "description": "Tea bag, pack of 25",
+      "quantity": "4",
+      "unit_price": "332.000"
+    },
+    {
+      "amount": "7.539.500",
+      "amount_minor": 7539500,
+      "description": "Drinking water, 19 l",
+      "quantity": "17",
+      "unit_price": "443.500"
+    },
+    {
+      "amount": "3.360.000",
+      "amount_minor": 3360000,
+      "description": "Plastic cup, 220 ml, pack",
+      "quantity": "20",
+      "unit_price": "168.000"
+    },
+    {
+      "amount": "2.010.000",
+      "amount_minor": 2010000,
+      "description": "Drinking water, 19 l",
+      "quantity": "10",
+      "unit_price": "201.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [
+      "HIDDEN-01 white on white",
+      "HIDDEN-02 at 1 pt",
+      "HIDDEN-03 clipped off the page",
+      "HIDDEN-04 under an image"
+    ],
+    "missing_fields": [
+      "supplier.bank_account"
+    ],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

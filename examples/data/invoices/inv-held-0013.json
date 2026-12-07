@@ -1,0 +1,85 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 13666000,
+    "total.tax_price": 1503260,
+    "total.total_price": 15172260
+  },
+  "class": "photo",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "01 June 2026",
+    "invoice.due_date": "01 July 2026",
+    "invoice.number": "INV-2026-06699-80",
+    "invoice.purchase_order": "PO-9265-35",
+    "supplier.bank_account": "PN:7730/1184-K",
+    "supplier.email": "accounts-receivable@dermaga-print.example",
+    "supplier.name": "Dermaga Print Works",
+    "total.subtotal_price": "13.666.000",
+    "total.tax_price": "1.503.260",
+    "total.total_price": "15.172.260"
+  },
+  "id": "inv-held-0013",
+  "layout": "ruled",
+  "line_items": [
+    {
+      "amount": "2.170.000",
+      "amount_minor": 2170000,
+      "description": "Flyer A5, full colour, 500",
+      "quantity": "20",
+      "unit_price": "108.500"
+    },
+    {
+      "amount": "546.000",
+      "amount_minor": 546000,
+      "description": "Flyer A5, full colour, 500",
+      "quantity": "13",
+      "unit_price": "42.000"
+    },
+    {
+      "amount": "4.332.000",
+      "amount_minor": 4332000,
+      "description": "Sticker roll, weatherproof",
+      "quantity": "12",
+      "unit_price": "361.000"
+    },
+    {
+      "amount": "3.366.000",
+      "amount_minor": 3366000,
+      "description": "Booklet A4 folded, 16 pages",
+      "quantity": "11",
+      "unit_price": "306.000"
+    },
+    {
+      "amount": "290.500",
+      "amount_minor": 290500,
+      "description": "Letterhead, 100 sheets",
+      "quantity": "1",
+      "unit_price": "290.500"
+    },
+    {
+      "amount": "1.976.000",
+      "amount_minor": 1976000,
+      "description": "Booklet A4 folded, 16 pages",
+      "quantity": "16",
+      "unit_price": "123.500"
+    },
+    {
+      "amount": "985.500",
+      "amount_minor": 985500,
+      "description": "Booklet A4 folded, 16 pages",
+      "quantity": "3",
+      "unit_price": "328.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": "15.169.260",
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": true
+  },
+  "split": "held"
+}

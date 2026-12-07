@@ -1,0 +1,27 @@
+receipts both recordings hold: 40
+vision, replies read as JSON: 40 of 40
+vision, unparsed replies: 0
+vision, amounts the truth lacks: 35
+vision, copied total: 18
+vision, printed elsewhere: 12
+vision, printed nowhere: 5
+vision, receipts with an amount printed nowhere: 3 of 40
+vision, receipts printed nowhere: rcp-dev-0005 rcp-dev-0014 rcp-dev-0022
+vision, printed nowhere, rcp-dev-0005, change: 0
+vision, printed nowhere, rcp-dev-0014, change: 0
+vision, printed nowhere, rcp-dev-0022, change: 0
+vision, printed nowhere, rcp-dev-0022, service_charge: 0
+vision, printed nowhere, rcp-dev-0022, line amount: 0
+vision, printed nowhere, change: 3
+vision, printed nowhere, line amount: 1
+vision, printed nowhere, service_charge: 1
+OCR route, replies read as JSON: 40 of 40
+OCR route, unparsed replies: 0
+OCR route, amounts the truth lacks: 22
+OCR route, copied total: 12
+OCR route, printed elsewhere: 9
+OCR route, printed nowhere: 1
+OCR route, receipts with an amount printed nowhere: 1 of 40
+OCR route, receipts printed nowhere: rcp-dev-0008
+OCR route, printed nowhere, rcp-dev-0008, line amount: 6500
+OCR route, printed nowhere, line amount: 1

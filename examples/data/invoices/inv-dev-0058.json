@@ -1,0 +1,71 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 15829000,
+    "total.tax_price": 1741190,
+    "total.total_price": 17570190
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "Feb 25, 2026",
+    "invoice.due_date": "Mar 11, 2026",
+    "invoice.number": "INV-2026-02544-54",
+    "invoice.purchase_order": "PO-9979-63",
+    "supplier.bank_account": "PN:7730/1184-K",
+    "supplier.email": "accounts-receivable@dermaga-print.example",
+    "supplier.name": "Dermaga Print Works",
+    "total.subtotal_price": "15.829.000",
+    "total.tax_price": "1.741.190",
+    "total.total_price": "17.570.190"
+  },
+  "id": "inv-dev-0058",
+  "layout": "compact",
+  "line_items": [
+    {
+      "amount": "942.000",
+      "amount_minor": 942000,
+      "description": "Business card, 350 gsm, 100",
+      "quantity": "12",
+      "unit_price": "78.500"
+    },
+    {
+      "amount": "3.401.000",
+      "amount_minor": 3401000,
+      "description": "Flyer A5, full colour, 500",
+      "quantity": "19",
+      "unit_price": "179.000"
+    },
+    {
+      "amount": "7.616.000",
+      "amount_minor": 7616000,
+      "description": "Flyer A5, full colour, 500",
+      "quantity": "17",
+      "unit_price": "448.000"
+    },
+    {
+      "amount": "3.316.000",
+      "amount_minor": 3316000,
+      "description": "Proof print, per page",
+      "quantity": "8",
+      "unit_price": "414.500"
+    },
+    {
+      "amount": "554.000",
+      "amount_minor": 554000,
+      "description": "Poster A2, matte",
+      "quantity": "2",
+      "unit_price": "277.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

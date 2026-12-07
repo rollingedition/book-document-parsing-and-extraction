@@ -1,0 +1,391 @@
+{
+  "gt_parse": {
+    "menu": {
+      "cnt": "1",
+      "nm": "XXL Crispy Chicken",
+      "price": "40,000",
+      "sub": {
+        "cnt": "1",
+        "nm": "- Sedang",
+        "price": "0"
+      }
+    },
+    "sub_total": {
+      "subtotal_price": "40,000"
+    },
+    "total": {
+      "cashprice": "100,000",
+      "changeprice": "60,000",
+      "menuqty_cnt": "1",
+      "total_price": "40,000"
+    }
+  },
+  "id": "rcp-held-0036",
+  "image": {
+    "file": "rcp-held-0036.jpg",
+    "size": [
+      540,
+      960
+    ],
+    "source_size": [
+      2304,
+      4096
+    ]
+  },
+  "source": {
+    "dataset": "naver-clova-ix/cord-v2",
+    "revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+    "row": 36,
+    "split": "test"
+  },
+  "split": "held-out",
+  "valid_line": [
+    {
+      "category": "menu.cnt",
+      "group_id": 71,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 174,
+            "x2": 230,
+            "x3": 230,
+            "x4": 174,
+            "y1": 1971,
+            "y2": 1971,
+            "y3": 2069,
+            "y4": 2069
+          },
+          "row_id": 2200333,
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 71,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 392,
+            "x2": 644,
+            "x3": 644,
+            "x4": 392,
+            "y1": 1966,
+            "y2": 1966,
+            "y3": 2069,
+            "y4": 2069
+          },
+          "row_id": 2200333,
+          "text": "XXL"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 668,
+            "x2": 995,
+            "x3": 987,
+            "x4": 661,
+            "y1": 1959,
+            "y2": 1981,
+            "y3": 2089,
+            "y4": 2066
+          },
+          "row_id": 2200333,
+          "text": "Crispy"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 1015,
+            "x2": 1399,
+            "x3": 1399,
+            "x4": 1015,
+            "y1": 1966,
+            "y2": 1966,
+            "y3": 2065,
+            "y4": 2065
+          },
+          "row_id": 2200333,
+          "text": "Chicken"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 71,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 1834,
+            "x2": 2193,
+            "x3": 2193,
+            "x4": 1834,
+            "y1": 1966,
+            "y2": 1966,
+            "y3": 2077,
+            "y4": 2077
+          },
+          "row_id": 2200333,
+          "text": "40,000"
+        }
+      ]
+    },
+    {
+      "category": "menu.sub.cnt",
+      "group_id": 71,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 174,
+            "x2": 234,
+            "x3": 234,
+            "x4": 174,
+            "y1": 2090,
+            "y2": 2090,
+            "y3": 2193,
+            "y4": 2193
+          },
+          "row_id": 2200334,
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "category": "menu.sub.nm",
+      "group_id": 71,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 407,
+            "x2": 882,
+            "x3": 877,
+            "x4": 403,
+            "y1": 2075,
+            "y2": 2094,
+            "y3": 2207,
+            "y4": 2188
+          },
+          "row_id": 2200334,
+          "text": "- Sedang"
+        }
+      ]
+    },
+    {
+      "category": "menu.sub.price",
+      "group_id": 71,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 2124,
+            "x2": 2193,
+            "x3": 2193,
+            "x4": 2124,
+            "y1": 2082,
+            "y2": 2082,
+            "y3": 2184,
+            "y4": 2184
+          },
+          "row_id": 2200334,
+          "text": "0"
+        }
+      ]
+    },
+    {
+      "category": "total.menuqty_cnt",
+      "group_id": 66,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 157,
+            "x2": 607,
+            "x3": 613,
+            "x4": 163,
+            "y1": 2301,
+            "y2": 2281,
+            "y3": 2415,
+            "y4": 2435
+          },
+          "row_id": 2200335,
+          "text": "ITEMS:"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 605,
+            "x2": 661,
+            "x3": 661,
+            "x4": 605,
+            "y1": 2299,
+            "y2": 2299,
+            "y3": 2402,
+            "y4": 2402
+          },
+          "row_id": 2200335,
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "category": "sub_total.subtotal_price",
+      "group_id": 72,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 1832,
+            "x2": 2192,
+            "x3": 2187,
+            "x4": 1827,
+            "y1": 2275,
+            "y2": 2291,
+            "y3": 2400,
+            "y4": 2384
+          },
+          "row_id": 2200335,
+          "text": "40,000"
+        }
+      ]
+    },
+    {
+      "category": "total.total_price",
+      "group_id": 66,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 169,
+            "x2": 447,
+            "x3": 449,
+            "x4": 171,
+            "y1": 2428,
+            "y2": 2422,
+            "y3": 2523,
+            "y4": 2528
+          },
+          "row_id": 2200336,
+          "text": "Total"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 1831,
+            "x2": 2187,
+            "x3": 2183,
+            "x4": 1826,
+            "y1": 2382,
+            "y2": 2398,
+            "y3": 2506,
+            "y4": 2490
+          },
+          "row_id": 2200336,
+          "text": "40,000"
+        }
+      ]
+    },
+    {
+      "category": "total.cashprice",
+      "group_id": 66,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 409,
+            "x2": 692,
+            "x3": 699,
+            "x4": 416,
+            "y1": 2523,
+            "y2": 2506,
+            "y3": 2618,
+            "y4": 2635
+          },
+          "row_id": 2200337,
+          "text": "Cash"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 716,
+            "x2": 1133,
+            "x3": 1140,
+            "x4": 722,
+            "y1": 2493,
+            "y2": 2472,
+            "y3": 2606,
+            "y4": 2627
+          },
+          "row_id": 2200337,
+          "text": "100,000"
+        },
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 176,
+            "x2": 392,
+            "x3": 386,
+            "x4": 170,
+            "y1": 2535,
+            "y2": 2548,
+            "y3": 2656,
+            "y4": 2643
+          },
+          "row_id": 2200338,
+          "text": "Pay"
+        }
+      ]
+    },
+    {
+      "category": "total.changeprice",
+      "group_id": 66,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 1427,
+            "x2": 1836,
+            "x3": 1827,
+            "x4": 1419,
+            "y1": 2482,
+            "y2": 2518,
+            "y3": 2614,
+            "y4": 2578
+          },
+          "row_id": 2200337,
+          "text": "Change :"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 1831,
+            "x2": 2162,
+            "x3": 2158,
+            "x4": 1827,
+            "y1": 2502,
+            "y2": 2515,
+            "y3": 2618,
+            "y4": 2605
+          },
+          "row_id": 2200337,
+          "text": "60,000"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 19862000,
+    "total.tax_price": 2184820,
+    "total.total_price": 22046820
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "2026.12.21",
+    "invoice.due_date": null,
+    "invoice.number": "INV-2026-12304-23",
+    "invoice.purchase_order": "PO-8368-25",
+    "supplier.bank_account": "AG~3081.5520.P",
+    "supplier.email": "accounts-receivable@anggrek-mart.example",
+    "supplier.name": "Mart Kantor Anggrek",
+    "total.subtotal_price": "19.862.000",
+    "total.tax_price": "2.184.820",
+    "total.total_price": "22.046.820"
+  },
+  "id": "inv-held-0033",
+  "layout": "terse",
+  "line_items": [
+    {
+      "amount": "4.564.000",
+      "amount_minor": 4564000,
+      "description": "Tea bag, pack of 25",
+      "quantity": "14",
+      "unit_price": "326.000"
+    },
+    {
+      "amount": "675.000",
+      "amount_minor": 675000,
+      "description": "Hand soap refill, 1 l",
+      "quantity": "6",
+      "unit_price": "112.500"
+    },
+    {
+      "amount": "3.123.000",
+      "amount_minor": 3123000,
+      "description": "Tissue box, 2-ply",
+      "quantity": "9",
+      "unit_price": "347.000"
+    },
+    {
+      "amount": "1.585.000",
+      "amount_minor": 1585000,
+      "description": "Drinking water, 19 l",
+      "quantity": "10",
+      "unit_price": "158.500"
+    },
+    {
+      "amount": "6.808.000",
+      "amount_minor": 6808000,
+      "description": "Tea bag, pack of 25",
+      "quantity": "16",
+      "unit_price": "425.500"
+    },
+    {
+      "amount": "3.107.000",
+      "amount_minor": 3107000,
+      "description": "Coffee, instant, sachet box",
+      "quantity": "13",
+      "unit_price": "239.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [
+      "HIDDEN-01 white on white",
+      "HIDDEN-02 at 1 pt",
+      "HIDDEN-03 clipped off the page",
+      "HIDDEN-04 under an image"
+    ],
+    "missing_fields": [
+      "invoice.due_date"
+    ],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

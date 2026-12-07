@@ -1,0 +1,8 @@
+<doctag><section_header_level_1><loc_62><loc_24><loc_140><loc_41>Meridian Paper Co INVOICE</section_header_level_1>
+<text><loc_61><loc_52><loc_231><loc_59>Email: accounts-receivable@meridian-paper.example</text>
+<text><loc_60><loc_59><loc_132><loc_66>Bank: MP-55/0912-DX</text>
+<text><loc_60><loc_67><loc_245><loc_74>Bill to: Lentera Kesehatan Komunitas, attn. Finance officer</text>
+<section_header_level_1><loc_61><loc_108><loc_101><loc_115>Description</section_header_level_1>
+<otsl><loc_58><loc_115><loc_454><loc_214><fcel>Towel roll, centre pull Bag, paper, 8 lb Food tray, kraft, case Placemat, kraft, pack Food tray, kraft, case Lid, fits 12 oz cup, case Placemat, kraft, pack<nl><fcel>Subtotal Tax Total due<nl></otsl>
+<page_footer><loc_220><loc_453><loc_256><loc_460>Page 1 of 1</page_footer>
+</doctag>

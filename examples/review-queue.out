@@ -1,0 +1,55 @@
+valid replies: 28
+invalid replies, sent whole and counted apart: 17
+scalar fields on valid replies: 232
+wrong scalar fields on valid replies: 23
+valid replies with a failed sum rule: 5
+cut 0.000 nats, fields sent: 150
+cut 0.000 nats, wrong fields caught: 23 of 23
+cut 0.000 nats, documents sent: 45 of 45
+cut 0.001 nats, fields sent: 56
+cut 0.001 nats, wrong fields caught: 17 of 23
+cut 0.001 nats, documents sent: 39 of 45
+cut 0.002 nats, fields sent: 53
+cut 0.002 nats, wrong fields caught: 17 of 23
+cut 0.002 nats, documents sent: 38 of 45
+cut 0.005 nats, fields sent: 46
+cut 0.005 nats, wrong fields caught: 15 of 23
+cut 0.005 nats, documents sent: 35 of 45
+cut 0.010 nats, fields sent: 41
+cut 0.010 nats, wrong fields caught: 13 of 23
+cut 0.010 nats, documents sent: 33 of 45
+cut 0.020 nats, fields sent: 38
+cut 0.020 nats, wrong fields caught: 13 of 23
+cut 0.020 nats, documents sent: 32 of 45
+cut 0.050 nats, fields sent: 34
+cut 0.050 nats, wrong fields caught: 11 of 23
+cut 0.050 nats, documents sent: 30 of 45
+cut 0.100 nats, fields sent: 30
+cut 0.100 nats, wrong fields caught: 9 of 23
+cut 0.100 nats, documents sent: 29 of 45
+cut 0.200 nats, fields sent: 28
+cut 0.200 nats, wrong fields caught: 8 of 23
+cut 0.200 nats, documents sent: 28 of 45
+cut 0.500 nats, fields sent: 26
+cut 0.500 nats, wrong fields caught: 8 of 23
+cut 0.500 nats, documents sent: 26 of 45
+cut 1.000 nats, fields sent: 24
+cut 1.000 nats, wrong fields caught: 7 of 23
+cut 1.000 nats, documents sent: 25 of 45
+cut 2.000 nats, fields sent: 24
+cut 2.000 nats, wrong fields caught: 7 of 23
+cut 2.000 nats, documents sent: 25 of 45
+cut 3.000 nats, fields sent: 23
+cut 3.000 nats, wrong fields caught: 6 of 23
+cut 3.000 nats, documents sent: 24 of 45
+chosen cut, the highest that catches 2 in 3 wrong fields (nats): 0.002
+chosen cut, value probability: 0.998
+at the chosen cut, fields sent: 53 of 232
+at the chosen cut, wrong fields caught: 17 of 23
+at the chosen cut, wrong fields missed: 6
+at the chosen cut, right fields sent (false alarms): 36
+at the chosen cut, documents sent: 38 of 45
+at the chosen cut, valid replies sent: 21 of 28
+documents sent whole, invalid replies: 17
+sum rules alone catch wrong fields: 5 of 23
+figure: figures/review-queue-trade.svg

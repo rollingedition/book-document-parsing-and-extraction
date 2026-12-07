@@ -1,0 +1,97 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 14403000,
+    "total.tax_price": 1584330,
+    "total.total_price": 15987330
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "10/03/2026",
+    "invoice.due_date": "09/04/2026",
+    "invoice.number": "INV-2026-03800-49",
+    "invoice.purchase_order": "PO-1722-70",
+    "supplier.bank_account": "CL.9902-4413:V",
+    "supplier.email": "accounts-receivable@quillon-clean.example",
+    "supplier.name": "Quillon Cleaning Services",
+    "total.subtotal_price": "14.403.000",
+    "total.tax_price": "1.584.330",
+    "total.total_price": "15.987.330"
+  },
+  "id": "inv-held-0038",
+  "layout": "centred",
+  "line_items": [
+    {
+      "amount": "2.061.000",
+      "amount_minor": 2061000,
+      "description": "Bin liner 120 l, roll",
+      "quantity": "9",
+      "unit_price": "229.000"
+    },
+    {
+      "amount": "4.199.000",
+      "amount_minor": 4199000,
+      "description": "Microfibre cloth, pack of 10",
+      "quantity": "17",
+      "unit_price": "247.000"
+    },
+    {
+      "amount": "1.420.000",
+      "amount_minor": 1420000,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "8",
+      "unit_price": "177.500"
+    },
+    {
+      "amount": "1.764.000",
+      "amount_minor": 1764000,
+      "description": "Mop head, replacement",
+      "quantity": "9",
+      "unit_price": "196.000"
+    },
+    {
+      "amount": "1.547.500",
+      "amount_minor": 1547500,
+      "description": "Disinfectant spray 400 ml",
+      "quantity": "5",
+      "unit_price": "309.500"
+    },
+    {
+      "amount": "2.024.000",
+      "amount_minor": 2024000,
+      "description": "Bin liner 120 l, roll",
+      "quantity": "11",
+      "unit_price": "184.000"
+    },
+    {
+      "amount": "1.192.000",
+      "amount_minor": 1192000,
+      "description": "Disinfectant spray 400 ml",
+      "quantity": "4",
+      "unit_price": "298.000"
+    },
+    {
+      "amount": "195.500",
+      "amount_minor": 195500,
+      "description": "Mop head, replacement",
+      "quantity": "17",
+      "unit_price": "11.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [
+      "HIDDEN-01 white on white",
+      "HIDDEN-02 at 1 pt",
+      "HIDDEN-03 clipped off the page",
+      "HIDDEN-04 under an image"
+    ],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

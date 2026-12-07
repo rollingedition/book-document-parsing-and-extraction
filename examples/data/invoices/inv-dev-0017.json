@@ -1,0 +1,64 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 4983000,
+    "total.tax_price": 548130,
+    "total.total_price": 5531130
+  },
+  "class": "photo",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "Feb 02, 2026",
+    "invoice.due_date": "Mar 04, 2026",
+    "invoice.number": "INV-2026-02383-44",
+    "invoice.purchase_order": "PO-1060-97",
+    "supplier.bank_account": "AG~3081.5520.P",
+    "supplier.email": "accounts-receivable@anggrek-mart.example",
+    "supplier.name": "Mart Kantor Anggrek",
+    "total.subtotal_price": "4.983.000",
+    "total.tax_price": "548.130",
+    "total.total_price": "5.531.130"
+  },
+  "id": "inv-dev-0017",
+  "layout": "compact",
+  "line_items": [
+    {
+      "amount": "222.000",
+      "amount_minor": 222000,
+      "description": "Tea bag, pack of 25",
+      "quantity": "12",
+      "unit_price": "18.500"
+    },
+    {
+      "amount": "1.675.000",
+      "amount_minor": 1675000,
+      "description": "Drinking water, 19 l",
+      "quantity": "10",
+      "unit_price": "167.500"
+    },
+    {
+      "amount": "2.090.000",
+      "amount_minor": 2090000,
+      "description": "Tissue box, 2-ply",
+      "quantity": "19",
+      "unit_price": "110.000"
+    },
+    {
+      "amount": "996.000",
+      "amount_minor": 996000,
+      "description": "Tea bag, pack of 25",
+      "quantity": "8",
+      "unit_price": "124.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

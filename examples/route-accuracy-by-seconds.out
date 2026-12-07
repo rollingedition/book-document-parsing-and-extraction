@@ -1,0 +1,28 @@
+chapter-1-4b, receipt, documents timed: 40
+chapter-1-4b, receipt, median seconds per page: 22.33
+chapter-1-4b, receipt, document accuracy: 0.578
+chapter-1-4b, born-digital, documents timed: 20
+chapter-1-4b, born-digital, median seconds per page: 90.08
+chapter-1-4b, born-digital, document accuracy: 0.681
+chapter-1-4b, scan, documents timed: 40
+chapter-1-4b, scan, median seconds per page: 93.72
+chapter-1-4b, scan, document accuracy: 0.585
+chapter-1-06b, receipt, documents timed: 39
+chapter-1-06b, receipt, median seconds per page: 10.63
+chapter-1-06b, receipt, document accuracy: 0.414
+chapter-1-06b, born-digital, documents timed: 20
+chapter-1-06b, born-digital, median seconds per page: 45.25
+chapter-1-06b, born-digital, document accuracy: 0.138
+chapter-1-06b, scan, documents timed: 40
+chapter-1-06b, scan, median seconds per page: 38.17
+chapter-1-06b, scan, document accuracy: 0.342
+docling-4b, born-digital, documents timed: 20
+docling-4b, born-digital, median seconds per page: 95.18
+docling-4b, born-digital, document accuracy: 0.662
+docling-4b, scan, documents timed: 40
+docling-4b, scan, median seconds per page: 97.66
+docling-4b, scan, document accuracy: 0.538
+vlm-2b, receipt, documents timed: 39
+vlm-2b, receipt, median seconds per page: 45.92
+vlm-2b, receipt, document accuracy: 0.783
+figure: figures/route-accuracy-by-seconds.svg

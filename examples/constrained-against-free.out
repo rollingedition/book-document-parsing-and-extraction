@@ -1,0 +1,50 @@
+replies in the free recording: 100
+replies in the constrained recording: 100
+documents both recordings hold: 100
+valid replies, free, on those documents: 64
+valid replies, constrained, on those documents: 66
+documents where both routes are valid: 62
+documents where both routes are invalid: 32
+bootstrap seed: 0
+paired difference in the valid share, constrained minus free: 0.020
+95% interval low: -0.030
+95% interval high: 0.070
+established difference: no
+discordant documents: 6
+discordant documents valid only under the grammar: 4
+discordant documents valid only free: 2
+discordant, inv-dev-0016, free: rule broken on line_items (Value error, not an amount as printed: '1399.500'); constrained: valid
+discordant, inv-dev-0019, free: valid; constrained: rule broken on line_items (Value error, not an amount as printed: '5 133.500')
+discordant, inv-dev-0046, free: rule broken on tax (Input should be a valid string); constrained: valid
+discordant, rcp-dev-0020, free: valid; constrained: rule broken on discount (Value error, not an amount as printed: 'PB1 10% 1,500')
+discordant, rcp-dev-0021, free: rule broken on discount (Value error, not an amount as printed: '15% -Rp34,363'); constrained: valid
+discordant, rcp-dev-0022, free: rule broken on service_charge (Value error, not an amount as printed: 'PB1 28,000'); constrained: valid
+free replies with a type error, string_type: 1
+constrained replies with a type error, string_type: 0
+same document, text-4b-constrained, rcp-dev-0002, reply line: "discount": "50%"
+same document, text-4b-constrained, rcp-dev-0002, pydantic: Value error, not an amount as printed: '50%'
+valid replies, constrained, on all its documents: 66
+constrained replies read as JSON: 82
+parsing replies are the replies that stopped: yes
+constrained replies that stopped: 82
+stopped constrained replies in grammar key order: 82
+constrained replies that stopped and broke a rule: 16
+constrained, rule broken on cash_paid, receipts: 1
+constrained, rule broken on discount, receipts: 8
+constrained, rule broken on line_items, invoices: 2
+constrained, rule broken on tax, receipts: 2
+constrained, rule broken on total, receipts: 3
+constrained replies cut off at the token limit: 18
+cut-off constrained replies that are invoices: 18
+cut-off constrained replies whose last key is line_items: 18
+cut-off constrained replies that reach subtotal, tax or total: 0
+0.6B, documents both recordings hold: 100
+0.6B, free replies read as JSON after stripping: 81
+0.6B, constrained replies read as JSON: 82
+0.6B, constrained replies cut off at the token limit: 18
+0.6B, valid replies, free after stripping: 45
+0.6B, valid replies, constrained: 48
+0.6B, paired difference in the valid share, constrained minus free: 0.030
+0.6B, 95% interval low: -0.060
+0.6B, 95% interval high: 0.120
+0.6B, established difference: no

@@ -1,0 +1,85 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 16079000,
+    "total.tax_price": 1768690,
+    "total.total_price": 17847690
+  },
+  "class": "scanned",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "2026.06.08",
+    "invoice.due_date": "2026.06.22",
+    "invoice.number": "INV-2026-06636-48",
+    "invoice.purchase_order": "PO-5106-64",
+    "supplier.bank_account": "PN:7730/1184-K",
+    "supplier.email": "accounts-receivable@dermaga-print.example",
+    "supplier.name": "Dermaga Print Works",
+    "total.subtotal_price": "16.079.000",
+    "total.tax_price": "1.768.690",
+    "total.total_price": "17.847.690"
+  },
+  "id": "inv-held-0051",
+  "layout": "terse",
+  "line_items": [
+    {
+      "amount": "2.928.000",
+      "amount_minor": 2928000,
+      "description": "Proof print, per page",
+      "quantity": "8",
+      "unit_price": "366.000"
+    },
+    {
+      "amount": "834.000",
+      "amount_minor": 834000,
+      "description": "Proof print, per page",
+      "quantity": "6",
+      "unit_price": "139.000"
+    },
+    {
+      "amount": "3.876.000",
+      "amount_minor": 3876000,
+      "description": "Flyer A5, full colour, 500",
+      "quantity": "12",
+      "unit_price": "323.000"
+    },
+    {
+      "amount": "171.000",
+      "amount_minor": 171000,
+      "description": "Booklet A4 folded, 16 pages",
+      "quantity": "2",
+      "unit_price": "85.500"
+    },
+    {
+      "amount": "712.000",
+      "amount_minor": 712000,
+      "description": "Letterhead, 100 sheets",
+      "quantity": "2",
+      "unit_price": "356.000"
+    },
+    {
+      "amount": "2.110.000",
+      "amount_minor": 2110000,
+      "description": "Booklet A4 folded, 16 pages",
+      "quantity": "20",
+      "unit_price": "105.500"
+    },
+    {
+      "amount": "5.448.000",
+      "amount_minor": 5448000,
+      "description": "Sticker roll, weatherproof",
+      "quantity": "16",
+      "unit_price": "340.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

@@ -1,0 +1,57 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 3190000,
+    "total.tax_price": 350900,
+    "total.total_price": 3540900
+  },
+  "class": "scanned",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "2026.04.05",
+    "invoice.due_date": "2026.05.05",
+    "invoice.number": "INV-2026-04659-16",
+    "invoice.purchase_order": "PO-8784-66",
+    "supplier.bank_account": "PN:7730/1184-K",
+    "supplier.email": "accounts-receivable@dermaga-print.example",
+    "supplier.name": "Dermaga Print Works",
+    "total.subtotal_price": "3.190.000",
+    "total.tax_price": "350.900",
+    "total.total_price": "3.540.900"
+  },
+  "id": "inv-dev-0031",
+  "layout": "terse",
+  "line_items": [
+    {
+      "amount": "2.475.000",
+      "amount_minor": 2475000,
+      "description": "Poster A2, matte",
+      "quantity": "18",
+      "unit_price": "137.500"
+    },
+    {
+      "amount": "176.000",
+      "amount_minor": 176000,
+      "description": "Sticker roll, weatherproof",
+      "quantity": "8",
+      "unit_price": "22.000"
+    },
+    {
+      "amount": "539.000",
+      "amount_minor": 539000,
+      "description": "Letterhead, 100 sheets",
+      "quantity": "7",
+      "unit_price": "77.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

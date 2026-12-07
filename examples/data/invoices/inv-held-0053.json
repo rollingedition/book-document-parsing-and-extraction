@@ -1,0 +1,71 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 7752500,
+    "total.tax_price": 852775,
+    "total.total_price": 8605275
+  },
+  "class": "photo",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "01/06/2026",
+    "invoice.due_date": "15/06/2026",
+    "invoice.number": "INV-2026-06660-38",
+    "invoice.purchase_order": "PO-7211-87",
+    "supplier.bank_account": "AG~3081.5520.P",
+    "supplier.email": "accounts-receivable@anggrek-mart.example",
+    "supplier.name": "Mart Kantor Anggrek",
+    "total.subtotal_price": "7.752.500",
+    "total.tax_price": "852.775",
+    "total.total_price": "8.605.275"
+  },
+  "id": "inv-held-0053",
+  "layout": "centred",
+  "line_items": [
+    {
+      "amount": "1.947.000",
+      "amount_minor": 1947000,
+      "description": "Hand soap refill, 1 l",
+      "quantity": "6",
+      "unit_price": "324.500"
+    },
+    {
+      "amount": "806.000",
+      "amount_minor": 806000,
+      "description": "Tea bag, pack of 25",
+      "quantity": "4",
+      "unit_price": "201.500"
+    },
+    {
+      "amount": "281.500",
+      "amount_minor": 281500,
+      "description": "Tissue box, 2-ply",
+      "quantity": "1",
+      "unit_price": "281.500"
+    },
+    {
+      "amount": "868.000",
+      "amount_minor": 868000,
+      "description": "Plastic cup, 220 ml, pack",
+      "quantity": "4",
+      "unit_price": "217.000"
+    },
+    {
+      "amount": "3.850.000",
+      "amount_minor": 3850000,
+      "description": "Tea bag, pack of 25",
+      "quantity": "20",
+      "unit_price": "192.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

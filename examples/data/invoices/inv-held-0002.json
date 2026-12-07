@@ -1,0 +1,92 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 30309500,
+    "total.tax_price": 3334045,
+    "total.total_price": 33646545
+  },
+  "class": "photo",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "06 Mar 2026",
+    "invoice.due_date": "20 Apr 2026",
+    "invoice.number": "INV-2026-03390-41",
+    "invoice.purchase_order": "PO-9243-38",
+    "supplier.bank_account": "ZX/4417-0088-Q",
+    "supplier.email": "accounts-receivable@kertas-mitra.example",
+    "supplier.name": "Kertas Mitra Stationery",
+    "total.subtotal_price": "30.309.500",
+    "total.tax_price": "3.334.045",
+    "total.total_price": "33.646.545"
+  },
+  "id": "inv-held-0002",
+  "layout": "stacked",
+  "line_items": [
+    {
+      "amount": "3.476.000",
+      "amount_minor": 3476000,
+      "description": "Correction tape 5 mm",
+      "quantity": "11",
+      "unit_price": "316.000"
+    },
+    {
+      "amount": "1.987.500",
+      "amount_minor": 1987500,
+      "description": "Spiral notebook A5",
+      "quantity": "5",
+      "unit_price": "397.500"
+    },
+    {
+      "amount": "6.018.000",
+      "amount_minor": 6018000,
+      "description": "Manila folder, pack of 50",
+      "quantity": "17",
+      "unit_price": "354.000"
+    },
+    {
+      "amount": "47.000",
+      "amount_minor": 47000,
+      "description": "Ballpoint pen, blue, box of 12",
+      "quantity": "2",
+      "unit_price": "23.500"
+    },
+    {
+      "amount": "2.597.000",
+      "amount_minor": 2597000,
+      "description": "Stapler, desktop",
+      "quantity": "14",
+      "unit_price": "185.500"
+    },
+    {
+      "amount": "2.082.500",
+      "amount_minor": 2082500,
+      "description": "Staples 26/6, box",
+      "quantity": "5",
+      "unit_price": "416.500"
+    },
+    {
+      "amount": "6.982.500",
+      "amount_minor": 6982500,
+      "description": "Manila folder, pack of 50",
+      "quantity": "19",
+      "unit_price": "367.500"
+    },
+    {
+      "amount": "7.119.000",
+      "amount_minor": 7119000,
+      "description": "Stapler, desktop",
+      "quantity": "18",
+      "unit_price": "395.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": "33.643.545",
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": true
+  },
+  "split": "held"
+}

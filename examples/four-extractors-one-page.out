@@ -1,0 +1,20 @@
+invoice: inv-dev-0003
+pypdf characters: 1997
+pypdf lines holding the invoice number: 1
+pdfplumber characters: 2000
+pdfplumber lines holding the invoice number: 1
+pypdfium2 characters: 2000
+pypdfium2 lines holding the invoice number: 1
+playa characters: 1996
+playa lines holding the invoice number: 1
+pypdf words: 327
+pypdf words shared with pypdf after NFKC: 327 of 327
+pdfplumber words: 330
+pdfplumber words shared with pypdf after NFKC: 324 of 327
+pdfplumber misses of pypdf's words after NFKC: 2Continued MARKERMARKER INVOICEDermaga
+pypdfium2 words: 330
+pypdfium2 words shared with pypdf after NFKC: 324 of 327
+pypdfium2 misses of pypdf's words after NFKC: 2Continued MARKERMARKER INVOICEDermaga
+playa words: 326
+playa words shared with pypdf after NFKC: 323 of 327
+playa misses of pypdf's words after NFKC: Description MARKERMARKER MARKER MARKER

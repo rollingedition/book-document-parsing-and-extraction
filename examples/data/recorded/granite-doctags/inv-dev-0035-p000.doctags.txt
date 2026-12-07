@@ -1,0 +1,16 @@
+<doctag><section_header_level_1><loc_40><loc_25><loc_154><loc_42>Quillon Cleaning Services INVOICE</section_header_level_1>
+<text><loc_40><loc_53><loc_212><loc_68>Bank: CL.9902-4413:V Email: accounts-receivable@quillon-clean.example</text>
+<text><loc_40><loc_69><loc_235><loc_75>Bill to: Lentera Kesehatan Komunitas, attn. Finance officer</text>
+<text><loc_356><loc_53><loc_464><loc_59>Invoice no. INV-2026-08297-89</text>
+<text><loc_376><loc_61><loc_451><loc_67>Date 05 August 2026</text>
+<text><loc_377><loc_69><loc_451><loc_75>Due 19 August 2026</text>
+<text><loc_363><loc_77><loc_439><loc_83>Your PO PO-4236-38</text>
+<otsl><loc_40><loc_113><loc_460><loc_188><ched>Description<ched>Qty<ched>Unit price<ched>Amount<nl><fcel>Microfibre cloth, pack of 10<fcel>5<fcel>31.000<fcel>155.000<nl><fcel>Hand dryer filter<fcel>10<fcel>267.000<fcel>2.670.000<nl><fcel>Glass cleaner 750 ml<fcel>19<fcel>365.500<fcel>6.944.500<nl><fcel>Disinfectant spray 400 ml<fcel>15<fcel>94.500<fcel>1.417.500<nl><fcel>Hand dryer filter<fcel>19<fcel>307.500<fcel>5.842.500<nl><fcel>Bin liner 120 l, roll<fcel>2<fcel>71.000<fcel>142.000<nl><fcel>Bin liner 120 l, roll<fcel>9<fcel>225.000<fcel>2.025.000<nl><fcel>Glass cleaner 750 ml<fcel>12<fcel>359.000<fcel>4.308.000<nl></otsl>
+<text><loc_317><loc_197><loc_345><loc_203>Subtotal</text>
+<text><loc_423><loc_197><loc_460><loc_203>23.504.500</text>
+<text><loc_316><loc_205><loc_329><loc_211>Tax</text>
+<text><loc_426><loc_205><loc_460><loc_211>2.585.495</text>
+<text><loc_316><loc_215><loc_358><loc_222>Total due</text>
+<text><loc_413><loc_215><loc_460><loc_222>26.089.995</text>
+<page_footer><loc_230><loc_472><loc_270><loc_477>Page 1 of 1</page_footer>
+</doctag>

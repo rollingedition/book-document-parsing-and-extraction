@@ -1,0 +1,416 @@
+{
+  "gt_parse": {
+    "menu": [
+      {
+        "cnt": "1",
+        "nm": "EGG TART",
+        "price": "13,000"
+      },
+      {
+        "cnt": "2",
+        "nm": "CHOCO CUS ARD PASTRY",
+        "price": "24,000"
+      },
+      {
+        "cnt": "1",
+        "nm": "REDBEAN BREAD",
+        "price": "9,000"
+      }
+    ],
+    "total": {
+      "cashprice": "50,000",
+      "changeprice": "4,000",
+      "total_price": "46,000"
+    }
+  },
+  "id": "rcp-held-0006",
+  "image": {
+    "file": "rcp-held-0006.jpg",
+    "size": [
+      640,
+      960
+    ],
+    "source_size": [
+      864,
+      1296
+    ]
+  },
+  "source": {
+    "dataset": "naver-clova-ix/cord-v2",
+    "revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+    "row": 6,
+    "split": "test"
+  },
+  "split": "held-out",
+  "valid_line": [
+    {
+      "category": "menu.cnt",
+      "group_id": 16,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 162,
+            "x2": 180,
+            "x3": 180,
+            "x4": 162,
+            "y1": 572,
+            "y2": 572,
+            "y3": 604,
+            "y4": 604
+          },
+          "row_id": 2241784,
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 16,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 198,
+            "x2": 250,
+            "x3": 250,
+            "x4": 198,
+            "y1": 570,
+            "y2": 570,
+            "y3": 604,
+            "y4": 604
+          },
+          "row_id": 2241784,
+          "text": "EGG"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 258,
+            "x2": 329,
+            "x3": 330,
+            "x4": 260,
+            "y1": 568,
+            "y2": 566,
+            "y3": 601,
+            "y4": 604
+          },
+          "row_id": 2241784,
+          "text": "TART"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 16,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 650,
+            "x2": 754,
+            "x3": 753,
+            "x4": 649,
+            "y1": 570,
+            "y2": 574,
+            "y3": 611,
+            "y4": 608
+          },
+          "row_id": 2241784,
+          "text": "13,000"
+        }
+      ]
+    },
+    {
+      "category": "menu.cnt",
+      "group_id": 17,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 162,
+            "x2": 184,
+            "x3": 184,
+            "x4": 162,
+            "y1": 612,
+            "y2": 612,
+            "y3": 646,
+            "y4": 646
+          },
+          "row_id": 2241785,
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 17,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 200,
+            "x2": 284,
+            "x3": 284,
+            "x4": 200,
+            "y1": 610,
+            "y2": 610,
+            "y3": 644,
+            "y4": 644
+          },
+          "row_id": 2241785,
+          "text": "CHOCO"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 294,
+            "x2": 408,
+            "x3": 408,
+            "x4": 294,
+            "y1": 608,
+            "y2": 608,
+            "y3": 642,
+            "y4": 642
+          },
+          "row_id": 2241785,
+          "text": "CUS ARD"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 418,
+            "x2": 520,
+            "x3": 520,
+            "x4": 418,
+            "y1": 608,
+            "y2": 608,
+            "y3": 642,
+            "y4": 642
+          },
+          "row_id": 2241785,
+          "text": "PASTRY"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 17,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 646,
+            "x2": 756,
+            "x3": 756,
+            "x4": 646,
+            "y1": 612,
+            "y2": 612,
+            "y3": 648,
+            "y4": 648
+          },
+          "row_id": 2241785,
+          "text": "24,000"
+        }
+      ]
+    },
+    {
+      "category": "menu.cnt",
+      "group_id": 18,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 164,
+            "x2": 182,
+            "x3": 182,
+            "x4": 164,
+            "y1": 654,
+            "y2": 654,
+            "y3": 686,
+            "y4": 686
+          },
+          "row_id": 2241786,
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 18,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 199,
+            "x2": 313,
+            "x3": 314,
+            "x4": 200,
+            "y1": 650,
+            "y2": 647,
+            "y3": 681,
+            "y4": 685
+          },
+          "row_id": 2241786,
+          "text": "REDBEAN"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 324,
+            "x2": 408,
+            "x3": 408,
+            "x4": 324,
+            "y1": 646,
+            "y2": 646,
+            "y3": 680,
+            "y4": 680
+          },
+          "row_id": 2241786,
+          "text": "BREAD"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 18,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 661,
+            "x2": 751,
+            "x3": 751,
+            "x4": 661,
+            "y1": 651,
+            "y2": 651,
+            "y3": 685,
+            "y4": 685
+          },
+          "row_id": 2241786,
+          "text": "9,000"
+        }
+      ]
+    },
+    {
+      "category": "total.total_price",
+      "group_id": 19,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 189,
+            "x2": 357,
+            "x3": 360,
+            "x4": 192,
+            "y1": 729,
+            "y2": 722,
+            "y3": 790,
+            "y4": 797
+          },
+          "row_id": 2241787,
+          "text": "TOTAL"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 546,
+            "x2": 752,
+            "x3": 751,
+            "x4": 545,
+            "y1": 723,
+            "y2": 726,
+            "y3": 796,
+            "y4": 793
+          },
+          "row_id": 2241787,
+          "text": "46,000"
+        }
+      ]
+    },
+    {
+      "category": "total.cashprice",
+      "group_id": 19,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 194,
+            "x2": 264,
+            "x3": 264,
+            "x4": 194,
+            "y1": 796,
+            "y2": 796,
+            "y3": 830,
+            "y4": 830
+          },
+          "row_id": 2241788,
+          "text": "CASH"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 646,
+            "x2": 750,
+            "x3": 750,
+            "x4": 646,
+            "y1": 792,
+            "y2": 792,
+            "y3": 826,
+            "y4": 826
+          },
+          "row_id": 2241788,
+          "text": "50,000"
+        }
+      ]
+    },
+    {
+      "category": "total.changeprice",
+      "group_id": 19,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 187,
+            "x2": 393,
+            "x3": 396,
+            "x4": 190,
+            "y1": 836,
+            "y2": 827,
+            "y3": 895,
+            "y4": 905
+          },
+          "row_id": 2241789,
+          "text": "CHANGE"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 578,
+            "x2": 752,
+            "x3": 752,
+            "x4": 578,
+            "y1": 830,
+            "y2": 830,
+            "y3": 900,
+            "y4": 900
+          },
+          "row_id": 2241789,
+          "text": "4,000"
+        }
+      ]
+    }
+  ]
+}

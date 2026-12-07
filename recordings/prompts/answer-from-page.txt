@@ -1,0 +1,6 @@
+Answer the question from the page below. Reply with the value only, exactly as the page prints it, with its unit or currency. If the page does not give the answer, reply: not on the page.
+
+Question: {question}
+
+Page:
+{document}

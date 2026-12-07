@@ -1,0 +1,13 @@
+receipts: 20
+boxes with confidence below 0.80: 3
+wrong boxes with confidence below 0.80: 3
+boxes with confidence from 0.80 to below 0.95: 16
+wrong boxes with confidence from 0.80 to below 0.95: 10
+boxes with confidence 0.95 or more: 246
+wrong boxes with confidence 0.95 or more: 11
+boxes with confidence within 0.02 of 0.80: 0
+boxes in all: 265
+boxes below 0.95 sent to a person: 19
+of those, wrong: 13
+of those, right: 6
+wrong boxes at 0.95 or more that pass: 11

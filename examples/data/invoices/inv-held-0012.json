@@ -1,0 +1,92 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 14887000,
+    "total.tax_price": 1637570,
+    "total.total_price": 16524570
+  },
+  "class": "scanned",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "2026.02.15",
+    "invoice.due_date": "2026.03.01",
+    "invoice.number": "INV-2026-02981-73",
+    "invoice.purchase_order": "PO-3764-38",
+    "supplier.bank_account": "CL.9902-4413:V",
+    "supplier.email": "accounts-receivable@quillon-clean.example",
+    "supplier.name": "Quillon Cleaning Services",
+    "total.subtotal_price": "14.887.000",
+    "total.tax_price": "1.637.570",
+    "total.total_price": "16.524.570"
+  },
+  "id": "inv-held-0012",
+  "layout": "terse",
+  "line_items": [
+    {
+      "amount": "3.806.000",
+      "amount_minor": 3806000,
+      "description": "Microfibre cloth, pack of 10",
+      "quantity": "11",
+      "unit_price": "346.000"
+    },
+    {
+      "amount": "639.000",
+      "amount_minor": 639000,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "2",
+      "unit_price": "319.500"
+    },
+    {
+      "amount": "1.342.500",
+      "amount_minor": 1342500,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "15",
+      "unit_price": "89.500"
+    },
+    {
+      "amount": "2.190.000",
+      "amount_minor": 2190000,
+      "description": "Bin liner 120 l, roll",
+      "quantity": "20",
+      "unit_price": "109.500"
+    },
+    {
+      "amount": "67.500",
+      "amount_minor": 67500,
+      "description": "Microfibre cloth, pack of 10",
+      "quantity": "3",
+      "unit_price": "22.500"
+    },
+    {
+      "amount": "844.000",
+      "amount_minor": 844000,
+      "description": "Floor cleaner 5 l",
+      "quantity": "2",
+      "unit_price": "422.000"
+    },
+    {
+      "amount": "850.000",
+      "amount_minor": 850000,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "10",
+      "unit_price": "85.000"
+    },
+    {
+      "amount": "5.148.000",
+      "amount_minor": 5148000,
+      "description": "Floor cleaner 5 l",
+      "quantity": "13",
+      "unit_price": "396.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

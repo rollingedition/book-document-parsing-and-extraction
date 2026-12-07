@@ -1,0 +1,78 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 8636500,
+    "total.tax_price": 950015,
+    "total.total_price": 9586515
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "10.11.2026",
+    "invoice.due_date": "25.12.2026",
+    "invoice.number": "INV-2026-11749-27",
+    "invoice.purchase_order": "PO-1144-47",
+    "supplier.bank_account": "ZX/4417-0088-Q",
+    "supplier.email": "accounts-receivable@kertas-mitra.example",
+    "supplier.name": "Kertas Mitra Stationery",
+    "total.subtotal_price": "8.636.500",
+    "total.tax_price": "950.015",
+    "total.total_price": "9.586.515"
+  },
+  "id": "inv-drift-0010",
+  "layout": "drift",
+  "line_items": [
+    {
+      "amount": "4.210.000",
+      "amount_minor": 4210000,
+      "description": "Correction tape 5 mm",
+      "quantity": "10",
+      "unit_price": "421.000"
+    },
+    {
+      "amount": "637.500",
+      "amount_minor": 637500,
+      "description": "Manila folder, pack of 50",
+      "quantity": "3",
+      "unit_price": "212.500"
+    },
+    {
+      "amount": "1.340.000",
+      "amount_minor": 1340000,
+      "description": "Sticky note pad 76 mm",
+      "quantity": "8",
+      "unit_price": "167.500"
+    },
+    {
+      "amount": "225.000",
+      "amount_minor": 225000,
+      "description": "A4 copier paper 80 gsm, ream",
+      "quantity": "15",
+      "unit_price": "15.000"
+    },
+    {
+      "amount": "1.676.500",
+      "amount_minor": 1676500,
+      "description": "Stapler, desktop",
+      "quantity": "7",
+      "unit_price": "239.500"
+    },
+    {
+      "amount": "547.500",
+      "amount_minor": 547500,
+      "description": "Manila folder, pack of 50",
+      "quantity": "5",
+      "unit_price": "109.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "drift"
+}

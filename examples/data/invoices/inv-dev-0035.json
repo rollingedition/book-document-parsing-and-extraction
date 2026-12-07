@@ -1,0 +1,92 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 23504500,
+    "total.tax_price": 2585495,
+    "total.total_price": 26089995
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "05 August 2026",
+    "invoice.due_date": "19 August 2026",
+    "invoice.number": "INV-2026-08297-89",
+    "invoice.purchase_order": "PO-4236-38",
+    "supplier.bank_account": "CL.9902-4413:V",
+    "supplier.email": "accounts-receivable@quillon-clean.example",
+    "supplier.name": "Quillon Cleaning Services",
+    "total.subtotal_price": "23.504.500",
+    "total.tax_price": "2.585.495",
+    "total.total_price": "26.089.995"
+  },
+  "id": "inv-dev-0035",
+  "layout": "ruled",
+  "line_items": [
+    {
+      "amount": "155.000",
+      "amount_minor": 155000,
+      "description": "Microfibre cloth, pack of 10",
+      "quantity": "5",
+      "unit_price": "31.000"
+    },
+    {
+      "amount": "2.670.000",
+      "amount_minor": 2670000,
+      "description": "Hand dryer filter",
+      "quantity": "10",
+      "unit_price": "267.000"
+    },
+    {
+      "amount": "6.944.500",
+      "amount_minor": 6944500,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "19",
+      "unit_price": "365.500"
+    },
+    {
+      "amount": "1.417.500",
+      "amount_minor": 1417500,
+      "description": "Disinfectant spray 400 ml",
+      "quantity": "15",
+      "unit_price": "94.500"
+    },
+    {
+      "amount": "5.842.500",
+      "amount_minor": 5842500,
+      "description": "Hand dryer filter",
+      "quantity": "19",
+      "unit_price": "307.500"
+    },
+    {
+      "amount": "142.000",
+      "amount_minor": 142000,
+      "description": "Bin liner 120 l, roll",
+      "quantity": "2",
+      "unit_price": "71.000"
+    },
+    {
+      "amount": "2.025.000",
+      "amount_minor": 2025000,
+      "description": "Bin liner 120 l, roll",
+      "quantity": "9",
+      "unit_price": "225.000"
+    },
+    {
+      "amount": "4.308.000",
+      "amount_minor": 4308000,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "12",
+      "unit_price": "359.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

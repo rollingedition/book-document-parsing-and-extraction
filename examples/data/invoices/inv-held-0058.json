@@ -1,0 +1,351 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 2333407,
+    "total.tax_price": 443347,
+    "total.total_price": 2777754
+  },
+  "class": "photo",
+  "currency": "EUR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "EUR",
+    "invoice.date": "May 07, 2026",
+    "invoice.due_date": "May 21, 2026",
+    "invoice.number": "INV-2026-05296-88",
+    "invoice.purchase_order": "PO-5057-73",
+    "supplier.bank_account": "HT#6604/2871/ZE",
+    "supplier.email": "accounts-receivable@hollin-tech.example",
+    "supplier.name": "Hollin Technical Supplies",
+    "total.subtotal_price": "23.334,07",
+    "total.tax_price": "4.433,47",
+    "total.total_price": "27.777,54"
+  },
+  "id": "inv-held-0058",
+  "layout": "compact",
+  "line_items": [
+    {
+      "amount": "87,72",
+      "amount_minor": 8772,
+      "description": "Multimeter, handheld",
+      "quantity": "3",
+      "unit_price": "29,24"
+    },
+    {
+      "amount": "16,80",
+      "amount_minor": 1680,
+      "description": "Power strip, 6-way",
+      "quantity": "8",
+      "unit_price": "2,10"
+    },
+    {
+      "amount": "508,63",
+      "amount_minor": 50863,
+      "description": "Heat shrink tubing, set",
+      "quantity": "19",
+      "unit_price": "26,77"
+    },
+    {
+      "amount": "1.241,60",
+      "amount_minor": 124160,
+      "description": "Torch, rechargeable",
+      "quantity": "20",
+      "unit_price": "62,08"
+    },
+    {
+      "amount": "295,56",
+      "amount_minor": 29556,
+      "description": "Battery pack AA, pack of 8",
+      "quantity": "9",
+      "unit_price": "32,84"
+    },
+    {
+      "amount": "1.703,54",
+      "amount_minor": 170354,
+      "description": "Fuse assortment, box",
+      "quantity": "19",
+      "unit_price": "89,66"
+    },
+    {
+      "amount": "1.238,99",
+      "amount_minor": 123899,
+      "description": "Fuse assortment, box",
+      "quantity": "19",
+      "unit_price": "65,21"
+    },
+    {
+      "amount": "424,00",
+      "amount_minor": 42400,
+      "description": "Fuse assortment, box",
+      "quantity": "16",
+      "unit_price": "26,50"
+    },
+    {
+      "amount": "561,08",
+      "amount_minor": 56108,
+      "description": "Multimeter, handheld",
+      "quantity": "13",
+      "unit_price": "43,16"
+    },
+    {
+      "amount": "792,54",
+      "amount_minor": 79254,
+      "description": "Cable, USB-C, 1 m",
+      "quantity": "17",
+      "unit_price": "46,62"
+    },
+    {
+      "amount": "798,95",
+      "amount_minor": 79895,
+      "description": "Power strip, 6-way",
+      "quantity": "19",
+      "unit_price": "42,05"
+    },
+    {
+      "amount": "481,91",
+      "amount_minor": 48191,
+      "description": "Torch, rechargeable",
+      "quantity": "13",
+      "unit_price": "37,07"
+    },
+    {
+      "amount": "575,40",
+      "amount_minor": 57540,
+      "description": "Torch, rechargeable",
+      "quantity": "15",
+      "unit_price": "38,36"
+    },
+    {
+      "amount": "1.429,00",
+      "amount_minor": 142900,
+      "description": "Heat shrink tubing, set",
+      "quantity": "20",
+      "unit_price": "71,45"
+    },
+    {
+      "amount": "17,28",
+      "amount_minor": 1728,
+      "description": "Multimeter, handheld",
+      "quantity": "3",
+      "unit_price": "5,76"
+    },
+    {
+      "amount": "1.667,82",
+      "amount_minor": 166782,
+      "description": "Cable, USB-C, 1 m",
+      "quantity": "19",
+      "unit_price": "87,78"
+    },
+    {
+      "amount": "279,15",
+      "amount_minor": 27915,
+      "description": "Heat shrink tubing, set",
+      "quantity": "15",
+      "unit_price": "18,61"
+    },
+    {
+      "amount": "576,81",
+      "amount_minor": 57681,
+      "description": "Battery pack AA, pack of 8",
+      "quantity": "13",
+      "unit_price": "44,37"
+    },
+    {
+      "amount": "1.037,70",
+      "amount_minor": 103770,
+      "description": "Soldering wire 0.8 mm, roll",
+      "quantity": "18",
+      "unit_price": "57,65"
+    },
+    {
+      "amount": "37,74",
+      "amount_minor": 3774,
+      "description": "Cable, USB-C, 1 m",
+      "quantity": "17",
+      "unit_price": "2,22"
+    },
+    {
+      "amount": "178,01",
+      "amount_minor": 17801,
+      "description": "Cable, USB-C, 1 m",
+      "quantity": "7",
+      "unit_price": "25,43"
+    },
+    {
+      "amount": "669,06",
+      "amount_minor": 66906,
+      "description": "Soldering wire 0.8 mm, roll",
+      "quantity": "9",
+      "unit_price": "74,34"
+    },
+    {
+      "amount": "532,57",
+      "amount_minor": 53257,
+      "description": "Torch, rechargeable",
+      "quantity": "19",
+      "unit_price": "28,03"
+    },
+    {
+      "amount": "1.051,79",
+      "amount_minor": 105179,
+      "description": "Cable, USB-C, 1 m",
+      "quantity": "17",
+      "unit_price": "61,87"
+    },
+    {
+      "amount": "169,68",
+      "amount_minor": 16968,
+      "description": "Heat shrink tubing, set",
+      "quantity": "12",
+      "unit_price": "14,14"
+    },
+    {
+      "amount": "982,02",
+      "amount_minor": 98202,
+      "description": "Soldering wire 0.8 mm, roll",
+      "quantity": "13",
+      "unit_price": "75,54"
+    },
+    {
+      "amount": "88,44",
+      "amount_minor": 8844,
+      "description": "Fuse assortment, box",
+      "quantity": "1",
+      "unit_price": "88,44"
+    },
+    {
+      "amount": "1.013,00",
+      "amount_minor": 101300,
+      "description": "Fuse assortment, box",
+      "quantity": "20",
+      "unit_price": "50,65"
+    },
+    {
+      "amount": "108,84",
+      "amount_minor": 10884,
+      "description": "Heat shrink tubing, set",
+      "quantity": "2",
+      "unit_price": "54,42"
+    },
+    {
+      "amount": "585,60",
+      "amount_minor": 58560,
+      "description": "Power strip, 6-way",
+      "quantity": "20",
+      "unit_price": "29,28"
+    },
+    {
+      "amount": "53,48",
+      "amount_minor": 5348,
+      "description": "Multimeter, handheld",
+      "quantity": "1",
+      "unit_price": "53,48"
+    },
+    {
+      "amount": "264,68",
+      "amount_minor": 26468,
+      "description": "Torch, rechargeable",
+      "quantity": "4",
+      "unit_price": "66,17"
+    },
+    {
+      "amount": "28,76",
+      "amount_minor": 2876,
+      "description": "Battery pack AA, pack of 8",
+      "quantity": "2",
+      "unit_price": "14,38"
+    },
+    {
+      "amount": "301,40",
+      "amount_minor": 30140,
+      "description": "Multimeter, handheld",
+      "quantity": "11",
+      "unit_price": "27,40"
+    },
+    {
+      "amount": "842,80",
+      "amount_minor": 84280,
+      "description": "Battery pack AA, pack of 8",
+      "quantity": "10",
+      "unit_price": "84,28"
+    },
+    {
+      "amount": "19,23",
+      "amount_minor": 1923,
+      "description": "Heat shrink tubing, set",
+      "quantity": "3",
+      "unit_price": "6,41"
+    },
+    {
+      "amount": "33,25",
+      "amount_minor": 3325,
+      "description": "Multimeter, handheld",
+      "quantity": "5",
+      "unit_price": "6,65"
+    },
+    {
+      "amount": "247,70",
+      "amount_minor": 24770,
+      "description": "Power strip, 6-way",
+      "quantity": "5",
+      "unit_price": "49,54"
+    },
+    {
+      "amount": "290,85",
+      "amount_minor": 29085,
+      "description": "Torch, rechargeable",
+      "quantity": "7",
+      "unit_price": "41,55"
+    },
+    {
+      "amount": "137,76",
+      "amount_minor": 13776,
+      "description": "Multimeter, handheld",
+      "quantity": "6",
+      "unit_price": "22,96"
+    },
+    {
+      "amount": "226,98",
+      "amount_minor": 22698,
+      "description": "Multimeter, handheld",
+      "quantity": "9",
+      "unit_price": "25,22"
+    },
+    {
+      "amount": "675,20",
+      "amount_minor": 67520,
+      "description": "Soldering wire 0.8 mm, roll",
+      "quantity": "16",
+      "unit_price": "42,20"
+    },
+    {
+      "amount": "435,68",
+      "amount_minor": 43568,
+      "description": "Fuse assortment, box",
+      "quantity": "16",
+      "unit_price": "27,23"
+    },
+    {
+      "amount": "118,28",
+      "amount_minor": 11828,
+      "description": "Fuse assortment, box",
+      "quantity": "2",
+      "unit_price": "59,14"
+    },
+    {
+      "amount": "506,79",
+      "amount_minor": 50679,
+      "description": "Fuse assortment, box",
+      "quantity": "9",
+      "unit_price": "56,31"
+    }
+  ],
+  "number_format": "1.234,56",
+  "pages": 2,
+  "planted": {
+    "arithmetic_total": "27.767,54",
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": true
+  },
+  "split": "held"
+}

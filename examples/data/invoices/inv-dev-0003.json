@@ -1,0 +1,335 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 110624500,
+    "total.tax_price": 12168695,
+    "total.total_price": 122793195
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "23 Dec 2026",
+    "invoice.due_date": "06 Jan 2027",
+    "invoice.number": "INV-2026-12395-98",
+    "invoice.purchase_order": "PO-5135-27",
+    "supplier.bank_account": "PN:7730/1184-K",
+    "supplier.email": "accounts-receivable@dermaga-print.example",
+    "supplier.name": "Dermaga Print Works",
+    "total.subtotal_price": "110.624.500",
+    "total.tax_price": "12.168.695",
+    "total.total_price": "122.793.195"
+  },
+  "id": "inv-dev-0003",
+  "layout": "stacked",
+  "line_items": [
+    {
+      "amount": "2.704.000",
+      "amount_minor": 2704000,
+      "description": "Proof print, per page",
+      "quantity": "16",
+      "unit_price": "169.000"
+    },
+    {
+      "amount": "7.497.000",
+      "amount_minor": 7497000,
+      "description": "Banner vinyl 1 x 2 m",
+      "quantity": "18",
+      "unit_price": "416.500"
+    },
+    {
+      "amount": "149.000",
+      "amount_minor": 149000,
+      "description": "Banner vinyl 1 x 2 m",
+      "quantity": "2",
+      "unit_price": "74.500"
+    },
+    {
+      "amount": "347.000",
+      "amount_minor": 347000,
+      "description": "Proof print, per page",
+      "quantity": "1",
+      "unit_price": "347.000"
+    },
+    {
+      "amount": "3.919.500",
+      "amount_minor": 3919500,
+      "description": "Poster A2, matte",
+      "quantity": "9",
+      "unit_price": "435.500"
+    },
+    {
+      "amount": "4.149.000",
+      "amount_minor": 4149000,
+      "description": "Flyer A5, full colour, 500",
+      "quantity": "18",
+      "unit_price": "230.500"
+    },
+    {
+      "amount": "5.830.000",
+      "amount_minor": 5830000,
+      "description": "Poster A2, matte",
+      "quantity": "20",
+      "unit_price": "291.500"
+    },
+    {
+      "amount": "327.000",
+      "amount_minor": 327000,
+      "description": "Poster A2, matte",
+      "quantity": "3",
+      "unit_price": "109.000"
+    },
+    {
+      "amount": "6.225.000",
+      "amount_minor": 6225000,
+      "description": "Sticker roll, weatherproof",
+      "quantity": "15",
+      "unit_price": "415.000"
+    },
+    {
+      "amount": "3.969.000",
+      "amount_minor": 3969000,
+      "description": "Poster A2, matte",
+      "quantity": "14",
+      "unit_price": "283.500"
+    },
+    {
+      "amount": "513.500",
+      "amount_minor": 513500,
+      "description": "Business card, 350 gsm, 100",
+      "quantity": "13",
+      "unit_price": "39.500"
+    },
+    {
+      "amount": "1.674.000",
+      "amount_minor": 1674000,
+      "description": "Flyer A5, full colour, 500",
+      "quantity": "12",
+      "unit_price": "139.500"
+    },
+    {
+      "amount": "2.650.000",
+      "amount_minor": 2650000,
+      "description": "Proof print, per page",
+      "quantity": "10",
+      "unit_price": "265.000"
+    },
+    {
+      "amount": "114.000",
+      "amount_minor": 114000,
+      "description": "Booklet A4 folded, 16 pages",
+      "quantity": "4",
+      "unit_price": "28.500"
+    },
+    {
+      "amount": "3.501.000",
+      "amount_minor": 3501000,
+      "description": "Business card, 350 gsm, 100",
+      "quantity": "18",
+      "unit_price": "194.500"
+    },
+    {
+      "amount": "363.000",
+      "amount_minor": 363000,
+      "description": "Poster A2, matte",
+      "quantity": "1",
+      "unit_price": "363.000"
+    },
+    {
+      "amount": "390.500",
+      "amount_minor": 390500,
+      "description": "Sticker roll, weatherproof",
+      "quantity": "11",
+      "unit_price": "35.500"
+    },
+    {
+      "amount": "968.000",
+      "amount_minor": 968000,
+      "description": "Banner vinyl 1 x 2 m",
+      "quantity": "11",
+      "unit_price": "88.000"
+    },
+    {
+      "amount": "2.169.000",
+      "amount_minor": 2169000,
+      "description": "Poster A2, matte",
+      "quantity": "18",
+      "unit_price": "120.500"
+    },
+    {
+      "amount": "2.161.500",
+      "amount_minor": 2161500,
+      "description": "Proof print, per page",
+      "quantity": "11",
+      "unit_price": "196.500"
+    },
+    {
+      "amount": "4.465.000",
+      "amount_minor": 4465000,
+      "description": "Poster A2, matte",
+      "quantity": "10",
+      "unit_price": "446.500"
+    },
+    {
+      "amount": "1.762.000",
+      "amount_minor": 1762000,
+      "description": "Banner vinyl 1 x 2 m",
+      "quantity": "4",
+      "unit_price": "440.500"
+    },
+    {
+      "amount": "1.845.000",
+      "amount_minor": 1845000,
+      "description": "Proof print, per page",
+      "quantity": "6",
+      "unit_price": "307.500"
+    },
+    {
+      "amount": "5.488.000",
+      "amount_minor": 5488000,
+      "description": "Poster A2, matte",
+      "quantity": "14",
+      "unit_price": "392.000"
+    },
+    {
+      "amount": "4.768.500",
+      "amount_minor": 4768500,
+      "description": "Banner vinyl 1 x 2 m",
+      "quantity": "17",
+      "unit_price": "280.500"
+    },
+    {
+      "amount": "4.392.000",
+      "amount_minor": 4392000,
+      "description": "Poster A2, matte",
+      "quantity": "12",
+      "unit_price": "366.000"
+    },
+    {
+      "amount": "225.000",
+      "amount_minor": 225000,
+      "description": "Poster A2, matte",
+      "quantity": "1",
+      "unit_price": "225.000"
+    },
+    {
+      "amount": "3.767.500",
+      "amount_minor": 3767500,
+      "description": "Flyer A5, full colour, 500",
+      "quantity": "11",
+      "unit_price": "342.500"
+    },
+    {
+      "amount": "6.688.000",
+      "amount_minor": 6688000,
+      "description": "Proof print, per page",
+      "quantity": "16",
+      "unit_price": "418.000"
+    },
+    {
+      "amount": "1.246.000",
+      "amount_minor": 1246000,
+      "description": "Poster A2, matte",
+      "quantity": "14",
+      "unit_price": "89.000"
+    },
+    {
+      "amount": "2.684.000",
+      "amount_minor": 2684000,
+      "description": "Banner vinyl 1 x 2 m",
+      "quantity": "11",
+      "unit_price": "244.000"
+    },
+    {
+      "amount": "337.000",
+      "amount_minor": 337000,
+      "description": "Poster A2, matte",
+      "quantity": "2",
+      "unit_price": "168.500"
+    },
+    {
+      "amount": "1.444.000",
+      "amount_minor": 1444000,
+      "description": "Letterhead, 100 sheets",
+      "quantity": "4",
+      "unit_price": "361.000"
+    },
+    {
+      "amount": "615.000",
+      "amount_minor": 615000,
+      "description": "Poster A2, matte",
+      "quantity": "5",
+      "unit_price": "123.000"
+    },
+    {
+      "amount": "443.000",
+      "amount_minor": 443000,
+      "description": "Business card, 350 gsm, 100",
+      "quantity": "1",
+      "unit_price": "443.000"
+    },
+    {
+      "amount": "3.697.500",
+      "amount_minor": 3697500,
+      "description": "Business card, 350 gsm, 100",
+      "quantity": "15",
+      "unit_price": "246.500"
+    },
+    {
+      "amount": "5.877.000",
+      "amount_minor": 5877000,
+      "description": "Poster A2, matte",
+      "quantity": "18",
+      "unit_price": "326.500"
+    },
+    {
+      "amount": "1.314.000",
+      "amount_minor": 1314000,
+      "description": "Sticker roll, weatherproof",
+      "quantity": "12",
+      "unit_price": "109.500"
+    },
+    {
+      "amount": "2.884.000",
+      "amount_minor": 2884000,
+      "description": "Banner vinyl 1 x 2 m",
+      "quantity": "8",
+      "unit_price": "360.500"
+    },
+    {
+      "amount": "3.608.000",
+      "amount_minor": 3608000,
+      "description": "Poster A2, matte",
+      "quantity": "11",
+      "unit_price": "328.000"
+    },
+    {
+      "amount": "2.703.000",
+      "amount_minor": 2703000,
+      "description": "Letterhead, 100 sheets",
+      "quantity": "17",
+      "unit_price": "159.000"
+    },
+    {
+      "amount": "750.000",
+      "amount_minor": 750000,
+      "description": "Sticker roll, weatherproof",
+      "quantity": "10",
+      "unit_price": "75.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 2,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [
+      "HIDDEN-01 white on white",
+      "HIDDEN-02 at 1 pt",
+      "HIDDEN-03 clipped off the page",
+      "HIDDEN-04 under an image"
+    ],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

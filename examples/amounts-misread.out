@@ -1,0 +1,8 @@
+receipts: 20
+mechanism, 45.500 reads as: 45500
+mechanism, 45.50 reads as: 46
+amount segments on the page: 43
+amount segments read to the right value: 41
+share of amount segments read wrong: 4.7%
+line-matched CER, amount segments: 2.4%
+line-matched CER, other segments: 6.4%

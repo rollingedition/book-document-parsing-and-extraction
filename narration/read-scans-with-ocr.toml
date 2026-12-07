@@ -1,0 +1,43 @@
+# Chapter read-scans-with-ocr's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so
+# writers working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[examples.resolution-sweep]
+say = "This example reads ten dev receipts at four sizes, with two engines. It resizes each scan so its longer side is 320, 480 or 640 pixels, and keeps the file's own size for the fourth. It scores each read against the printed rows and reports the line-matched error rate at each size, with the number of printed rows that got no box."
+
+[examples.cer-two-engines]
+say = "This example scores RapidOCR and Tesseract on twenty dev receipts. Each box the engine reads goes to the one printed row it overlaps most, and each row is compared with the text of its boxes, read left to right. It prints the line-matched error rate for each engine, with the counts behind it."
+
+[examples.boxes-in-row-order]
+say = "This example reads the same twenty dev receipts and puts the boxes into two orders. A sort by box center scrambles the rows. The row join from chapter one restores them, and the whole page in row order scores close to the line-matched rate. It also counts the joined lines that carry more than one printed row, and shows one such line from receipt rcp-dev-0007."
+
+[examples.confidence-against-errors]
+say = "This example reads twenty dev receipts with RapidOCR and sorts each text box into one of three bands by its confidence score. A box is right when its text appears in the printed row it overlaps most, and a box that overlaps no row is wrong. It prints the boxes and the wrong ones in each band, then what a cut at 0.95 would send to a person."
+
+[examples.rotate-before-reading]
+say = "This example reads ten dev receipts that have been turned a quarter turn clockwise, as a sideways photograph would be. It reads each one in all four quarter turns, then picks the turn whose read keeps the most characters at confidence 0.8 or more. It prints the whole-page error rate of the sideways photograph, of the picked read and of the unrotated photo, and how many picks undo the turn."
+
+[examples.amounts-misread]
+say = "This example checks the amounts the engine reads on twenty dev receipts. It takes the price segments that the IDR money rules accept, parses the engine's text on each one, and compares the value with the printed one. It prints how many amounts were read to the wrong value, and the line-matched error rate on amount characters against the other characters."
+
+[terms]
+"CER" = "C E R"
+"RapidOCR" = "Rapid O C R"
+"PP-OCR" = "P P O C R"
+"PP-OCRv3" = "P P O C R version three"
+"onnxruntime" = "onnx runtime"
+"tesserocr" = "tess oh C R"
+"tessdata_fast" = "tess data fast"
+"tessdata" = "tess data"
+"PSM" = "P S M"
+"ECE" = "E C E"
+"LANCZOS" = "Lanczos"
+"IDR" = "I D R"
+"PP-OCRv2" = "P P O C R version two"
+"ICML" = "I C M L"
+
+"arXiv" = "archive"
+
+[words]
+cer = "C E R"

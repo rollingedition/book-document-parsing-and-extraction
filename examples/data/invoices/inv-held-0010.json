@@ -1,0 +1,57 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 3520000,
+    "total.tax_price": 387200,
+    "total.total_price": 3907200
+  },
+  "class": "scanned",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "23/06/2026",
+    "invoice.due_date": "07/08/2026",
+    "invoice.number": "INV-2026-06796-42",
+    "invoice.purchase_order": "PO-1315-63",
+    "supplier.bank_account": "CL.9902-4413:V",
+    "supplier.email": "accounts-receivable@quillon-clean.example",
+    "supplier.name": "Quillon Cleaning Services",
+    "total.subtotal_price": "3.520.000",
+    "total.tax_price": "387.200",
+    "total.total_price": "3.907.200"
+  },
+  "id": "inv-held-0010",
+  "layout": "centred",
+  "line_items": [
+    {
+      "amount": "22.000",
+      "amount_minor": 22000,
+      "description": "Disinfectant spray 400 ml",
+      "quantity": "2",
+      "unit_price": "11.000"
+    },
+    {
+      "amount": "3.118.500",
+      "amount_minor": 3118500,
+      "description": "Cleaning trolley hire, day",
+      "quantity": "11",
+      "unit_price": "283.500"
+    },
+    {
+      "amount": "379.500",
+      "amount_minor": 379500,
+      "description": "Cleaning trolley hire, day",
+      "quantity": "11",
+      "unit_price": "34.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

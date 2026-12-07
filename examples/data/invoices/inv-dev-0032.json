@@ -1,0 +1,57 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 11224000,
+    "total.tax_price": 1234640,
+    "total.total_price": 12461640
+  },
+  "class": "photo",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "2026-04-01",
+    "invoice.due_date": "2026-04-15",
+    "invoice.number": "INV-2026-04847-40",
+    "invoice.purchase_order": "PO-7606-38",
+    "supplier.bank_account": "CL.9902-4413:V",
+    "supplier.email": "accounts-receivable@quillon-clean.example",
+    "supplier.name": "Quillon Cleaning Services",
+    "total.subtotal_price": "11.224.000",
+    "total.tax_price": "1.234.640",
+    "total.total_price": "12.461.640"
+  },
+  "id": "inv-dev-0032",
+  "layout": "band",
+  "line_items": [
+    {
+      "amount": "5.313.000",
+      "amount_minor": 5313000,
+      "description": "Hand dryer filter",
+      "quantity": "14",
+      "unit_price": "379.500"
+    },
+    {
+      "amount": "3.097.500",
+      "amount_minor": 3097500,
+      "description": "Disinfectant spray 400 ml",
+      "quantity": "7",
+      "unit_price": "442.500"
+    },
+    {
+      "amount": "2.813.500",
+      "amount_minor": 2813500,
+      "description": "Microfibre cloth, pack of 10",
+      "quantity": "17",
+      "unit_price": "165.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": "12.458.640",
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": true
+  },
+  "split": "dev"
+}

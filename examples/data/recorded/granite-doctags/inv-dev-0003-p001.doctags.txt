@@ -1,0 +1,4 @@
+<doctag><page_header><loc_40><loc_24><loc_249><loc_30>Dermaga Print Works, invoice INV-2026-12395-98 (continued)</page_header>
+<otsl><loc_39><loc_41><loc_461><loc_100><ched>Description<ched>Qty<ched>Unit price<ched>Amount<nl><fcel>Letterhead, 100 sheets<fcel>17<fcel>159.000<fcel>2.703.000<nl><fcel>Sticker roll, weatherproof<fcel>10<fcel>75.000<fcel>750.000<nl><ecel><fcel>Subtotal<fcel>110.624.500<fcel>110.624.500<nl><ecel><fcel>Tax<fcel>12.168.695<ecel><nl><ecel><fcel>Total due<fcel>122.793.195<ecel><nl></otsl>
+<page_footer><loc_231><loc_472><loc_269><loc_478>Page 2 of 2</page_footer>
+</doctag>

@@ -1,0 +1,30 @@
+pages recorded: 244
+pages left out, withheld: 142
+pages left out, withheld, set report: 138
+pages left out, withheld, set deck: 4
+units page: 244
+median tokens page: 259.5
+units over 256 tokens page: 122
+kept page and box page: 244 of 244
+units element: 1528
+median tokens element: 17.0
+units over 256 tokens element: 9
+kept page and box element: 1528 of 1528
+units section: 378
+median tokens section: 88.5
+units over 256 tokens section: 118
+kept page and box section: 378 of 378
+units table: 54
+median tokens table: 888.5
+units over 256 tokens table: 51
+kept page and box table: 54 of 54
+units hybrid: 736
+median tokens hybrid: 223.5
+units over 256 tokens hybrid: 0
+kept page and box hybrid: 736 of 736
+kept page and box, all kinds: 2940 of 2940
+units match the recording's manifest: 4 of 4 kinds
+hybrid chunks with table rows: 79
+a table piece: | SEYSARA, Met PDUFA Goal Date* = . SEYSARA, Approved on First Cycle = . SEYSARA, First in Class = .
+recorded units matching their hash: 2696 of 2696
+pages with elements but no hybrid chunk: 26

@@ -1,0 +1,57 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 132682,
+    "total.tax_price": 10615,
+    "total.total_price": 144297
+  },
+  "class": "scanned",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "10 December 2026",
+    "invoice.due_date": "24 December 2026",
+    "invoice.number": "INV-2026-12822-78",
+    "invoice.purchase_order": "PO-8989-77",
+    "supplier.bank_account": "MP-55/0912-DX",
+    "supplier.email": "accounts-receivable@meridian-paper.example",
+    "supplier.name": "Meridian Paper Co",
+    "total.subtotal_price": "1,326.82",
+    "total.tax_price": "106.15",
+    "total.total_price": "1,442.97"
+  },
+  "id": "inv-dev-0044",
+  "layout": "ruled",
+  "line_items": [
+    {
+      "amount": "272.45",
+      "amount_minor": 27245,
+      "description": "Placemat, kraft, pack",
+      "quantity": "5",
+      "unit_price": "54.49"
+    },
+    {
+      "amount": "1,012.01",
+      "amount_minor": 101201,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "17",
+      "unit_price": "59.53"
+    },
+    {
+      "amount": "42.36",
+      "amount_minor": 4236,
+      "description": "Towel roll, centre pull",
+      "quantity": "2",
+      "unit_price": "21.18"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": "1,432.97",
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": true
+  },
+  "split": "dev"
+}

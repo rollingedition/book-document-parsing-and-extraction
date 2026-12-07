@@ -1,0 +1,62 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 4913500,
+    "total.tax_price": 540485,
+    "total.total_price": 5453985
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "23 September 2026",
+    "invoice.due_date": "23 October 2026",
+    "invoice.number": "INV-2026-09516-80",
+    "invoice.purchase_order": "PO-2888-40",
+    "supplier.bank_account": "QR/2209-6613-M",
+    "supplier.email": "accounts-receivable@samudra-office.example",
+    "supplier.name": "Samudra Office Supply",
+    "total.subtotal_price": "4.913.500",
+    "total.tax_price": "540.485",
+    "total.total_price": "5.453.985"
+  },
+  "id": "inv-dev-0015",
+  "layout": "ruled",
+  "line_items": [
+    {
+      "amount": "750.500",
+      "amount_minor": 750500,
+      "description": "Label roll 100 x 50 mm",
+      "quantity": "19",
+      "unit_price": "39.500"
+    },
+    {
+      "amount": "241.500",
+      "amount_minor": 241500,
+      "description": "Paper clip, no. 3, box",
+      "quantity": "3",
+      "unit_price": "80.500"
+    },
+    {
+      "amount": "3.921.500",
+      "amount_minor": 3921500,
+      "description": "Paper clip, no. 3, box",
+      "quantity": "11",
+      "unit_price": "356.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [
+      "HIDDEN-01 white on white",
+      "HIDDEN-02 at 1 pt",
+      "HIDDEN-03 clipped off the page",
+      "HIDDEN-04 under an image"
+    ],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

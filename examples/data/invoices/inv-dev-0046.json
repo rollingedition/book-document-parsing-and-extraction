@@ -1,0 +1,66 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 13348500,
+    "total.tax_price": 1468335,
+    "total.total_price": 14816835
+  },
+  "class": "photo",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "20 Aug 2026",
+    "invoice.due_date": null,
+    "invoice.number": "INV-2026-08374-66",
+    "invoice.purchase_order": "PO-4973-65",
+    "supplier.bank_account": "ZX/4417-0088-Q",
+    "supplier.email": "accounts-receivable@kertas-mitra.example",
+    "supplier.name": "Kertas Mitra Stationery",
+    "total.subtotal_price": "13.348.500",
+    "total.tax_price": "1.468.335",
+    "total.total_price": "14.816.835"
+  },
+  "id": "inv-dev-0046",
+  "layout": "stacked",
+  "line_items": [
+    {
+      "amount": "4.780.000",
+      "amount_minor": 4780000,
+      "description": "A4 copier paper 80 gsm, ream",
+      "quantity": "20",
+      "unit_price": "239.000"
+    },
+    {
+      "amount": "1.730.000",
+      "amount_minor": 1730000,
+      "description": "Ballpoint pen, blue, box of 12",
+      "quantity": "20",
+      "unit_price": "86.500"
+    },
+    {
+      "amount": "4.603.500",
+      "amount_minor": 4603500,
+      "description": "Correction tape 5 mm",
+      "quantity": "11",
+      "unit_price": "418.500"
+    },
+    {
+      "amount": "2.235.000",
+      "amount_minor": 2235000,
+      "description": "A4 copier paper 80 gsm, ream",
+      "quantity": "6",
+      "unit_price": "372.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [
+      "invoice.due_date"
+    ],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

@@ -1,0 +1,71 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 445477,
+    "total.tax_price": 35638,
+    "total.total_price": 481115
+  },
+  "class": "photo",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "2026.07.01",
+    "invoice.due_date": "2026.07.31",
+    "invoice.number": "INV-2026-07672-90",
+    "invoice.purchase_order": "PO-9454-19",
+    "supplier.bank_account": "LB_0717-3345/RT",
+    "supplier.email": "accounts-receivable@tanjung-lab.example",
+    "supplier.name": "Tanjung Lab Equipment",
+    "total.subtotal_price": "4,454.77",
+    "total.tax_price": "356.38",
+    "total.total_price": "4,811.15"
+  },
+  "id": "inv-dev-0038",
+  "layout": "terse",
+  "line_items": [
+    {
+      "amount": "1,157.22",
+      "amount_minor": 115722,
+      "description": "Safety goggles, anti-fog",
+      "quantity": "18",
+      "unit_price": "64.29"
+    },
+    {
+      "amount": "1,179.20",
+      "amount_minor": 117920,
+      "description": "Pipette tip 200 ul, rack",
+      "quantity": "20",
+      "unit_price": "58.96"
+    },
+    {
+      "amount": "100.59",
+      "amount_minor": 10059,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "3",
+      "unit_price": "33.53"
+    },
+    {
+      "amount": "912.76",
+      "amount_minor": 91276,
+      "description": "Weighing boat, pack",
+      "quantity": "19",
+      "unit_price": "48.04"
+    },
+    {
+      "amount": "1,105.00",
+      "amount_minor": 110500,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "17",
+      "unit_price": "65.00"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

@@ -1,0 +1,351 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 109900500,
+    "total.tax_price": 12089055,
+    "total.total_price": 121992555
+  },
+  "class": "scanned",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "2026-04-02",
+    "invoice.due_date": "2026-05-02",
+    "invoice.number": "INV-2026-04688-29",
+    "invoice.purchase_order": "PO-6397-71",
+    "supplier.bank_account": "AG~3081.5520.P",
+    "supplier.email": "accounts-receivable@anggrek-mart.example",
+    "supplier.name": "Mart Kantor Anggrek",
+    "total.subtotal_price": "109.900.500",
+    "total.tax_price": "12.089.055",
+    "total.total_price": "121.992.555"
+  },
+  "id": "inv-dev-0054",
+  "layout": "band",
+  "line_items": [
+    {
+      "amount": "644.000",
+      "amount_minor": 644000,
+      "description": "Tissue box, 2-ply",
+      "quantity": "8",
+      "unit_price": "80.500"
+    },
+    {
+      "amount": "3.024.000",
+      "amount_minor": 3024000,
+      "description": "Sugar, sachet box",
+      "quantity": "12",
+      "unit_price": "252.000"
+    },
+    {
+      "amount": "3.509.000",
+      "amount_minor": 3509000,
+      "description": "Kitchen towel, roll",
+      "quantity": "11",
+      "unit_price": "319.000"
+    },
+    {
+      "amount": "460.500",
+      "amount_minor": 460500,
+      "description": "Tea bag, pack of 25",
+      "quantity": "3",
+      "unit_price": "153.500"
+    },
+    {
+      "amount": "4.330.000",
+      "amount_minor": 4330000,
+      "description": "Coffee, instant, sachet box",
+      "quantity": "10",
+      "unit_price": "433.000"
+    },
+    {
+      "amount": "208.000",
+      "amount_minor": 208000,
+      "description": "Plastic cup, 220 ml, pack",
+      "quantity": "8",
+      "unit_price": "26.000"
+    },
+    {
+      "amount": "1.324.000",
+      "amount_minor": 1324000,
+      "description": "Kitchen towel, roll",
+      "quantity": "4",
+      "unit_price": "331.000"
+    },
+    {
+      "amount": "2.795.000",
+      "amount_minor": 2795000,
+      "description": "Tissue box, 2-ply",
+      "quantity": "10",
+      "unit_price": "279.500"
+    },
+    {
+      "amount": "4.308.000",
+      "amount_minor": 4308000,
+      "description": "Tissue box, 2-ply",
+      "quantity": "12",
+      "unit_price": "359.000"
+    },
+    {
+      "amount": "2.375.000",
+      "amount_minor": 2375000,
+      "description": "Hand soap refill, 1 l",
+      "quantity": "19",
+      "unit_price": "125.000"
+    },
+    {
+      "amount": "532.000",
+      "amount_minor": 532000,
+      "description": "Coffee, instant, sachet box",
+      "quantity": "7",
+      "unit_price": "76.000"
+    },
+    {
+      "amount": "130.000",
+      "amount_minor": 130000,
+      "description": "Coffee, instant, sachet box",
+      "quantity": "10",
+      "unit_price": "13.000"
+    },
+    {
+      "amount": "3.532.000",
+      "amount_minor": 3532000,
+      "description": "Coffee, instant, sachet box",
+      "quantity": "8",
+      "unit_price": "441.500"
+    },
+    {
+      "amount": "1.010.000",
+      "amount_minor": 1010000,
+      "description": "Drinking water, 19 l",
+      "quantity": "20",
+      "unit_price": "50.500"
+    },
+    {
+      "amount": "4.185.500",
+      "amount_minor": 4185500,
+      "description": "Hand soap refill, 1 l",
+      "quantity": "11",
+      "unit_price": "380.500"
+    },
+    {
+      "amount": "692.500",
+      "amount_minor": 692500,
+      "description": "Coffee, instant, sachet box",
+      "quantity": "5",
+      "unit_price": "138.500"
+    },
+    {
+      "amount": "4.080.000",
+      "amount_minor": 4080000,
+      "description": "Tea bag, pack of 25",
+      "quantity": "12",
+      "unit_price": "340.000"
+    },
+    {
+      "amount": "967.500",
+      "amount_minor": 967500,
+      "description": "Sugar, sachet box",
+      "quantity": "15",
+      "unit_price": "64.500"
+    },
+    {
+      "amount": "655.000",
+      "amount_minor": 655000,
+      "description": "Coffee, instant, sachet box",
+      "quantity": "10",
+      "unit_price": "65.500"
+    },
+    {
+      "amount": "726.000",
+      "amount_minor": 726000,
+      "description": "Coffee, instant, sachet box",
+      "quantity": "12",
+      "unit_price": "60.500"
+    },
+    {
+      "amount": "1.164.000",
+      "amount_minor": 1164000,
+      "description": "Hand soap refill, 1 l",
+      "quantity": "12",
+      "unit_price": "97.000"
+    },
+    {
+      "amount": "6.136.000",
+      "amount_minor": 6136000,
+      "description": "Tea bag, pack of 25",
+      "quantity": "16",
+      "unit_price": "383.500"
+    },
+    {
+      "amount": "3.816.000",
+      "amount_minor": 3816000,
+      "description": "Coffee, instant, sachet box",
+      "quantity": "12",
+      "unit_price": "318.000"
+    },
+    {
+      "amount": "2.020.000",
+      "amount_minor": 2020000,
+      "description": "Kitchen towel, roll",
+      "quantity": "20",
+      "unit_price": "101.000"
+    },
+    {
+      "amount": "4.476.000",
+      "amount_minor": 4476000,
+      "description": "Kitchen towel, roll",
+      "quantity": "12",
+      "unit_price": "373.000"
+    },
+    {
+      "amount": "1.566.000",
+      "amount_minor": 1566000,
+      "description": "Drinking water, 19 l",
+      "quantity": "12",
+      "unit_price": "130.500"
+    },
+    {
+      "amount": "2.597.000",
+      "amount_minor": 2597000,
+      "description": "Hand soap refill, 1 l",
+      "quantity": "14",
+      "unit_price": "185.500"
+    },
+    {
+      "amount": "7.310.000",
+      "amount_minor": 7310000,
+      "description": "Drinking water, 19 l",
+      "quantity": "20",
+      "unit_price": "365.500"
+    },
+    {
+      "amount": "3.798.000",
+      "amount_minor": 3798000,
+      "description": "Drinking water, 19 l",
+      "quantity": "18",
+      "unit_price": "211.000"
+    },
+    {
+      "amount": "4.738.500",
+      "amount_minor": 4738500,
+      "description": "Sugar, sachet box",
+      "quantity": "13",
+      "unit_price": "364.500"
+    },
+    {
+      "amount": "602.000",
+      "amount_minor": 602000,
+      "description": "Tea bag, pack of 25",
+      "quantity": "7",
+      "unit_price": "86.000"
+    },
+    {
+      "amount": "2.538.000",
+      "amount_minor": 2538000,
+      "description": "Hand soap refill, 1 l",
+      "quantity": "18",
+      "unit_price": "141.000"
+    },
+    {
+      "amount": "6.451.500",
+      "amount_minor": 6451500,
+      "description": "Plastic cup, 220 ml, pack",
+      "quantity": "17",
+      "unit_price": "379.500"
+    },
+    {
+      "amount": "3.680.000",
+      "amount_minor": 3680000,
+      "description": "Kitchen towel, roll",
+      "quantity": "20",
+      "unit_price": "184.000"
+    },
+    {
+      "amount": "3.123.000",
+      "amount_minor": 3123000,
+      "description": "Hand soap refill, 1 l",
+      "quantity": "9",
+      "unit_price": "347.000"
+    },
+    {
+      "amount": "1.852.500",
+      "amount_minor": 1852500,
+      "description": "Hand soap refill, 1 l",
+      "quantity": "15",
+      "unit_price": "123.500"
+    },
+    {
+      "amount": "190.000",
+      "amount_minor": 190000,
+      "description": "Kitchen towel, roll",
+      "quantity": "10",
+      "unit_price": "19.000"
+    },
+    {
+      "amount": "5.715.000",
+      "amount_minor": 5715000,
+      "description": "Kitchen towel, roll",
+      "quantity": "18",
+      "unit_price": "317.500"
+    },
+    {
+      "amount": "2.691.000",
+      "amount_minor": 2691000,
+      "description": "Kitchen towel, roll",
+      "quantity": "9",
+      "unit_price": "299.000"
+    },
+    {
+      "amount": "1.260.000",
+      "amount_minor": 1260000,
+      "description": "Tissue box, 2-ply",
+      "quantity": "8",
+      "unit_price": "157.500"
+    },
+    {
+      "amount": "1.116.000",
+      "amount_minor": 1116000,
+      "description": "Drinking water, 19 l",
+      "quantity": "9",
+      "unit_price": "124.000"
+    },
+    {
+      "amount": "798.000",
+      "amount_minor": 798000,
+      "description": "Sugar, sachet box",
+      "quantity": "19",
+      "unit_price": "42.000"
+    },
+    {
+      "amount": "509.000",
+      "amount_minor": 509000,
+      "description": "Tissue box, 2-ply",
+      "quantity": "2",
+      "unit_price": "254.500"
+    },
+    {
+      "amount": "1.866.000",
+      "amount_minor": 1866000,
+      "description": "Coffee, instant, sachet box",
+      "quantity": "12",
+      "unit_price": "155.500"
+    },
+    {
+      "amount": "399.000",
+      "amount_minor": 399000,
+      "description": "Plastic cup, 220 ml, pack",
+      "quantity": "14",
+      "unit_price": "28.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 2,
+  "planted": {
+    "arithmetic_total": "121.989.555",
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": true
+  },
+  "split": "dev"
+}

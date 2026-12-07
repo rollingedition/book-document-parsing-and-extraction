@@ -1,0 +1,41 @@
+{
+ "script": "recordings/group_a_docling_current.py",
+ "model": "docling-project/docling-layout-heron + docling-project/docling-models (TableFormer accurate)",
+ "model_version": "layout 8f39ad3c0b4c58e9c2d2c84a38465abf757272d8; models fc0f2d45e2218ea24bce5045f58a389aed16dc23",
+ "prompt_sha256": "none",
+ "licence": "apache-2.0 (Heron); cdla-permissive-2.0 (TableFormer)",
+ "items": 8,
+ "pages": 11,
+ "pages_chosen_with": "layout.sample logic: numpy default_rng(seed=0) permutation, 11-page budget, born-digital dev invoices",
+ "docling": "2.155.0",
+ "torch": "2.15.0+cpu",
+ "torchvision": "0.29.2+cpu",
+ "settings": {
+  "do_table_structure": true,
+  "table_mode": "accurate",
+  "do_ocr": false,
+  "enable_remote_services": false
+ },
+ "threads": {
+  "docling": 2,
+  "env": 2
+ },
+ "machine": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "vcpus": 4,
+  "threads": 2
+ },
+ "seed": 0,
+ "why": "the layout and table models' output differs between CPUs at the same pins (a figure drawn from it had 7 elements on an AMD c3d against 9 here), so these examples read this recording",
+ "created": "2026-12-07",
+ "outputs": [
+  "inv-dev-0010.json.gz",
+  "inv-dev-0012.json.gz",
+  "inv-dev-0013.json.gz",
+  "inv-dev-0015.json.gz",
+  "inv-dev-0035.json.gz",
+  "inv-dev-0040.json.gz",
+  "inv-dev-0051.json.gz",
+  "inv-dev-0059.json.gz"
+ ]
+}

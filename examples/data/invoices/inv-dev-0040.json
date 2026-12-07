@@ -1,0 +1,370 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 113970000,
+    "total.tax_price": 12536700,
+    "total.total_price": 126506700
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "11 Jan 2026",
+    "invoice.due_date": "25 Jan 2026",
+    "invoice.number": "INV-2026-01135-20",
+    "invoice.purchase_order": "PO-8710-89",
+    "supplier.bank_account": "CL.9902-4413:V",
+    "supplier.email": "accounts-receivable@quillon-clean.example",
+    "supplier.name": "Quillon Cleaning Services",
+    "total.subtotal_price": "113.970.000",
+    "total.tax_price": "12.536.700",
+    "total.total_price": "126.506.700"
+  },
+  "id": "inv-dev-0040",
+  "layout": "stacked",
+  "line_items": [
+    {
+      "amount": "2.170.000",
+      "amount_minor": 2170000,
+      "description": "Floor cleaner 5 l",
+      "quantity": "14",
+      "unit_price": "155.000"
+    },
+    {
+      "amount": "5.857.500",
+      "amount_minor": 5857500,
+      "description": "Disinfectant spray 400 ml",
+      "quantity": "15",
+      "unit_price": "390.500"
+    },
+    {
+      "amount": "4.120.000",
+      "amount_minor": 4120000,
+      "description": "Mop head, replacement",
+      "quantity": "16",
+      "unit_price": "257.500"
+    },
+    {
+      "amount": "2.442.000",
+      "amount_minor": 2442000,
+      "description": "Bin liner 120 l, roll",
+      "quantity": "6",
+      "unit_price": "407.000"
+    },
+    {
+      "amount": "2.107.000",
+      "amount_minor": 2107000,
+      "description": "Hand dryer filter",
+      "quantity": "7",
+      "unit_price": "301.000"
+    },
+    {
+      "amount": "408.000",
+      "amount_minor": 408000,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "8",
+      "unit_price": "51.000"
+    },
+    {
+      "amount": "1.650.000",
+      "amount_minor": 1650000,
+      "description": "Microfibre cloth, pack of 10",
+      "quantity": "5",
+      "unit_price": "330.000"
+    },
+    {
+      "amount": "1.428.000",
+      "amount_minor": 1428000,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "6",
+      "unit_price": "238.000"
+    },
+    {
+      "amount": "4.725.500",
+      "amount_minor": 4725500,
+      "description": "Mop head, replacement",
+      "quantity": "13",
+      "unit_price": "363.500"
+    },
+    {
+      "amount": "7.497.000",
+      "amount_minor": 7497000,
+      "description": "Disinfectant spray 400 ml",
+      "quantity": "18",
+      "unit_price": "416.500"
+    },
+    {
+      "amount": "4.822.500",
+      "amount_minor": 4822500,
+      "description": "Floor cleaner 5 l",
+      "quantity": "15",
+      "unit_price": "321.500"
+    },
+    {
+      "amount": "615.000",
+      "amount_minor": 615000,
+      "description": "Cleaning trolley hire, day",
+      "quantity": "2",
+      "unit_price": "307.500"
+    },
+    {
+      "amount": "5.800.000",
+      "amount_minor": 5800000,
+      "description": "Hand dryer filter",
+      "quantity": "20",
+      "unit_price": "290.000"
+    },
+    {
+      "amount": "81.000",
+      "amount_minor": 81000,
+      "description": "Hand dryer filter",
+      "quantity": "3",
+      "unit_price": "27.000"
+    },
+    {
+      "amount": "1.204.500",
+      "amount_minor": 1204500,
+      "description": "Floor cleaner 5 l",
+      "quantity": "3",
+      "unit_price": "401.500"
+    },
+    {
+      "amount": "630.000",
+      "amount_minor": 630000,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "18",
+      "unit_price": "35.000"
+    },
+    {
+      "amount": "680.000",
+      "amount_minor": 680000,
+      "description": "Microfibre cloth, pack of 10",
+      "quantity": "2",
+      "unit_price": "340.000"
+    },
+    {
+      "amount": "1.657.500",
+      "amount_minor": 1657500,
+      "description": "Microfibre cloth, pack of 10",
+      "quantity": "17",
+      "unit_price": "97.500"
+    },
+    {
+      "amount": "2.690.000",
+      "amount_minor": 2690000,
+      "description": "Mop head, replacement",
+      "quantity": "20",
+      "unit_price": "134.500"
+    },
+    {
+      "amount": "442.500",
+      "amount_minor": 442500,
+      "description": "Mop head, replacement",
+      "quantity": "5",
+      "unit_price": "88.500"
+    },
+    {
+      "amount": "1.578.500",
+      "amount_minor": 1578500,
+      "description": "Bin liner 120 l, roll",
+      "quantity": "11",
+      "unit_price": "143.500"
+    },
+    {
+      "amount": "963.000",
+      "amount_minor": 963000,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "6",
+      "unit_price": "160.500"
+    },
+    {
+      "amount": "1.595.000",
+      "amount_minor": 1595000,
+      "description": "Disinfectant spray 400 ml",
+      "quantity": "10",
+      "unit_price": "159.500"
+    },
+    {
+      "amount": "2.517.500",
+      "amount_minor": 2517500,
+      "description": "Microfibre cloth, pack of 10",
+      "quantity": "19",
+      "unit_price": "132.500"
+    },
+    {
+      "amount": "2.433.000",
+      "amount_minor": 2433000,
+      "description": "Cleaning trolley hire, day",
+      "quantity": "6",
+      "unit_price": "405.500"
+    },
+    {
+      "amount": "5.077.500",
+      "amount_minor": 5077500,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "15",
+      "unit_price": "338.500"
+    },
+    {
+      "amount": "240.000",
+      "amount_minor": 240000,
+      "description": "Hand dryer filter",
+      "quantity": "3",
+      "unit_price": "80.000"
+    },
+    {
+      "amount": "711.000",
+      "amount_minor": 711000,
+      "description": "Mop head, replacement",
+      "quantity": "3",
+      "unit_price": "237.000"
+    },
+    {
+      "amount": "1.480.000",
+      "amount_minor": 1480000,
+      "description": "Mop head, replacement",
+      "quantity": "10",
+      "unit_price": "148.000"
+    },
+    {
+      "amount": "925.000",
+      "amount_minor": 925000,
+      "description": "Disinfectant spray 400 ml",
+      "quantity": "5",
+      "unit_price": "185.000"
+    },
+    {
+      "amount": "5.024.500",
+      "amount_minor": 5024500,
+      "description": "Cleaning trolley hire, day",
+      "quantity": "13",
+      "unit_price": "386.500"
+    },
+    {
+      "amount": "1.715.000",
+      "amount_minor": 1715000,
+      "description": "Disinfectant spray 400 ml",
+      "quantity": "5",
+      "unit_price": "343.000"
+    },
+    {
+      "amount": "4.970.000",
+      "amount_minor": 4970000,
+      "description": "Disinfectant spray 400 ml",
+      "quantity": "20",
+      "unit_price": "248.500"
+    },
+    {
+      "amount": "2.639.000",
+      "amount_minor": 2639000,
+      "description": "Cleaning trolley hire, day",
+      "quantity": "7",
+      "unit_price": "377.000"
+    },
+    {
+      "amount": "3.384.000",
+      "amount_minor": 3384000,
+      "description": "Bin liner 120 l, roll",
+      "quantity": "9",
+      "unit_price": "376.000"
+    },
+    {
+      "amount": "760.000",
+      "amount_minor": 760000,
+      "description": "Mop head, replacement",
+      "quantity": "8",
+      "unit_price": "95.000"
+    },
+    {
+      "amount": "3.262.000",
+      "amount_minor": 3262000,
+      "description": "Microfibre cloth, pack of 10",
+      "quantity": "14",
+      "unit_price": "233.000"
+    },
+    {
+      "amount": "466.000",
+      "amount_minor": 466000,
+      "description": "Hand dryer filter",
+      "quantity": "2",
+      "unit_price": "233.000"
+    },
+    {
+      "amount": "3.521.000",
+      "amount_minor": 3521000,
+      "description": "Microfibre cloth, pack of 10",
+      "quantity": "14",
+      "unit_price": "251.500"
+    },
+    {
+      "amount": "984.000",
+      "amount_minor": 984000,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "12",
+      "unit_price": "82.000"
+    },
+    {
+      "amount": "1.732.000",
+      "amount_minor": 1732000,
+      "description": "Mop head, replacement",
+      "quantity": "4",
+      "unit_price": "433.000"
+    },
+    {
+      "amount": "2.844.000",
+      "amount_minor": 2844000,
+      "description": "Bin liner 120 l, roll",
+      "quantity": "9",
+      "unit_price": "316.000"
+    },
+    {
+      "amount": "1.408.000",
+      "amount_minor": 1408000,
+      "description": "Floor cleaner 5 l",
+      "quantity": "11",
+      "unit_price": "128.000"
+    },
+    {
+      "amount": "3.146.500",
+      "amount_minor": 3146500,
+      "description": "Hand dryer filter",
+      "quantity": "7",
+      "unit_price": "449.500"
+    },
+    {
+      "amount": "2.552.000",
+      "amount_minor": 2552000,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "16",
+      "unit_price": "159.500"
+    },
+    {
+      "amount": "213.500",
+      "amount_minor": 213500,
+      "description": "Disinfectant spray 400 ml",
+      "quantity": "1",
+      "unit_price": "213.500"
+    },
+    {
+      "amount": "6.800.000",
+      "amount_minor": 6800000,
+      "description": "Cleaning trolley hire, day",
+      "quantity": "16",
+      "unit_price": "425.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 2,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [
+      "HIDDEN-01 white on white",
+      "HIDDEN-02 at 1 pt",
+      "HIDDEN-03 clipped off the page",
+      "HIDDEN-04 under an image"
+    ],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

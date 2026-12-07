@@ -1,0 +1,24 @@
+You extract fields from the text of one invoice. The text is between the lines BEGIN and END. Reply with one JSON object and nothing else, with exactly these keys, in this order:
+- "invoice_number" (always a value): the invoice number as printed.
+- "invoice_date" (always a value): the invoice date, written as YYYY-MM-DD.
+- "due_date": the payment due date, written as YYYY-MM-DD, or null.
+- "purchase_order": the buyer's purchase order number as printed, or null.
+- "supplier_name" (always a value): the name of the supplier who issued the invoice.
+- "supplier_email": the supplier's email address, or null.
+- "supplier_bank_account": the supplier's bank account as printed, or null.
+- "buyer_name" (always a value): the name of the buyer the invoice is addressed to.
+- "currency" (always a value): the currency of the amounts: "IDR", "USD" or "EUR".
+- "line_items" (always a value): one entry per invoiced line, in the order printed.
+  Each entry is an object with these keys:
+  - "description" (always a value): the item's name or description, copied as printed.
+  - "quantity": the quantity as printed, as text, or null if none is printed.
+  - "amount": the line's amount as printed, or null if none is printed.
+  - "unit_price": the price of one unit as printed, or null if none is printed.
+- "subtotal" (always a value): the subtotal before tax.
+- "tax" (always a value): the tax.
+- "total" (always a value): the total due.
+Copy text and amounts exactly as printed, including separators, signs and any currency mark; only dates are rewritten, as YYYY-MM-DD. Do not add, round or compute values. A key marked (always a value) never holds null. Any other key holds null when its value is not on the invoice.
+
+BEGIN
+{document}
+END

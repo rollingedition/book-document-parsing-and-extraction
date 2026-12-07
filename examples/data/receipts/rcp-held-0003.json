@@ -1,0 +1,275 @@
+{
+  "gt_parse": {
+    "menu": {
+      "cnt": "1X",
+      "nm": "DONAT GULA",
+      "price": "11,000",
+      "unitprice": "@11000"
+    },
+    "sub_total": {
+      "subtotal_price": "11,000"
+    },
+    "total": {
+      "cashprice": "11,000",
+      "menuqty_cnt": "1.00xITEMs",
+      "total_price": "11,000"
+    }
+  },
+  "id": "rcp-held-0003",
+  "image": {
+    "file": "rcp-held-0003.jpg",
+    "size": [
+      640,
+      960
+    ],
+    "source_size": [
+      864,
+      1296
+    ]
+  },
+  "source": {
+    "dataset": "naver-clova-ix/cord-v2",
+    "revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+    "row": 3,
+    "split": "test"
+  },
+  "split": "held-out",
+  "valid_line": [
+    {
+      "category": "menu.cnt",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 148,
+            "x2": 182,
+            "x3": 182,
+            "x4": 148,
+            "y1": 666,
+            "y2": 666,
+            "y3": 700,
+            "y4": 700
+          },
+          "row_id": 2156639,
+          "text": "1X"
+        }
+      ]
+    },
+    {
+      "category": "menu.unitprice",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 388,
+            "x2": 491,
+            "x3": 493,
+            "x4": 390,
+            "y1": 652,
+            "y2": 646,
+            "y3": 683,
+            "y4": 689
+          },
+          "row_id": 2156639,
+          "text": "@11000"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 148,
+            "x2": 232,
+            "x3": 232,
+            "x4": 148,
+            "y1": 702,
+            "y2": 702,
+            "y3": 738,
+            "y4": 738
+          },
+          "row_id": 2156640,
+          "text": "DONAT"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 244,
+            "x2": 314,
+            "x3": 314,
+            "x4": 244,
+            "y1": 698,
+            "y2": 698,
+            "y3": 734,
+            "y4": 734
+          },
+          "row_id": 2156640,
+          "text": "GULA"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 574,
+            "x2": 679,
+            "x3": 680,
+            "x4": 576,
+            "y1": 680,
+            "y2": 676,
+            "y3": 714,
+            "y4": 718
+          },
+          "row_id": 2156640,
+          "text": "11,000"
+        }
+      ]
+    },
+    {
+      "category": "total.menuqty_cnt",
+      "group_id": 5,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 330,
+            "x2": 495,
+            "x3": 497,
+            "x4": 332,
+            "y1": 736,
+            "y2": 726,
+            "y3": 763,
+            "y4": 773
+          },
+          "row_id": 2156641,
+          "text": "1.00xITEMs"
+        }
+      ]
+    },
+    {
+      "category": "sub_total.subtotal_price",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 153,
+            "x2": 285,
+            "x3": 287,
+            "x4": 154,
+            "y1": 782,
+            "y2": 777,
+            "y3": 814,
+            "y4": 819
+          },
+          "row_id": 2156642,
+          "text": "SUBTOTAL"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 579,
+            "x2": 684,
+            "x3": 687,
+            "x4": 583,
+            "y1": 764,
+            "y2": 755,
+            "y3": 794,
+            "y4": 803
+          },
+          "row_id": 2156642,
+          "text": "11,000"
+        }
+      ]
+    },
+    {
+      "category": "total.total_price",
+      "group_id": 5,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 159,
+            "x2": 315,
+            "x3": 316,
+            "x4": 160,
+            "y1": 822,
+            "y2": 817,
+            "y3": 853,
+            "y4": 858
+          },
+          "row_id": 2156643,
+          "text": "TOTAL"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 584,
+            "x2": 689,
+            "x3": 691,
+            "x4": 586,
+            "y1": 804,
+            "y2": 798,
+            "y3": 837,
+            "y4": 842
+          },
+          "row_id": 2156643,
+          "text": "11,000"
+        }
+      ]
+    },
+    {
+      "category": "total.cashprice",
+      "group_id": 5,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 158,
+            "x2": 287,
+            "x3": 289,
+            "x4": 160,
+            "y1": 861,
+            "y2": 856,
+            "y3": 893,
+            "y4": 898
+          },
+          "row_id": 2156644,
+          "text": "CASH"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 586,
+            "x2": 691,
+            "x3": 693,
+            "x4": 589,
+            "y1": 845,
+            "y2": 838,
+            "y3": 877,
+            "y4": 885
+          },
+          "row_id": 2156644,
+          "text": "11,000"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+receipt, dev documents: 40
+receipt, chapter-1-4b, documents: 40
+receipt, chapter-1-4b, valid replies: 26 of 40
+receipt, chapter-1-4b, cut-off replies: 0 of 40
+receipt, chapter-1-4b, currency: right 26 of 40
+receipt, chapter-1-4b, line_items: right 21 of 40
+receipt, chapter-1-4b, subtotal: right 16 of 40
+receipt, chapter-1-4b, discount: right 25 of 40
+receipt, chapter-1-4b, service_charge: right 25 of 40
+receipt, chapter-1-4b, tax: right 23 of 40
+receipt, chapter-1-4b, total: right 25 of 40
+receipt, chapter-1-4b, cash_paid: right 23 of 40
+receipt, chapter-1-4b, change: right 24 of 40
+receipt, chapter-1-06b, documents: 40
+receipt, chapter-1-06b, valid replies: 28 of 40
+receipt, chapter-1-06b, cut-off replies: 2 of 40
+receipt, chapter-1-06b, currency: right 28 of 40
+receipt, chapter-1-06b, line_items: right 15 of 40
+receipt, chapter-1-06b, subtotal: right 13 of 40
+receipt, chapter-1-06b, discount: right 2 of 40
+receipt, chapter-1-06b, service_charge: right 18 of 40
+receipt, chapter-1-06b, tax: right 18 of 40
+receipt, chapter-1-06b, total: right 22 of 40
+receipt, chapter-1-06b, cash_paid: right 17 of 40
+receipt, chapter-1-06b, change: right 16 of 40
+receipt, vlm-2b, documents: 40
+receipt, vlm-2b, valid replies: 37 of 40
+receipt, vlm-2b, cut-off replies: 0 of 40
+receipt, vlm-2b, currency: right 37 of 40
+receipt, vlm-2b, line_items: right 27 of 40
+receipt, vlm-2b, subtotal: right 25 of 40
+receipt, vlm-2b, discount: right 32 of 40
+receipt, vlm-2b, service_charge: right 35 of 40
+receipt, vlm-2b, tax: right 27 of 40
+receipt, vlm-2b, total: right 36 of 40
+receipt, vlm-2b, cash_paid: right 31 of 40
+receipt, vlm-2b, change: right 32 of 40
+born-digital, dev documents: 20
+born-digital, chapter-1-4b, documents: 20
+born-digital, chapter-1-4b, valid replies: 14 of 20
+born-digital, chapter-1-4b, cut-off replies: 6 of 20
+born-digital, chapter-1-4b, invoice_number: right 14 of 20
+born-digital, chapter-1-4b, invoice_date: right 14 of 20
+born-digital, chapter-1-4b, due_date: right 14 of 20
+born-digital, chapter-1-4b, purchase_order: right 14 of 20
+born-digital, chapter-1-4b, supplier_name: right 12 of 20
+born-digital, chapter-1-4b, supplier_email: right 14 of 20
+born-digital, chapter-1-4b, supplier_bank_account: right 14 of 20
+born-digital, chapter-1-4b, buyer_name: right 13 of 20
+born-digital, chapter-1-4b, currency: right 12 of 20
+born-digital, chapter-1-4b, line_items: right 14 of 20
+born-digital, chapter-1-4b, subtotal: right 14 of 20
+born-digital, chapter-1-4b, tax: right 14 of 20
+born-digital, chapter-1-4b, total: right 14 of 20
+born-digital, chapter-1-06b, documents: 20
+born-digital, chapter-1-06b, valid replies: 3 of 20
+born-digital, chapter-1-06b, cut-off replies: 8 of 20
+born-digital, chapter-1-06b, invoice_number: right 3 of 20
+born-digital, chapter-1-06b, invoice_date: right 3 of 20
+born-digital, chapter-1-06b, due_date: right 3 of 20
+born-digital, chapter-1-06b, purchase_order: right 3 of 20
+born-digital, chapter-1-06b, supplier_name: right 2 of 20
+born-digital, chapter-1-06b, supplier_email: right 2 of 20
+born-digital, chapter-1-06b, supplier_bank_account: right 3 of 20
+born-digital, chapter-1-06b, buyer_name: right 2 of 20
+born-digital, chapter-1-06b, currency: right 3 of 20
+born-digital, chapter-1-06b, line_items: right 3 of 20
+born-digital, chapter-1-06b, subtotal: right 3 of 20
+born-digital, chapter-1-06b, tax: right 3 of 20
+born-digital, chapter-1-06b, total: right 3 of 20
+born-digital, docling-4b, documents: 20
+born-digital, docling-4b, valid replies: 14 of 20
+born-digital, docling-4b, cut-off replies: 6 of 20
+born-digital, docling-4b, invoice_number: right 14 of 20
+born-digital, docling-4b, invoice_date: right 14 of 20
+born-digital, docling-4b, due_date: right 14 of 20
+born-digital, docling-4b, purchase_order: right 14 of 20
+born-digital, docling-4b, supplier_name: right 14 of 20
+born-digital, docling-4b, supplier_email: right 14 of 20
+born-digital, docling-4b, supplier_bank_account: right 14 of 20
+born-digital, docling-4b, buyer_name: right 6 of 20
+born-digital, docling-4b, currency: right 12 of 20
+born-digital, docling-4b, line_items: right 14 of 20
+born-digital, docling-4b, subtotal: right 14 of 20
+born-digital, docling-4b, tax: right 14 of 20
+born-digital, docling-4b, total: right 14 of 20
+scan, dev documents: 40
+scan, chapter-1-4b, documents: 40
+scan, chapter-1-4b, valid replies: 26 of 40
+scan, chapter-1-4b, cut-off replies: 12 of 40
+scan, chapter-1-4b, invoice_number: right 26 of 40
+scan, chapter-1-4b, invoice_date: right 26 of 40
+scan, chapter-1-4b, due_date: right 25 of 40
+scan, chapter-1-4b, purchase_order: right 20 of 40
+scan, chapter-1-4b, supplier_name: right 25 of 40
+scan, chapter-1-4b, supplier_email: right 26 of 40
+scan, chapter-1-4b, supplier_bank_account: right 26 of 40
+scan, chapter-1-4b, buyer_name: right 26 of 40
+scan, chapter-1-4b, currency: right 16 of 40
+scan, chapter-1-4b, line_items: right 12 of 40
+scan, chapter-1-4b, subtotal: right 25 of 40
+scan, chapter-1-4b, tax: right 25 of 40
+scan, chapter-1-4b, total: right 26 of 40
+scan, chapter-1-06b, documents: 40
+scan, chapter-1-06b, valid replies: 17 of 40
+scan, chapter-1-06b, cut-off replies: 8 of 40
+scan, chapter-1-06b, invoice_number: right 17 of 40
+scan, chapter-1-06b, invoice_date: right 17 of 40
+scan, chapter-1-06b, due_date: right 14 of 40
+scan, chapter-1-06b, purchase_order: right 11 of 40
+scan, chapter-1-06b, supplier_name: right 14 of 40
+scan, chapter-1-06b, supplier_email: right 17 of 40
+scan, chapter-1-06b, supplier_bank_account: right 17 of 40
+scan, chapter-1-06b, buyer_name: right 15 of 40
+scan, chapter-1-06b, currency: right 7 of 40
+scan, chapter-1-06b, line_items: right 3 of 40
+scan, chapter-1-06b, subtotal: right 15 of 40
+scan, chapter-1-06b, tax: right 15 of 40
+scan, chapter-1-06b, total: right 16 of 40
+scan, docling-4b, documents: 40
+scan, docling-4b, valid replies: 25 of 40
+scan, docling-4b, cut-off replies: 12 of 40
+scan, docling-4b, invoice_number: right 25 of 40
+scan, docling-4b, invoice_date: right 25 of 40
+scan, docling-4b, due_date: right 25 of 40
+scan, docling-4b, purchase_order: right 18 of 40
+scan, docling-4b, supplier_name: right 20 of 40
+scan, docling-4b, supplier_email: right 25 of 40
+scan, docling-4b, supplier_bank_account: right 25 of 40
+scan, docling-4b, buyer_name: right 14 of 40
+scan, docling-4b, currency: right 14 of 40
+scan, docling-4b, line_items: right 14 of 40
+scan, docling-4b, subtotal: right 25 of 40
+scan, docling-4b, tax: right 25 of 40
+scan, docling-4b, total: right 25 of 40

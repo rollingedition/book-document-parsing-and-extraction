@@ -1,0 +1,383 @@
+{
+  "gt_parse": {
+    "menu": [
+      {
+        "cnt": "170",
+        "nm": "ROTI UNYIL",
+        "price": "272.000"
+      },
+      {
+        "cnt": "1",
+        "nm": "PAPER BAG BESAR",
+        "price": "6.000"
+      }
+    ],
+    "total": {
+      "cashprice": "300.000",
+      "changeprice": "22.000",
+      "menuqty_cnt": "171",
+      "total_price": "278.000"
+    }
+  },
+  "id": "rcp-dev-0043",
+  "image": {
+    "file": "rcp-dev-0043.jpg",
+    "size": [
+      720,
+      960
+    ],
+    "source_size": [
+      960,
+      1280
+    ]
+  },
+  "source": {
+    "dataset": "naver-clova-ix/cord-v2",
+    "revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+    "row": 43,
+    "split": "validation"
+  },
+  "split": "dev",
+  "valid_line": [
+    {
+      "category": "menu.nm",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 45,
+            "x2": 130,
+            "x3": 126,
+            "x4": 40,
+            "y1": 288,
+            "y2": 289,
+            "y3": 326,
+            "y4": 327
+          },
+          "row_id": 646751,
+          "text": "ROTI"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 143,
+            "x2": 244,
+            "x3": 244,
+            "x4": 139,
+            "y1": 285,
+            "y2": 291,
+            "y3": 328,
+            "y4": 326
+          },
+          "row_id": 646751,
+          "text": "UNYIL"
+        }
+      ]
+    },
+    {
+      "category": "menu.cnt",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 507,
+            "x2": 568,
+            "x3": 568,
+            "x4": 508,
+            "y1": 296,
+            "y2": 298,
+            "y3": 330,
+            "y4": 334
+          },
+          "row_id": 646751,
+          "text": "170"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 675,
+            "x2": 801,
+            "x3": 802,
+            "x4": 672,
+            "y1": 300,
+            "y2": 306,
+            "y3": 346,
+            "y4": 341
+          },
+          "row_id": 646751,
+          "text": "272.000"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 40,
+            "x2": 145,
+            "x3": 145,
+            "x4": 35,
+            "y1": 333,
+            "y2": 328,
+            "y3": 372,
+            "y4": 372
+          },
+          "row_id": 646752,
+          "text": "PAPER"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 158,
+            "x2": 224,
+            "x3": 224,
+            "x4": 158,
+            "y1": 333,
+            "y2": 333,
+            "y3": 375,
+            "y4": 375
+          },
+          "row_id": 646752,
+          "text": "BAG"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 241,
+            "x2": 344,
+            "x3": 343,
+            "x4": 235,
+            "y1": 335,
+            "y2": 340,
+            "y3": 376,
+            "y4": 372
+          },
+          "row_id": 646752,
+          "text": "BESAR"
+        }
+      ]
+    },
+    {
+      "category": "menu.cnt",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 547,
+            "x2": 565,
+            "x3": 567,
+            "x4": 544,
+            "y1": 343,
+            "y2": 345,
+            "y3": 380,
+            "y4": 380
+          },
+          "row_id": 646752,
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 710,
+            "x2": 804,
+            "x3": 806,
+            "x4": 707,
+            "y1": 353,
+            "y2": 355,
+            "y3": 392,
+            "y4": 391
+          },
+          "row_id": 646752,
+          "text": "6.000"
+        }
+      ]
+    },
+    {
+      "category": "total.total_price",
+      "group_id": 5,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 469,
+            "x2": 569,
+            "x3": 570,
+            "x4": 467,
+            "y1": 435,
+            "y2": 439,
+            "y3": 480,
+            "y4": 479
+          },
+          "row_id": 646753,
+          "text": "Total"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 678,
+            "x2": 813,
+            "x3": 813,
+            "x4": 675,
+            "y1": 441,
+            "y2": 447,
+            "y3": 487,
+            "y4": 488
+          },
+          "row_id": 646753,
+          "text": "278.000"
+        }
+      ]
+    },
+    {
+      "category": "total.cashprice",
+      "group_id": 5,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 489,
+            "x2": 576,
+            "x3": 572,
+            "x4": 486,
+            "y1": 535,
+            "y2": 536,
+            "y3": 582,
+            "y4": 580
+          },
+          "row_id": 646754,
+          "text": "Cash"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 681,
+            "x2": 817,
+            "x3": 817,
+            "x4": 678,
+            "y1": 540,
+            "y2": 543,
+            "y3": 584,
+            "y4": 582
+          },
+          "row_id": 646754,
+          "text": "300.000"
+        }
+      ]
+    },
+    {
+      "category": "total.changeprice",
+      "group_id": 5,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 428,
+            "x2": 569,
+            "x3": 573,
+            "x4": 427,
+            "y1": 636,
+            "y2": 637,
+            "y3": 684,
+            "y4": 682
+          },
+          "row_id": 646755,
+          "text": "Kembali"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 702,
+            "x2": 821,
+            "x3": 823,
+            "x4": 703,
+            "y1": 642,
+            "y2": 640,
+            "y3": 686,
+            "y4": 684
+          },
+          "row_id": 646755,
+          "text": "22.000"
+        }
+      ]
+    },
+    {
+      "category": "total.menuqty_cnt",
+      "group_id": 5,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 370,
+            "x2": 473,
+            "x3": 476,
+            "x4": 367,
+            "y1": 686,
+            "y2": 688,
+            "y3": 732,
+            "y4": 734
+          },
+          "row_id": 646756,
+          "text": "Total"
+        },
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 482,
+            "x2": 569,
+            "x3": 570,
+            "x4": 486,
+            "y1": 686,
+            "y2": 690,
+            "y3": 744,
+            "y4": 742
+          },
+          "row_id": 646756,
+          "text": "Qty."
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 647,
+            "x2": 708,
+            "x3": 709,
+            "x4": 649,
+            "y1": 691,
+            "y2": 691,
+            "y3": 735,
+            "y4": 737
+          },
+          "row_id": 646756,
+          "text": "171"
+        }
+      ]
+    }
+  ]
+}

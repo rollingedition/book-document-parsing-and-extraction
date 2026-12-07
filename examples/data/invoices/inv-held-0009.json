@@ -1,0 +1,57 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 52850,
+    "total.tax_price": 10042,
+    "total.total_price": 62892
+  },
+  "class": "scanned",
+  "currency": "EUR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "EUR",
+    "invoice.date": "17 August 2026",
+    "invoice.due_date": "31 August 2026",
+    "invoice.number": "INV-2026-08583-65",
+    "invoice.purchase_order": "PO-9046-37",
+    "supplier.bank_account": "HT#6604/2871/ZE",
+    "supplier.email": "accounts-receivable@hollin-tech.example",
+    "supplier.name": "Hollin Technical Supplies",
+    "total.subtotal_price": "528,50",
+    "total.tax_price": "100,42",
+    "total.total_price": "628,92"
+  },
+  "id": "inv-held-0009",
+  "layout": "ruled",
+  "line_items": [
+    {
+      "amount": "376,74",
+      "amount_minor": 37674,
+      "description": "Cable, USB-C, 1 m",
+      "quantity": "13",
+      "unit_price": "28,98"
+    },
+    {
+      "amount": "74,40",
+      "amount_minor": 7440,
+      "description": "Battery pack AA, pack of 8",
+      "quantity": "3",
+      "unit_price": "24,80"
+    },
+    {
+      "amount": "77,36",
+      "amount_minor": 7736,
+      "description": "Power strip, 6-way",
+      "quantity": "8",
+      "unit_price": "9,67"
+    }
+  ],
+  "number_format": "1.234,56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

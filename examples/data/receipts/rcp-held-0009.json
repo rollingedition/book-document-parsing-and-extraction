@@ -1,0 +1,251 @@
+{
+  "gt_parse": {
+    "menu": {
+      "nm": "Bumbu Kaldu Ayam 1",
+      "price": "36000",
+      "unitprice": "36000"
+    },
+    "sub_total": {
+      "subtotal_price": "36000"
+    },
+    "total": {
+      "cashprice": "50000",
+      "changeprice": "14000"
+    }
+  },
+  "id": "rcp-held-0009",
+  "image": {
+    "file": "rcp-held-0009.jpg",
+    "size": [
+      576,
+      864
+    ],
+    "source_size": [
+      576,
+      864
+    ]
+  },
+  "source": {
+    "dataset": "naver-clova-ix/cord-v2",
+    "revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+    "row": 9,
+    "split": "test"
+  },
+  "split": "held-out",
+  "valid_line": [
+    {
+      "category": "menu.nm",
+      "group_id": 19,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 32,
+            "x2": 238,
+            "x3": 237,
+            "x4": 31,
+            "y1": 318,
+            "y2": 326,
+            "y3": 351,
+            "y4": 344
+          },
+          "row_id": 2140534,
+          "text": "Bumbu Kaldu Ayam 1"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 19,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 264,
+            "x2": 328,
+            "x3": 328,
+            "x4": 264,
+            "y1": 336,
+            "y2": 336,
+            "y3": 358,
+            "y4": 358
+          },
+          "row_id": 2140534,
+          "text": "36000"
+        }
+      ]
+    },
+    {
+      "category": "menu.unitprice",
+      "group_id": 19,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 32,
+            "x2": 98,
+            "x3": 98,
+            "x4": 32,
+            "y1": 348,
+            "y2": 348,
+            "y3": 372,
+            "y4": 372
+          },
+          "row_id": 2140535,
+          "text": "36000"
+        }
+      ]
+    },
+    {
+      "category": "sub_total.subtotal_price",
+      "group_id": 16,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 30,
+            "x2": 74,
+            "x3": 74,
+            "x4": 30,
+            "y1": 412,
+            "y2": 412,
+            "y3": 434,
+            "y4": 434
+          },
+          "row_id": 2140536,
+          "text": "Sub"
+        },
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 76,
+            "x2": 126,
+            "x3": 126,
+            "x4": 76,
+            "y1": 410,
+            "y2": 410,
+            "y3": 434,
+            "y4": 434
+          },
+          "row_id": 2140536,
+          "text": "Total"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 264,
+            "x2": 328,
+            "x3": 328,
+            "x4": 264,
+            "y1": 424,
+            "y2": 424,
+            "y3": 446,
+            "y4": 446
+          },
+          "row_id": 2140537,
+          "text": "36000"
+        }
+      ]
+    },
+    {
+      "category": "sub_total.discount_price",
+      "group_id": 16,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 30,
+            "x2": 176,
+            "x3": 176,
+            "x4": 30,
+            "y1": 448,
+            "y2": 448,
+            "y3": 474,
+            "y4": 474
+          },
+          "row_id": 2140538,
+          "text": "Discount (0%)"
+        }
+      ]
+    },
+    {
+      "category": "total.cashprice",
+      "group_id": 18,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 28,
+            "x2": 90,
+            "x3": 90,
+            "x4": 28,
+            "y1": 486,
+            "y2": 486,
+            "y3": 508,
+            "y4": 508
+          },
+          "row_id": 2140540,
+          "text": "Tunai"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 264,
+            "x2": 328,
+            "x3": 328,
+            "x4": 264,
+            "y1": 496,
+            "y2": 496,
+            "y3": 520,
+            "y4": 520
+          },
+          "row_id": 2140541,
+          "text": "50000"
+        }
+      ]
+    },
+    {
+      "category": "total.changeprice",
+      "group_id": 18,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 28,
+            "x2": 136,
+            "x3": 136,
+            "x4": 28,
+            "y1": 562,
+            "y2": 562,
+            "y3": 586,
+            "y4": 586
+          },
+          "row_id": 2140543,
+          "text": "Kembalian"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 266,
+            "x2": 328,
+            "x3": 328,
+            "x4": 266,
+            "y1": 572,
+            "y2": 572,
+            "y3": 594,
+            "y4": 594
+          },
+          "row_id": 2140543,
+          "text": "14000"
+        }
+      ]
+    }
+  ]
+}

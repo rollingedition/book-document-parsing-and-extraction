@@ -1,0 +1,479 @@
+{
+  "gt_parse": {
+    "menu": [
+      {
+        "cnt": "2",
+        "nm": "SAMGYOPSAL",
+        "price": "194,000"
+      },
+      {
+        "cnt": "1",
+        "nm": "SUL LUNG TANG",
+        "price": "75,000"
+      },
+      {
+        "cnt": "1",
+        "nm": "MAKOLI",
+        "price": "100,000"
+      }
+    ],
+    "sub_total": {
+      "discount_price": "0",
+      "service_price": "18,450",
+      "subtotal_price": "369,000",
+      "tax_price": "38,745"
+    },
+    "total": {
+      "total_price": "426,195"
+    }
+  },
+  "id": "rcp-held-0028",
+  "image": {
+    "file": "rcp-held-0028.jpg",
+    "size": [
+      640,
+      960
+    ],
+    "source_size": [
+      1152,
+      1728
+    ]
+  },
+  "source": {
+    "dataset": "naver-clova-ix/cord-v2",
+    "revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+    "row": 28,
+    "split": "test"
+  },
+  "split": "held-out",
+  "valid_line": [
+    {
+      "category": "menu.nm",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 149,
+            "x2": 451,
+            "x3": 452,
+            "x4": 150,
+            "y1": 728,
+            "y2": 726,
+            "y3": 763,
+            "y4": 766
+          },
+          "row_id": 2091079,
+          "text": "SAMGYOPSAL"
+        }
+      ]
+    },
+    {
+      "category": "menu.cnt",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 568,
+            "x2": 594,
+            "x3": 594,
+            "x4": 568,
+            "y1": 728,
+            "y2": 728,
+            "y3": 760,
+            "y4": 760
+          },
+          "row_id": 2091079,
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 736,
+            "x2": 892,
+            "x3": 892,
+            "x4": 736,
+            "y1": 724,
+            "y2": 724,
+            "y3": 764,
+            "y4": 764
+          },
+          "row_id": 2091079,
+          "text": "194,000"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 148,
+            "x2": 234,
+            "x3": 234,
+            "x4": 148,
+            "y1": 784,
+            "y2": 784,
+            "y3": 820,
+            "y4": 820
+          },
+          "row_id": 2091080,
+          "text": "SUL"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 244,
+            "x2": 366,
+            "x3": 366,
+            "x4": 244,
+            "y1": 782,
+            "y2": 782,
+            "y3": 820,
+            "y4": 820
+          },
+          "row_id": 2091080,
+          "text": "LUNG"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 378,
+            "x2": 496,
+            "x3": 496,
+            "x4": 378,
+            "y1": 780,
+            "y2": 780,
+            "y3": 818,
+            "y4": 818
+          },
+          "row_id": 2091080,
+          "text": "TANG"
+        }
+      ]
+    },
+    {
+      "category": "menu.cnt",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 572,
+            "x2": 590,
+            "x3": 590,
+            "x4": 572,
+            "y1": 780,
+            "y2": 780,
+            "y3": 814,
+            "y4": 814
+          },
+          "row_id": 2091080,
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 758,
+            "x2": 890,
+            "x3": 890,
+            "x4": 758,
+            "y1": 776,
+            "y2": 776,
+            "y3": 818,
+            "y4": 818
+          },
+          "row_id": 2091080,
+          "text": "75,000"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 5,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 145,
+            "x2": 313,
+            "x3": 314,
+            "x4": 146,
+            "y1": 839,
+            "y2": 836,
+            "y3": 875,
+            "y4": 878
+          },
+          "row_id": 2091081,
+          "text": "MAKOLI"
+        }
+      ]
+    },
+    {
+      "category": "menu.cnt",
+      "group_id": 5,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 572,
+            "x2": 592,
+            "x3": 592,
+            "x4": 572,
+            "y1": 836,
+            "y2": 836,
+            "y3": 870,
+            "y4": 870
+          },
+          "row_id": 2091081,
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 5,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 739,
+            "x2": 893,
+            "x3": 894,
+            "x4": 740,
+            "y1": 832,
+            "y2": 827,
+            "y3": 871,
+            "y4": 875
+          },
+          "row_id": 2091081,
+          "text": "100,000"
+        }
+      ]
+    },
+    {
+      "category": "sub_total.subtotal_price",
+      "group_id": 6,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 144,
+            "x2": 228,
+            "x3": 228,
+            "x4": 144,
+            "y1": 924,
+            "y2": 924,
+            "y3": 962,
+            "y4": 962
+          },
+          "row_id": 2091082,
+          "text": "Sub"
+        },
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 236,
+            "x2": 334,
+            "x3": 334,
+            "x4": 236,
+            "y1": 922,
+            "y2": 922,
+            "y3": 960,
+            "y4": 960
+          },
+          "row_id": 2091082,
+          "text": "Total"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 737,
+            "x2": 897,
+            "x3": 898,
+            "x4": 738,
+            "y1": 912,
+            "y2": 907,
+            "y3": 951,
+            "y4": 956
+          },
+          "row_id": 2091082,
+          "text": "369,000"
+        }
+      ]
+    },
+    {
+      "category": "sub_total.service_price",
+      "group_id": 6,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 144,
+            "x2": 290,
+            "x3": 290,
+            "x4": 144,
+            "y1": 974,
+            "y2": 974,
+            "y3": 1010,
+            "y4": 1010
+          },
+          "row_id": 2091083,
+          "text": "Service"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 764,
+            "x2": 899,
+            "x3": 901,
+            "x4": 766,
+            "y1": 964,
+            "y2": 958,
+            "y3": 1001,
+            "y4": 1006
+          },
+          "row_id": 2091083,
+          "text": "18,450"
+        }
+      ]
+    },
+    {
+      "category": "sub_total.tax_price",
+      "group_id": 6,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 143,
+            "x2": 231,
+            "x3": 232,
+            "x4": 144,
+            "y1": 1022,
+            "y2": 1019,
+            "y3": 1058,
+            "y4": 1061
+          },
+          "row_id": 2091084,
+          "text": "VAT"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 763,
+            "x2": 901,
+            "x3": 902,
+            "x4": 764,
+            "y1": 1012,
+            "y2": 1008,
+            "y3": 1051,
+            "y4": 1055
+          },
+          "row_id": 2091084,
+          "text": "38,745"
+        }
+      ]
+    },
+    {
+      "category": "sub_total.discount_price",
+      "group_id": 6,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 143,
+            "x2": 317,
+            "x3": 318,
+            "x4": 144,
+            "y1": 1078,
+            "y2": 1075,
+            "y3": 1114,
+            "y4": 1117
+          },
+          "row_id": 2091085,
+          "text": "Discount"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 876,
+            "x2": 902,
+            "x3": 902,
+            "x4": 876,
+            "y1": 1066,
+            "y2": 1066,
+            "y3": 1104,
+            "y4": 1104
+          },
+          "row_id": 2091085,
+          "text": "0"
+        }
+      ]
+    },
+    {
+      "category": "total.total_price",
+      "group_id": 7,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 139,
+            "x2": 317,
+            "x3": 318,
+            "x4": 140,
+            "y1": 1162,
+            "y2": 1159,
+            "y3": 1209,
+            "y4": 1213
+          },
+          "row_id": 2091086,
+          "text": "TOTAL"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 711,
+            "x2": 913,
+            "x3": 914,
+            "x4": 712,
+            "y1": 1150,
+            "y2": 1147,
+            "y3": 1208,
+            "y4": 1211
+          },
+          "row_id": 2091086,
+          "text": "426,195"
+        }
+      ]
+    }
+  ]
+}

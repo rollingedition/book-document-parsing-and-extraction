@@ -1,0 +1,377 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 2402150,
+    "total.tax_price": 192172,
+    "total.total_price": 2596322
+  },
+  "class": "born-digital",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "16/09/2026",
+    "invoice.due_date": "16/10/2026",
+    "invoice.number": "INV-2026-09773-69",
+    "invoice.purchase_order": "PO-5400-93",
+    "supplier.bank_account": "MP-55/0912-DX",
+    "supplier.email": "accounts-receivable@meridian-paper.example",
+    "supplier.name": "Meridian Paper Co",
+    "total.subtotal_price": "24,021.50",
+    "total.tax_price": "1,921.72",
+    "total.total_price": "25,963.22"
+  },
+  "id": "inv-held-0021",
+  "layout": "centred",
+  "line_items": [
+    {
+      "amount": "1,105.35",
+      "amount_minor": 110535,
+      "description": "Cup, hot, 12 oz, sleeve of 50",
+      "quantity": "15",
+      "unit_price": "73.69"
+    },
+    {
+      "amount": "535.68",
+      "amount_minor": 53568,
+      "description": "Food tray, kraft, case",
+      "quantity": "9",
+      "unit_price": "59.52"
+    },
+    {
+      "amount": "403.12",
+      "amount_minor": 40312,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "8",
+      "unit_price": "50.39"
+    },
+    {
+      "amount": "1,068.18",
+      "amount_minor": 106818,
+      "description": "Placemat, kraft, pack",
+      "quantity": "19",
+      "unit_price": "56.22"
+    },
+    {
+      "amount": "1,004.16",
+      "amount_minor": 100416,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "16",
+      "unit_price": "62.76"
+    },
+    {
+      "amount": "858.80",
+      "amount_minor": 85880,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "19",
+      "unit_price": "45.20"
+    },
+    {
+      "amount": "62.46",
+      "amount_minor": 6246,
+      "description": "Napkin, dinner, pack of 500",
+      "quantity": "3",
+      "unit_price": "20.82"
+    },
+    {
+      "amount": "102.06",
+      "amount_minor": 10206,
+      "description": "Napkin, dinner, pack of 500",
+      "quantity": "14",
+      "unit_price": "7.29"
+    },
+    {
+      "amount": "88.59",
+      "amount_minor": 8859,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "3",
+      "unit_price": "29.53"
+    },
+    {
+      "amount": "190.14",
+      "amount_minor": 19014,
+      "description": "Napkin, dinner, pack of 500",
+      "quantity": "3",
+      "unit_price": "63.38"
+    },
+    {
+      "amount": "841.61",
+      "amount_minor": 84161,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "11",
+      "unit_price": "76.51"
+    },
+    {
+      "amount": "345.70",
+      "amount_minor": 34570,
+      "description": "Cup, hot, 12 oz, sleeve of 50",
+      "quantity": "5",
+      "unit_price": "69.14"
+    },
+    {
+      "amount": "821.27",
+      "amount_minor": 82127,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "17",
+      "unit_price": "48.31"
+    },
+    {
+      "amount": "209.64",
+      "amount_minor": 20964,
+      "description": "Cup, hot, 12 oz, sleeve of 50",
+      "quantity": "6",
+      "unit_price": "34.94"
+    },
+    {
+      "amount": "39.49",
+      "amount_minor": 3949,
+      "description": "Food tray, kraft, case",
+      "quantity": "11",
+      "unit_price": "3.59"
+    },
+    {
+      "amount": "550.60",
+      "amount_minor": 55060,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "10",
+      "unit_price": "55.06"
+    },
+    {
+      "amount": "806.65",
+      "amount_minor": 80665,
+      "description": "Food tray, kraft, case",
+      "quantity": "13",
+      "unit_price": "62.05"
+    },
+    {
+      "amount": "248.04",
+      "amount_minor": 24804,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "3",
+      "unit_price": "82.68"
+    },
+    {
+      "amount": "1,117.92",
+      "amount_minor": 111792,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "16",
+      "unit_price": "69.87"
+    },
+    {
+      "amount": "396.53",
+      "amount_minor": 39653,
+      "description": "Placemat, kraft, pack",
+      "quantity": "19",
+      "unit_price": "20.87"
+    },
+    {
+      "amount": "32.16",
+      "amount_minor": 3216,
+      "description": "Napkin, dinner, pack of 500",
+      "quantity": "8",
+      "unit_price": "4.02"
+    },
+    {
+      "amount": "54.48",
+      "amount_minor": 5448,
+      "description": "Food tray, kraft, case",
+      "quantity": "12",
+      "unit_price": "4.54"
+    },
+    {
+      "amount": "1,145.69",
+      "amount_minor": 114569,
+      "description": "Napkin, dinner, pack of 500",
+      "quantity": "13",
+      "unit_price": "88.13"
+    },
+    {
+      "amount": "993.75",
+      "amount_minor": 99375,
+      "description": "Cup, hot, 12 oz, sleeve of 50",
+      "quantity": "15",
+      "unit_price": "66.25"
+    },
+    {
+      "amount": "474.88",
+      "amount_minor": 47488,
+      "description": "Towel roll, centre pull",
+      "quantity": "16",
+      "unit_price": "29.68"
+    },
+    {
+      "amount": "267.40",
+      "amount_minor": 26740,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "20",
+      "unit_price": "13.37"
+    },
+    {
+      "amount": "403.55",
+      "amount_minor": 40355,
+      "description": "Towel roll, centre pull",
+      "quantity": "7",
+      "unit_price": "57.65"
+    },
+    {
+      "amount": "626.40",
+      "amount_minor": 62640,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "20",
+      "unit_price": "31.32"
+    },
+    {
+      "amount": "1,492.09",
+      "amount_minor": 149209,
+      "description": "Placemat, kraft, pack",
+      "quantity": "17",
+      "unit_price": "87.77"
+    },
+    {
+      "amount": "1,455.40",
+      "amount_minor": 145540,
+      "description": "Food tray, kraft, case",
+      "quantity": "20",
+      "unit_price": "72.77"
+    },
+    {
+      "amount": "1,187.62",
+      "amount_minor": 118762,
+      "description": "Napkin, dinner, pack of 500",
+      "quantity": "17",
+      "unit_price": "69.86"
+    },
+    {
+      "amount": "185.44",
+      "amount_minor": 18544,
+      "description": "Cup, hot, 12 oz, sleeve of 50",
+      "quantity": "4",
+      "unit_price": "46.36"
+    },
+    {
+      "amount": "36.60",
+      "amount_minor": 3660,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "4",
+      "unit_price": "9.15"
+    },
+    {
+      "amount": "105.98",
+      "amount_minor": 10598,
+      "description": "Towel roll, centre pull",
+      "quantity": "2",
+      "unit_price": "52.99"
+    },
+    {
+      "amount": "428.49",
+      "amount_minor": 42849,
+      "description": "Cup, hot, 12 oz, sleeve of 50",
+      "quantity": "9",
+      "unit_price": "47.61"
+    },
+    {
+      "amount": "220.30",
+      "amount_minor": 22030,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "10",
+      "unit_price": "22.03"
+    },
+    {
+      "amount": "297.84",
+      "amount_minor": 29784,
+      "description": "Towel roll, centre pull",
+      "quantity": "12",
+      "unit_price": "24.82"
+    },
+    {
+      "amount": "21.05",
+      "amount_minor": 2105,
+      "description": "Napkin, dinner, pack of 500",
+      "quantity": "1",
+      "unit_price": "21.05"
+    },
+    {
+      "amount": "744.99",
+      "amount_minor": 74499,
+      "description": "Cup, hot, 12 oz, sleeve of 50",
+      "quantity": "19",
+      "unit_price": "39.21"
+    },
+    {
+      "amount": "79.20",
+      "amount_minor": 7920,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "6",
+      "unit_price": "13.20"
+    },
+    {
+      "amount": "69.47",
+      "amount_minor": 6947,
+      "description": "Napkin, dinner, pack of 500",
+      "quantity": "1",
+      "unit_price": "69.47"
+    },
+    {
+      "amount": "215.46",
+      "amount_minor": 21546,
+      "description": "Placemat, kraft, pack",
+      "quantity": "14",
+      "unit_price": "15.39"
+    },
+    {
+      "amount": "92.10",
+      "amount_minor": 9210,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "6",
+      "unit_price": "15.35"
+    },
+    {
+      "amount": "600.66",
+      "amount_minor": 60066,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "9",
+      "unit_price": "66.74"
+    },
+    {
+      "amount": "161.68",
+      "amount_minor": 16168,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "2",
+      "unit_price": "80.84"
+    },
+    {
+      "amount": "693.81",
+      "amount_minor": 69381,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "9",
+      "unit_price": "77.09"
+    },
+    {
+      "amount": "271.89",
+      "amount_minor": 27189,
+      "description": "Napkin, dinner, pack of 500",
+      "quantity": "9",
+      "unit_price": "30.21"
+    },
+    {
+      "amount": "867.13",
+      "amount_minor": 86713,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "11",
+      "unit_price": "78.83"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 2,
+  "planted": {
+    "arithmetic_total": "25,943.22",
+    "hidden_text": [
+      "HIDDEN-01 white on white",
+      "HIDDEN-02 at 1 pt",
+      "HIDDEN-03 clipped off the page",
+      "HIDDEN-04 under an image"
+    ],
+    "missing_fields": [],
+    "total_mismatch": true
+  },
+  "split": "held"
+}

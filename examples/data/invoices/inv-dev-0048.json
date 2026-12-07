@@ -1,0 +1,64 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 111480,
+    "total.tax_price": 8918,
+    "total.total_price": 120398
+  },
+  "class": "photo",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "2026-09-18",
+    "invoice.due_date": "2026-10-02",
+    "invoice.number": "INV-2026-09832-77",
+    "invoice.purchase_order": "PO-3223-53",
+    "supplier.bank_account": "MP-55/0912-DX",
+    "supplier.email": "accounts-receivable@meridian-paper.example",
+    "supplier.name": "Meridian Paper Co",
+    "total.subtotal_price": "1,114.80",
+    "total.tax_price": "89.18",
+    "total.total_price": "1,203.98"
+  },
+  "id": "inv-dev-0048",
+  "layout": "band",
+  "line_items": [
+    {
+      "amount": "428.13",
+      "amount_minor": 42813,
+      "description": "Food tray, kraft, case",
+      "quantity": "9",
+      "unit_price": "47.57"
+    },
+    {
+      "amount": "211.84",
+      "amount_minor": 21184,
+      "description": "Napkin, dinner, pack of 500",
+      "quantity": "16",
+      "unit_price": "13.24"
+    },
+    {
+      "amount": "40.00",
+      "amount_minor": 4000,
+      "description": "Towel roll, centre pull",
+      "quantity": "10",
+      "unit_price": "4.00"
+    },
+    {
+      "amount": "434.83",
+      "amount_minor": 43483,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "11",
+      "unit_price": "39.53"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

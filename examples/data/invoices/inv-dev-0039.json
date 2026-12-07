@@ -1,0 +1,57 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 5089500,
+    "total.tax_price": 559845,
+    "total.total_price": 5649345
+  },
+  "class": "scanned",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "20 Oct 2026",
+    "invoice.due_date": "03 Nov 2026",
+    "invoice.number": "INV-2026-10557-73",
+    "invoice.purchase_order": "PO-6232-97",
+    "supplier.bank_account": "ZX/4417-0088-Q",
+    "supplier.email": "accounts-receivable@kertas-mitra.example",
+    "supplier.name": "Kertas Mitra Stationery",
+    "total.subtotal_price": "5.089.500",
+    "total.tax_price": "559.845",
+    "total.total_price": "5.649.345"
+  },
+  "id": "inv-dev-0039",
+  "layout": "stacked",
+  "line_items": [
+    {
+      "amount": "418.500",
+      "amount_minor": 418500,
+      "description": "Manila folder, pack of 50",
+      "quantity": "9",
+      "unit_price": "46.500"
+    },
+    {
+      "amount": "639.000",
+      "amount_minor": 639000,
+      "description": "Spiral notebook A5",
+      "quantity": "2",
+      "unit_price": "319.500"
+    },
+    {
+      "amount": "4.032.000",
+      "amount_minor": 4032000,
+      "description": "Spiral notebook A5",
+      "quantity": "9",
+      "unit_price": "448.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

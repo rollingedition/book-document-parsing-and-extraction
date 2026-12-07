@@ -1,0 +1,85 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 14509500,
+    "total.tax_price": 1596045,
+    "total.total_price": 16107545
+  },
+  "class": "photo",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "11 August 2026",
+    "invoice.due_date": "25 August 2026",
+    "invoice.number": "INV-2026-08479-16",
+    "invoice.purchase_order": "PO-1416-77",
+    "supplier.bank_account": "QR/2209-6613-M",
+    "supplier.email": "accounts-receivable@samudra-office.example",
+    "supplier.name": "Samudra Office Supply",
+    "total.subtotal_price": "14.509.500",
+    "total.tax_price": "1.596.045",
+    "total.total_price": "16.107.545"
+  },
+  "id": "inv-dev-0021",
+  "layout": "ruled",
+  "line_items": [
+    {
+      "amount": "2.040.000",
+      "amount_minor": 2040000,
+      "description": "Filing box, archive",
+      "quantity": "5",
+      "unit_price": "408.000"
+    },
+    {
+      "amount": "1.532.000",
+      "amount_minor": 1532000,
+      "description": "Desk lamp, LED",
+      "quantity": "4",
+      "unit_price": "383.000"
+    },
+    {
+      "amount": "1.613.500",
+      "amount_minor": 1613500,
+      "description": "Paper clip, no. 3, box",
+      "quantity": "7",
+      "unit_price": "230.500"
+    },
+    {
+      "amount": "1.659.000",
+      "amount_minor": 1659000,
+      "description": "Desk organiser, mesh",
+      "quantity": "6",
+      "unit_price": "276.500"
+    },
+    {
+      "amount": "879.000",
+      "amount_minor": 879000,
+      "description": "Whiteboard marker, set of 4",
+      "quantity": "6",
+      "unit_price": "146.500"
+    },
+    {
+      "amount": "2.418.000",
+      "amount_minor": 2418000,
+      "description": "Printer toner, black",
+      "quantity": "6",
+      "unit_price": "403.000"
+    },
+    {
+      "amount": "4.368.000",
+      "amount_minor": 4368000,
+      "description": "Desk organiser, mesh",
+      "quantity": "13",
+      "unit_price": "336.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": "16.105.545",
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": true
+  },
+  "split": "dev"
+}

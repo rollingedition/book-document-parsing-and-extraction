@@ -1,0 +1,9 @@
+# FDA public-domain statement (pharma decks)
+
+The three pharma decks in `examples/data/research/pages.jsonl` (`CDER_SEND_Webinar_June_2020`, `CDER_Office_of_Surveillance_and_Epidemiology_2017_Update`, `CDER_New_Drugs_Program_2019_Update`) carry the licence field of the ViDoRe V3 pharmaceuticals metadata, which points to FDA's website policy.
+
+FDA's website policy page, `https://www.fda.gov/about-fda/about-website/website-policies`, was read on the build date. Its "Content current as of" line reads 01/19/2024. The statement, quoted as published:
+
+> Unless otherwise noted, the contents of the FDA website (www.fda.gov) — both text and graphics — are not copyrighted. They are in the public domain and may be republished, reprinted and otherwise used freely by anyone without the need to obtain permission from FDA. Credit to the U.S. Food and Drug Administration as the source is appreciated but not required.
+
+Scope, which is narrower than the statement: the words "unless otherwise noted" apply. The statement covers FDA's own material. It does not cover a figure that a deck credits to another author or publisher. The build checked each deck's parsed text for copyright, credit and licence lines and for "Source:" lines. Four pages of `CDER_Office_of_Surveillance_and_Epidemiology_2017_Update` carry a "Source:" or "SOURCE:" credit: pages 10, 11 and 32 credit figures to outside authors or publishers (Freifeld et al. 2014; Nikfarjam et al. 2015; CDC/NCHS), and page 19 credits an FDA report (FDA Sentinel and PDUFA Sentinel Initiative, 2017). Page 19 is FDA's own material and may be cleared by the statement above; it is excluded for now under the conservative rule. Their images are not shipped (`image_excluded` in `pages.jsonl`). The parsed text is checked, not the images, so the three decks' images are not cleared beyond those checks.

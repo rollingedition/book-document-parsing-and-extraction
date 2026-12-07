@@ -1,0 +1,46 @@
+{
+ "script": "recordings/kind_answer_from_page.py",
+ "model": "unsloth/Qwen3.5-2B-GGUF Qwen3.5-2B-Q4_K_M.gguf (sha256 aaf42c8b) + mmproj-F16.gguf (sha256 7035e9cb), head f6d5376b, grammar, PNG scaled to 960 px, /no_think line | unsloth/Qwen3-4B-Instruct-2507-GGUF Qwen3-4B-Instruct-2507-Q4_K_M.gguf (head a06e946b)",
+ "model_version": "f6d5376b | a06e946b",
+ "prompt_sha256": "answer-from-page:30ad90cddbd6c3f16253d37d8b551c0fc2c4334333f29aedfe6cd719ef07a62f",
+ "runtime": "llama-cpp-python 0.3.38",
+ "quantisation": "Q4_K_M (both)",
+ "decoding": "free, no grammar",
+ "sampling": {
+  "temperature": 0,
+  "seed": 42,
+  "n_threads": 4,
+  "n_ctx": 4096,
+  "n_batch": 512
+ },
+ "max_tokens": 256,
+ "logprobs": false,
+ "retrieval": "pplx-embed-v2-late-0.6b page-image vectors, MaxSim, top 1, pool 1",
+ "selection": "PROPOSED: first 20 queries by query_id whose answer has a digit",
+ "machine": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "vcpus": 4,
+  "threads": 4
+ },
+ "llama_build": {
+  "llama_cpp_python": "0.3.38",
+  "system_info": "CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 |"
+ },
+ "packages": {
+  "llama-cpp-python": "0.3.38",
+  "pypdf": "7.2.0",
+  "pypdfium2": "5.15.2",
+  "rapidocr": "3.10.0",
+  "onnxruntime": "1.32.0",
+  "instructor": "1.18.0",
+  "openai": "3.61.0",
+  "httpx": "0.29.0",
+  "pydantic": "2.14.4",
+  "numpy": "2.5.5",
+  "Pillow": "13.0.0"
+ },
+ "created": "2026-12-06",
+ "outputs": [
+  "replies.jsonl"
+ ]
+}

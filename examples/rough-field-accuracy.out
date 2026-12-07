@@ -1,0 +1,11 @@
+currency, receipts: 13/20
+subtotal, receipts: 10/20
+tax, receipts: 12/20
+total, receipts: 12/20
+line_items, receipts: 11/20
+currency, invoices: 1/10
+subtotal, invoices: 4/10
+tax, invoices: 4/10
+total, invoices: 4/10
+line_items, invoices: 3/10
+figure: figures/rough-field-accuracy.svg

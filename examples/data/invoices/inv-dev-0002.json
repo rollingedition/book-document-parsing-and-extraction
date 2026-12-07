@@ -1,0 +1,57 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 94874,
+    "total.tax_price": 7590,
+    "total.total_price": 102464
+  },
+  "class": "scanned",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "21 Oct 2026",
+    "invoice.due_date": "04 Nov 2026",
+    "invoice.number": "INV-2026-10596-11",
+    "invoice.purchase_order": "PO-4567-78",
+    "supplier.bank_account": "MP-55/0912-DX",
+    "supplier.email": "accounts-receivable@meridian-paper.example",
+    "supplier.name": "Meridian Paper Co",
+    "total.subtotal_price": "948.74",
+    "total.tax_price": "75.90",
+    "total.total_price": "1,024.64"
+  },
+  "id": "inv-dev-0002",
+  "layout": "stacked",
+  "line_items": [
+    {
+      "amount": "535.86",
+      "amount_minor": 53586,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "13",
+      "unit_price": "41.22"
+    },
+    {
+      "amount": "321.60",
+      "amount_minor": 32160,
+      "description": "Cup, hot, 12 oz, sleeve of 50",
+      "quantity": "6",
+      "unit_price": "53.60"
+    },
+    {
+      "amount": "91.28",
+      "amount_minor": 9128,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "4",
+      "unit_price": "22.82"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

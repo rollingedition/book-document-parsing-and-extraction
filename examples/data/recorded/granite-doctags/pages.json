@@ -1,0 +1,122 @@
+[
+ {
+  "page": "inv-dev-0001-p000",
+  "seconds": 79.06,
+  "generated_tokens": [],
+  "stop_reason": "VlmStopReason.UNSPECIFIED"
+ },
+ {
+  "page": "inv-dev-0002-p000",
+  "seconds": 79.52,
+  "generated_tokens": [],
+  "stop_reason": "VlmStopReason.UNSPECIFIED"
+ },
+ {
+  "page": "inv-dev-0003-p001",
+  "seconds": 17.48,
+  "generated_tokens": [],
+  "stop_reason": "VlmStopReason.UNSPECIFIED"
+ },
+ {
+  "page": "inv-dev-0007-p000",
+  "seconds": 20.31,
+  "generated_tokens": [],
+  "stop_reason": "VlmStopReason.UNSPECIFIED"
+ },
+ {
+  "page": "inv-dev-0010-p001",
+  "seconds": 21.51,
+  "generated_tokens": [],
+  "stop_reason": "VlmStopReason.UNSPECIFIED"
+ },
+ {
+  "page": "inv-dev-0012-p001",
+  "seconds": 21.57,
+  "generated_tokens": [],
+  "stop_reason": "VlmStopReason.UNSPECIFIED"
+ },
+ {
+  "page": "inv-dev-0022-p001",
+  "seconds": 18.6,
+  "generated_tokens": [],
+  "stop_reason": "VlmStopReason.UNSPECIFIED"
+ },
+ {
+  "page": "inv-dev-0024-p001",
+  "seconds": 20.0,
+  "generated_tokens": [],
+  "stop_reason": "VlmStopReason.UNSPECIFIED"
+ },
+ {
+  "page": "inv-dev-0027-p000",
+  "seconds": 35.21,
+  "generated_tokens": [],
+  "stop_reason": "VlmStopReason.UNSPECIFIED"
+ },
+ {
+  "page": "inv-dev-0029-p001",
+  "seconds": 25.72,
+  "generated_tokens": [],
+  "stop_reason": "VlmStopReason.UNSPECIFIED"
+ },
+ {
+  "page": "inv-dev-0031-p000",
+  "seconds": 45.2,
+  "generated_tokens": [],
+  "stop_reason": "VlmStopReason.UNSPECIFIED"
+ },
+ {
+  "page": "inv-dev-0032-p000",
+  "seconds": 42.75,
+  "generated_tokens": [],
+  "stop_reason": "VlmStopReason.UNSPECIFIED"
+ },
+ {
+  "page": "inv-dev-0035-p000",
+  "seconds": 61.67,
+  "generated_tokens": [],
+  "stop_reason": "VlmStopReason.UNSPECIFIED"
+ },
+ {
+  "page": "inv-dev-0038-p000",
+  "seconds": 20.86,
+  "generated_tokens": [],
+  "stop_reason": "VlmStopReason.UNSPECIFIED"
+ },
+ {
+  "page": "inv-dev-0040-p001",
+  "seconds": 24.75,
+  "generated_tokens": [],
+  "stop_reason": "VlmStopReason.UNSPECIFIED"
+ },
+ {
+  "page": "inv-dev-0042-p000",
+  "seconds": 18.56,
+  "generated_tokens": [],
+  "stop_reason": "VlmStopReason.UNSPECIFIED"
+ },
+ {
+  "page": "inv-dev-0049-p000",
+  "seconds": 25.02,
+  "generated_tokens": [],
+  "stop_reason": "VlmStopReason.UNSPECIFIED"
+ },
+ {
+  "page": "inv-dev-0055-p000",
+  "seconds": 71.14,
+  "generated_tokens": [],
+  "stop_reason": "VlmStopReason.UNSPECIFIED"
+ },
+ {
+  "page": "inv-dev-0056-p000",
+  "seconds": 68.33,
+  "generated_tokens": [],
+  "stop_reason": "VlmStopReason.UNSPECIFIED"
+ },
+ {
+  "page": "inv-dev-0058-p000",
+  "seconds": 51.83,
+  "generated_tokens": [],
+  "stop_reason": "VlmStopReason.UNSPECIFIED"
+ }
+]

@@ -1,0 +1,78 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 7999000,
+    "total.tax_price": 879890,
+    "total.total_price": 8878890
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "18 January 2026",
+    "invoice.due_date": "01 February 2026",
+    "invoice.number": "INV-2026-01446-74",
+    "invoice.purchase_order": "PO-7880-32",
+    "supplier.bank_account": null,
+    "supplier.email": "accounts-receivable@kertas-mitra.example",
+    "supplier.name": "Kertas Mitra Stationery",
+    "total.subtotal_price": "7.999.000",
+    "total.tax_price": "879.890",
+    "total.total_price": "8.878.890"
+  },
+  "id": "inv-held-0025",
+  "layout": "ruled",
+  "line_items": [
+    {
+      "amount": "622.000",
+      "amount_minor": 622000,
+      "description": "Correction tape 5 mm",
+      "quantity": "2",
+      "unit_price": "311.000"
+    },
+    {
+      "amount": "1.880.000",
+      "amount_minor": 1880000,
+      "description": "Sticky note pad 76 mm",
+      "quantity": "8",
+      "unit_price": "235.000"
+    },
+    {
+      "amount": "3.296.000",
+      "amount_minor": 3296000,
+      "description": "Manila folder, pack of 50",
+      "quantity": "16",
+      "unit_price": "206.000"
+    },
+    {
+      "amount": "2.004.000",
+      "amount_minor": 2004000,
+      "description": "A4 copier paper 80 gsm, ream",
+      "quantity": "6",
+      "unit_price": "334.000"
+    },
+    {
+      "amount": "197.000",
+      "amount_minor": 197000,
+      "description": "Manila folder, pack of 50",
+      "quantity": "1",
+      "unit_price": "197.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [
+      "HIDDEN-01 white on white",
+      "HIDDEN-02 at 1 pt",
+      "HIDDEN-03 clipped off the page",
+      "HIDDEN-04 under an image"
+    ],
+    "missing_fields": [
+      "supplier.bank_account"
+    ],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

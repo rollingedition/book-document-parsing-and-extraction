@@ -1,0 +1,17 @@
+rcp-dev-0000, total: found, box (363, 500, 498, 552), score 1.000
+rcp-dev-0001, total: found, box (522, 645, 591, 674), score 1.000
+rcp-dev-0004, total: found, box (46, 602, 251, 679), score 0.986
+inv-dev-0009, total: found, page and line (0, 17)
+inv-dev-0013, total: found, page and line (0, 21)
+inv-dev-0014, total: found, page and line (0, 19)
+amounts on the page, right values, found: 119
+amounts on the page, right values, not found: 2
+amounts on the page, wrong values, found: 16
+amounts on the page, wrong values, not found: 1
+wrong values not on the page, share: 0.059
+right values not on the page, share: 0.017
+invoice numbers found in the text layer: 14 of 14
+null answers, extra (reply has a value, truth none): 14
+null answers, missing (truth has a value, reply none): 4
+extra amounts, found: 13
+extra amounts, not found: 1

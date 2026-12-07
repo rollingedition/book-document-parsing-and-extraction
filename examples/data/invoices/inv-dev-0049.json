@@ -1,0 +1,64 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 17054000,
+    "total.tax_price": 1875940,
+    "total.total_price": 18929940
+  },
+  "class": "photo",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "06 August 2026",
+    "invoice.due_date": "20 August 2026",
+    "invoice.number": "INV-2026-08501-87",
+    "invoice.purchase_order": "PO-5088-12",
+    "supplier.bank_account": "PN:7730/1184-K",
+    "supplier.email": "accounts-receivable@dermaga-print.example",
+    "supplier.name": "Dermaga Print Works",
+    "total.subtotal_price": "17.054.000",
+    "total.tax_price": "1.875.940",
+    "total.total_price": "18.929.940"
+  },
+  "id": "inv-dev-0049",
+  "layout": "ruled",
+  "line_items": [
+    {
+      "amount": "1.772.000",
+      "amount_minor": 1772000,
+      "description": "Letterhead, 100 sheets",
+      "quantity": "8",
+      "unit_price": "221.500"
+    },
+    {
+      "amount": "4.140.000",
+      "amount_minor": 4140000,
+      "description": "Poster A2, matte",
+      "quantity": "12",
+      "unit_price": "345.000"
+    },
+    {
+      "amount": "2.872.000",
+      "amount_minor": 2872000,
+      "description": "Poster A2, matte",
+      "quantity": "8",
+      "unit_price": "359.000"
+    },
+    {
+      "amount": "8.270.000",
+      "amount_minor": 8270000,
+      "description": "Flyer A5, full colour, 500",
+      "quantity": "20",
+      "unit_price": "413.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

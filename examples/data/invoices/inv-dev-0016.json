@@ -1,0 +1,71 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 5017000,
+    "total.tax_price": 551870,
+    "total.total_price": 5568870
+  },
+  "class": "photo",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "2026-01-08",
+    "invoice.due_date": "2026-02-22",
+    "invoice.number": "INV-2026-01296-48",
+    "invoice.purchase_order": "PO-9345-79",
+    "supplier.bank_account": "CL.9902-4413:V",
+    "supplier.email": "accounts-receivable@quillon-clean.example",
+    "supplier.name": "Quillon Cleaning Services",
+    "total.subtotal_price": "5.017.000",
+    "total.tax_price": "551.870",
+    "total.total_price": "5.568.870"
+  },
+  "id": "inv-dev-0016",
+  "layout": "band",
+  "line_items": [
+    {
+      "amount": "900.000",
+      "amount_minor": 900000,
+      "description": "Hand dryer filter",
+      "quantity": "10",
+      "unit_price": "90.000"
+    },
+    {
+      "amount": "625.000",
+      "amount_minor": 625000,
+      "description": "Hand dryer filter",
+      "quantity": "2",
+      "unit_price": "312.500"
+    },
+    {
+      "amount": "3.100.500",
+      "amount_minor": 3100500,
+      "description": "Microfibre cloth, pack of 10",
+      "quantity": "13",
+      "unit_price": "238.500"
+    },
+    {
+      "amount": "106.500",
+      "amount_minor": 106500,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "1",
+      "unit_price": "106.500"
+    },
+    {
+      "amount": "285.000",
+      "amount_minor": 285000,
+      "description": "Floor cleaner 5 l",
+      "quantity": "5",
+      "unit_price": "57.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

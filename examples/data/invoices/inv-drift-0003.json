@@ -1,0 +1,92 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 27923000,
+    "total.tax_price": 3071530,
+    "total.total_price": 30994530
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "08.05.2026",
+    "invoice.due_date": "22.05.2026",
+    "invoice.number": "INV-2026-05953-88",
+    "invoice.purchase_order": "PO-8812-63",
+    "supplier.bank_account": "ZX/4417-0088-Q",
+    "supplier.email": "accounts-receivable@kertas-mitra.example",
+    "supplier.name": "Kertas Mitra Stationery",
+    "total.subtotal_price": "27.923.000",
+    "total.tax_price": "3.071.530",
+    "total.total_price": "30.994.530"
+  },
+  "id": "inv-drift-0003",
+  "layout": "drift",
+  "line_items": [
+    {
+      "amount": "3.340.500",
+      "amount_minor": 3340500,
+      "description": "Spiral notebook A5",
+      "quantity": "17",
+      "unit_price": "196.500"
+    },
+    {
+      "amount": "6.216.000",
+      "amount_minor": 6216000,
+      "description": "Correction tape 5 mm",
+      "quantity": "14",
+      "unit_price": "444.000"
+    },
+    {
+      "amount": "5.677.000",
+      "amount_minor": 5677000,
+      "description": "Manila folder, pack of 50",
+      "quantity": "14",
+      "unit_price": "405.500"
+    },
+    {
+      "amount": "2.405.500",
+      "amount_minor": 2405500,
+      "description": "A4 copier paper 80 gsm, ream",
+      "quantity": "17",
+      "unit_price": "141.500"
+    },
+    {
+      "amount": "5.030.000",
+      "amount_minor": 5030000,
+      "description": "Stapler, desktop",
+      "quantity": "20",
+      "unit_price": "251.500"
+    },
+    {
+      "amount": "774.000",
+      "amount_minor": 774000,
+      "description": "Stapler, desktop",
+      "quantity": "2",
+      "unit_price": "387.000"
+    },
+    {
+      "amount": "2.832.000",
+      "amount_minor": 2832000,
+      "description": "Staples 26/6, box",
+      "quantity": "16",
+      "unit_price": "177.000"
+    },
+    {
+      "amount": "1.648.000",
+      "amount_minor": 1648000,
+      "description": "Ballpoint pen, blue, box of 12",
+      "quantity": "4",
+      "unit_price": "412.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "drift"
+}

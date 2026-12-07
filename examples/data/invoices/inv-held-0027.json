@@ -1,0 +1,92 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 384223,
+    "total.tax_price": 73002,
+    "total.total_price": 457225
+  },
+  "class": "scanned",
+  "currency": "EUR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "EUR",
+    "invoice.date": "19 February 2026",
+    "invoice.due_date": "05 April 2026",
+    "invoice.number": "INV-2026-02981-87",
+    "invoice.purchase_order": "PO-7019-48",
+    "supplier.bank_account": "HT#6604/2871/ZE",
+    "supplier.email": "accounts-receivable@hollin-tech.example",
+    "supplier.name": "Hollin Technical Supplies",
+    "total.subtotal_price": "3.842,23",
+    "total.tax_price": "730,02",
+    "total.total_price": "4.572,25"
+  },
+  "id": "inv-held-0027",
+  "layout": "ruled",
+  "line_items": [
+    {
+      "amount": "33,73",
+      "amount_minor": 3373,
+      "description": "Soldering wire 0.8 mm, roll",
+      "quantity": "1",
+      "unit_price": "33,73"
+    },
+    {
+      "amount": "421,92",
+      "amount_minor": 42192,
+      "description": "Torch, rechargeable",
+      "quantity": "8",
+      "unit_price": "52,74"
+    },
+    {
+      "amount": "133,49",
+      "amount_minor": 13349,
+      "description": "Multimeter, handheld",
+      "quantity": "7",
+      "unit_price": "19,07"
+    },
+    {
+      "amount": "305,64",
+      "amount_minor": 30564,
+      "description": "Fuse assortment, box",
+      "quantity": "9",
+      "unit_price": "33,96"
+    },
+    {
+      "amount": "1.066,00",
+      "amount_minor": 106600,
+      "description": "Soldering wire 0.8 mm, roll",
+      "quantity": "20",
+      "unit_price": "53,30"
+    },
+    {
+      "amount": "60,84",
+      "amount_minor": 6084,
+      "description": "Fuse assortment, box",
+      "quantity": "13",
+      "unit_price": "4,68"
+    },
+    {
+      "amount": "564,48",
+      "amount_minor": 56448,
+      "description": "Multimeter, handheld",
+      "quantity": "7",
+      "unit_price": "80,64"
+    },
+    {
+      "amount": "1.256,13",
+      "amount_minor": 125613,
+      "description": "Cable, USB-C, 1 m",
+      "quantity": "17",
+      "unit_price": "73,89"
+    }
+  ],
+  "number_format": "1.234,56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

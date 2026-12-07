@@ -1,0 +1,71 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 14412000,
+    "total.tax_price": 1585320,
+    "total.total_price": 15997320
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "07.07.2026",
+    "invoice.due_date": "21.07.2026",
+    "invoice.number": "INV-2026-07634-87",
+    "invoice.purchase_order": "PO-6684-86",
+    "supplier.bank_account": "ZX/4417-0088-Q",
+    "supplier.email": "accounts-receivable@kertas-mitra.example",
+    "supplier.name": "Kertas Mitra Stationery",
+    "total.subtotal_price": "14.412.000",
+    "total.tax_price": "1.585.320",
+    "total.total_price": "15.997.320"
+  },
+  "id": "inv-drift-0007",
+  "layout": "drift",
+  "line_items": [
+    {
+      "amount": "1.420.000",
+      "amount_minor": 1420000,
+      "description": "Ballpoint pen, blue, box of 12",
+      "quantity": "20",
+      "unit_price": "71.000"
+    },
+    {
+      "amount": "3.264.000",
+      "amount_minor": 3264000,
+      "description": "A4 copier paper 80 gsm, ream",
+      "quantity": "12",
+      "unit_price": "272.000"
+    },
+    {
+      "amount": "2.364.000",
+      "amount_minor": 2364000,
+      "description": "Sticky note pad 76 mm",
+      "quantity": "12",
+      "unit_price": "197.000"
+    },
+    {
+      "amount": "2.247.000",
+      "amount_minor": 2247000,
+      "description": "Stapler, desktop",
+      "quantity": "14",
+      "unit_price": "160.500"
+    },
+    {
+      "amount": "5.117.000",
+      "amount_minor": 5117000,
+      "description": "Spiral notebook A5",
+      "quantity": "17",
+      "unit_price": "301.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "drift"
+}

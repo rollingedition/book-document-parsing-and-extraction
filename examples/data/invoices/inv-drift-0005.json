@@ -1,0 +1,57 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 5136000,
+    "total.tax_price": 564960,
+    "total.total_price": 5700960
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "05.06.2026",
+    "invoice.due_date": "05.07.2026",
+    "invoice.number": "INV-2026-06600-67",
+    "invoice.purchase_order": "PO-1878-52",
+    "supplier.bank_account": "ZX/4417-0088-Q",
+    "supplier.email": "accounts-receivable@kertas-mitra.example",
+    "supplier.name": "Kertas Mitra Stationery",
+    "total.subtotal_price": "5.136.000",
+    "total.tax_price": "564.960",
+    "total.total_price": "5.700.960"
+  },
+  "id": "inv-drift-0005",
+  "layout": "drift",
+  "line_items": [
+    {
+      "amount": "261.000",
+      "amount_minor": 261000,
+      "description": "Spiral notebook A5",
+      "quantity": "6",
+      "unit_price": "43.500"
+    },
+    {
+      "amount": "2.974.500",
+      "amount_minor": 2974500,
+      "description": "Sticky note pad 76 mm",
+      "quantity": "9",
+      "unit_price": "330.500"
+    },
+    {
+      "amount": "1.900.500",
+      "amount_minor": 1900500,
+      "description": "Staples 26/6, box",
+      "quantity": "7",
+      "unit_price": "271.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "drift"
+}

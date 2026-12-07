@@ -1,0 +1,57 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 89906,
+    "total.tax_price": 7192,
+    "total.total_price": 98098
+  },
+  "class": "photo",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "2026-07-23",
+    "invoice.due_date": "2026-08-06",
+    "invoice.number": "INV-2026-07968-75",
+    "invoice.purchase_order": "PO-2933-35",
+    "supplier.bank_account": "MP-55/0912-DX",
+    "supplier.email": "accounts-receivable@meridian-paper.example",
+    "supplier.name": "Meridian Paper Co",
+    "total.subtotal_price": "899.06",
+    "total.tax_price": "71.92",
+    "total.total_price": "980.98"
+  },
+  "id": "inv-held-0046",
+  "layout": "band",
+  "line_items": [
+    {
+      "amount": "566.88",
+      "amount_minor": 56688,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "8",
+      "unit_price": "70.86"
+    },
+    {
+      "amount": "280.56",
+      "amount_minor": 28056,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "4",
+      "unit_price": "70.14"
+    },
+    {
+      "amount": "51.62",
+      "amount_minor": 5162,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "2",
+      "unit_price": "25.81"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": "970.98",
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": true
+  },
+  "split": "held"
+}

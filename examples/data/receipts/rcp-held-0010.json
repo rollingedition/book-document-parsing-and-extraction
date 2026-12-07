@@ -1,0 +1,290 @@
+{
+  "gt_parse": {
+    "menu": {
+      "cnt": "1 x",
+      "nm": "CINNAMON SUGAR",
+      "price": "17,000",
+      "unitprice": "17,000"
+    },
+    "sub_total": {
+      "subtotal_price": "17,000"
+    },
+    "total": {
+      "cashprice": "20,000",
+      "changeprice": "3,000",
+      "total_price": "17,000"
+    }
+  },
+  "id": "rcp-held-0010",
+  "image": {
+    "file": "rcp-held-0010.jpg",
+    "size": [
+      576,
+      864
+    ],
+    "source_size": [
+      576,
+      864
+    ]
+  },
+  "source": {
+    "dataset": "naver-clova-ix/cord-v2",
+    "revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+    "row": 10,
+    "split": "test"
+  },
+  "split": "held-out",
+  "valid_line": [
+    {
+      "category": "menu.nm",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 46,
+            "x2": 250,
+            "x3": 249,
+            "x4": 45,
+            "y1": 424,
+            "y2": 427,
+            "y3": 452,
+            "y4": 449
+          },
+          "row_id": 2115318,
+          "text": "CINNAMON SUGAR"
+        }
+      ]
+    },
+    {
+      "category": "menu.cnt",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 48,
+            "x2": 60,
+            "x3": 60,
+            "x4": 48,
+            "y1": 460,
+            "y2": 460,
+            "y3": 482,
+            "y4": 482
+          },
+          "row_id": 2115319,
+          "text": "1"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 96,
+            "x2": 112,
+            "x3": 112,
+            "x4": 96,
+            "y1": 464,
+            "y2": 464,
+            "y3": 482,
+            "y4": 482
+          },
+          "row_id": 2115319,
+          "text": "x"
+        }
+      ]
+    },
+    {
+      "category": "menu.unitprice",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 126,
+            "x2": 198,
+            "x3": 198,
+            "x4": 126,
+            "y1": 460,
+            "y2": 460,
+            "y3": 484,
+            "y4": 484
+          },
+          "row_id": 2115319,
+          "text": "17,000"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 450,
+            "x2": 526,
+            "x3": 526,
+            "x4": 450,
+            "y1": 464,
+            "y2": 464,
+            "y3": 490,
+            "y4": 490
+          },
+          "row_id": 2115319,
+          "text": "17,000"
+        }
+      ]
+    },
+    {
+      "category": "sub_total.subtotal_price",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 20,
+            "x2": 144,
+            "x3": 144,
+            "x4": 20,
+            "y1": 506,
+            "y2": 506,
+            "y3": 530,
+            "y4": 530
+          },
+          "row_id": 2115320,
+          "text": "SUB TOTAL"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 450,
+            "x2": 528,
+            "x3": 528,
+            "x4": 450,
+            "y1": 514,
+            "y2": 514,
+            "y3": 540,
+            "y4": 540
+          },
+          "row_id": 2115320,
+          "text": "17,000"
+        }
+      ]
+    },
+    {
+      "category": "total.total_price",
+      "group_id": 5,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 20,
+            "x2": 176,
+            "x3": 175,
+            "x4": 19,
+            "y1": 571,
+            "y2": 575,
+            "y3": 600,
+            "y4": 597
+          },
+          "row_id": 2115321,
+          "text": "GRAND TOTAL"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 450,
+            "x2": 528,
+            "x3": 528,
+            "x4": 450,
+            "y1": 584,
+            "y2": 584,
+            "y3": 610,
+            "y4": 610
+          },
+          "row_id": 2115321,
+          "text": "17,000"
+        }
+      ]
+    },
+    {
+      "category": "total.cashprice",
+      "group_id": 5,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 18,
+            "x2": 124,
+            "x3": 123,
+            "x4": 17,
+            "y1": 620,
+            "y2": 624,
+            "y3": 648,
+            "y4": 645
+          },
+          "row_id": 2115322,
+          "text": "CASH IDR"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 448,
+            "x2": 526,
+            "x3": 525,
+            "x4": 447,
+            "y1": 632,
+            "y2": 635,
+            "y3": 661,
+            "y4": 657
+          },
+          "row_id": 2115322,
+          "text": "20,000"
+        }
+      ]
+    },
+    {
+      "category": "total.changeprice",
+      "group_id": 5,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 20,
+            "x2": 168,
+            "x3": 167,
+            "x4": 19,
+            "y1": 669,
+            "y2": 672,
+            "y3": 697,
+            "y4": 693
+          },
+          "row_id": 2115323,
+          "text": "CHANGE DUE"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 460,
+            "x2": 522,
+            "x3": 522,
+            "x4": 460,
+            "y1": 680,
+            "y2": 680,
+            "y3": 704,
+            "y4": 704
+          },
+          "row_id": 2115323,
+          "text": "3,000"
+        }
+      ]
+    }
+  ]
+}

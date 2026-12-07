@@ -1,0 +1,774 @@
+{
+  "gt_parse": {
+    "menu": [
+      {
+        "cnt": "1",
+        "nm": "Goblin's Mace",
+        "price": "25,000"
+      },
+      {
+        "cnt": "2",
+        "nm": "Mozarella Hot Dog",
+        "price": "38,000"
+      },
+      {
+        "cnt": "1",
+        "nm": "Chili Pepper Croquette",
+        "price": "14,000"
+      },
+      {
+        "cnt": "1",
+        "nm": "Cheese Croquette",
+        "price": "14,000"
+      },
+      {
+        "cnt": "1",
+        "nm": "Plastik Amook",
+        "price": "0"
+      },
+      {
+        "cnt": "1",
+        "nm": "Plastik Putih Take Away",
+        "price": "0"
+      }
+    ],
+    "sub_total": {
+      "discount_price": "(0)",
+      "subtotal_price": "91,000"
+    },
+    "total": {
+      "creditcardprice": "91,000",
+      "total_price": "Rp. 91,000"
+    }
+  },
+  "id": "rcp-held-0017",
+  "image": {
+    "file": "rcp-held-0017.jpg",
+    "size": [
+      720,
+      960
+    ],
+    "source_size": [
+      960,
+      1280
+    ]
+  },
+  "source": {
+    "dataset": "naver-clova-ix/cord-v2",
+    "revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+    "row": 17,
+    "split": "test"
+  },
+  "split": "held-out",
+  "valid_line": [
+    {
+      "category": "menu.nm",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 280,
+            "x2": 335,
+            "x3": 336,
+            "x4": 279,
+            "y1": 603,
+            "y2": 602,
+            "y3": 619,
+            "y4": 620
+          },
+          "row_id": 463680,
+          "text": "Goblin's"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 336,
+            "x2": 374,
+            "x3": 377,
+            "x4": 337,
+            "y1": 603,
+            "y2": 602,
+            "y3": 619,
+            "y4": 619
+          },
+          "row_id": 463680,
+          "text": "Mace"
+        }
+      ]
+    },
+    {
+      "category": "menu.cnt",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 407,
+            "x2": 418,
+            "x3": 419,
+            "x4": 408,
+            "y1": 603,
+            "y2": 602,
+            "y3": 618,
+            "y4": 619
+          },
+          "row_id": 463680,
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 569,
+            "x2": 617,
+            "x3": 617,
+            "x4": 569,
+            "y1": 602,
+            "y2": 601,
+            "y3": 619,
+            "y4": 620
+          },
+          "row_id": 463680,
+          "text": "25,000"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 279,
+            "x2": 345,
+            "x3": 346,
+            "x4": 279,
+            "y1": 633,
+            "y2": 633,
+            "y3": 649,
+            "y4": 650
+          },
+          "row_id": 463681,
+          "text": "Mozarella"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 349,
+            "x2": 376,
+            "x3": 376,
+            "x4": 349,
+            "y1": 632,
+            "y2": 632,
+            "y3": 649,
+            "y4": 649
+          },
+          "row_id": 463681,
+          "text": "Hot"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 278,
+            "x2": 308,
+            "x3": 308,
+            "x4": 278,
+            "y1": 650,
+            "y2": 652,
+            "y3": 669,
+            "y4": 667
+          },
+          "row_id": 463682,
+          "text": "Dog"
+        }
+      ]
+    },
+    {
+      "category": "menu.cnt",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 408,
+            "x2": 418,
+            "x3": 418,
+            "x4": 408,
+            "y1": 632,
+            "y2": 631,
+            "y3": 649,
+            "y4": 649
+          },
+          "row_id": 463681,
+          "text": "2"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 569,
+            "x2": 618,
+            "x3": 617,
+            "x4": 570,
+            "y1": 632,
+            "y2": 632,
+            "y3": 651,
+            "y4": 650
+          },
+          "row_id": 463681,
+          "text": "38,000"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 5,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 277,
+            "x2": 310,
+            "x3": 311,
+            "x4": 277,
+            "y1": 668,
+            "y2": 668,
+            "y3": 685,
+            "y4": 685
+          },
+          "row_id": 463683,
+          "text": "Chili"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 311,
+            "x2": 364,
+            "x3": 363,
+            "x4": 311,
+            "y1": 666,
+            "y2": 668,
+            "y3": 686,
+            "y4": 686
+          },
+          "row_id": 463683,
+          "text": "Pepper"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 278,
+            "x2": 346,
+            "x3": 346,
+            "x4": 276,
+            "y1": 686,
+            "y2": 686,
+            "y3": 704,
+            "y4": 705
+          },
+          "row_id": 463684,
+          "text": "Croquette"
+        }
+      ]
+    },
+    {
+      "category": "menu.cnt",
+      "group_id": 5,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 409,
+            "x2": 416,
+            "x3": 416,
+            "x4": 409,
+            "y1": 666,
+            "y2": 666,
+            "y3": 683,
+            "y4": 682
+          },
+          "row_id": 463683,
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 5,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 571,
+            "x2": 618,
+            "x3": 618,
+            "x4": 571,
+            "y1": 668,
+            "y2": 667,
+            "y3": 685,
+            "y4": 684
+          },
+          "row_id": 463683,
+          "text": "14,000"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 6,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 276,
+            "x2": 331,
+            "x3": 332,
+            "x4": 276,
+            "y1": 702,
+            "y2": 703,
+            "y3": 720,
+            "y4": 720
+          },
+          "row_id": 463685,
+          "text": "Cheese"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 275,
+            "x2": 345,
+            "x3": 344,
+            "x4": 276,
+            "y1": 720,
+            "y2": 720,
+            "y3": 739,
+            "y4": 739
+          },
+          "row_id": 463686,
+          "text": "Croquette"
+        }
+      ]
+    },
+    {
+      "category": "menu.cnt",
+      "group_id": 6,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 407,
+            "x2": 415,
+            "x3": 416,
+            "x4": 409,
+            "y1": 704,
+            "y2": 703,
+            "y3": 719,
+            "y4": 718
+          },
+          "row_id": 463685,
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 6,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 571,
+            "x2": 619,
+            "x3": 619,
+            "x4": 572,
+            "y1": 701,
+            "y2": 701,
+            "y3": 719,
+            "y4": 719
+          },
+          "row_id": 463685,
+          "text": "14,000"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 7,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 275,
+            "x2": 324,
+            "x3": 326,
+            "x4": 275,
+            "y1": 738,
+            "y2": 738,
+            "y3": 755,
+            "y4": 756
+          },
+          "row_id": 463687,
+          "text": "Plastik"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 326,
+            "x2": 378,
+            "x3": 377,
+            "x4": 324,
+            "y1": 737,
+            "y2": 738,
+            "y3": 755,
+            "y4": 754
+          },
+          "row_id": 463687,
+          "text": "Amook"
+        }
+      ]
+    },
+    {
+      "category": "menu.cnt",
+      "group_id": 7,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 408,
+            "x2": 415,
+            "x3": 415,
+            "x4": 408,
+            "y1": 737,
+            "y2": 737,
+            "y3": 752,
+            "y4": 752
+          },
+          "row_id": 463687,
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 7,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 608,
+            "x2": 624,
+            "x3": 624,
+            "x4": 608,
+            "y1": 736,
+            "y2": 736,
+            "y3": 751,
+            "y4": 751
+          },
+          "row_id": 463687,
+          "text": "0"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 8,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 275,
+            "x2": 323,
+            "x3": 324,
+            "x4": 275,
+            "y1": 769,
+            "y2": 769,
+            "y3": 789,
+            "y4": 788
+          },
+          "row_id": 463688,
+          "text": "Plastik"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 326,
+            "x2": 362,
+            "x3": 361,
+            "x4": 325,
+            "y1": 768,
+            "y2": 769,
+            "y3": 787,
+            "y4": 787
+          },
+          "row_id": 463688,
+          "text": "Putih"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 274,
+            "x2": 309,
+            "x3": 310,
+            "x4": 274,
+            "y1": 788,
+            "y2": 788,
+            "y3": 805,
+            "y4": 805
+          },
+          "row_id": 463689,
+          "text": "Take"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 313,
+            "x2": 353,
+            "x3": 352,
+            "x4": 311,
+            "y1": 787,
+            "y2": 789,
+            "y3": 810,
+            "y4": 809
+          },
+          "row_id": 463689,
+          "text": "Away"
+        }
+      ]
+    },
+    {
+      "category": "menu.cnt",
+      "group_id": 8,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 407,
+            "x2": 416,
+            "x3": 416,
+            "x4": 407,
+            "y1": 768,
+            "y2": 768,
+            "y3": 786,
+            "y4": 785
+          },
+          "row_id": 463688,
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 8,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 609,
+            "x2": 624,
+            "x3": 624,
+            "x4": 609,
+            "y1": 768,
+            "y2": 768,
+            "y3": 783,
+            "y4": 783
+          },
+          "row_id": 463688,
+          "text": "0"
+        }
+      ]
+    },
+    {
+      "category": "sub_total.subtotal_price",
+      "group_id": 9,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 274,
+            "x2": 334,
+            "x3": 333,
+            "x4": 274,
+            "y1": 814,
+            "y2": 813,
+            "y3": 833,
+            "y4": 833
+          },
+          "row_id": 463690,
+          "text": "Subtotal"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 573,
+            "x2": 625,
+            "x3": 624,
+            "x4": 573,
+            "y1": 812,
+            "y2": 813,
+            "y3": 830,
+            "y4": 831
+          },
+          "row_id": 463690,
+          "text": "91,000"
+        }
+      ]
+    },
+    {
+      "category": "sub_total.discount_price",
+      "group_id": 9,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 274,
+            "x2": 338,
+            "x3": 338,
+            "x4": 274,
+            "y1": 847,
+            "y2": 846,
+            "y3": 864,
+            "y4": 865
+          },
+          "row_id": 463691,
+          "text": "Discount"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 604,
+            "x2": 625,
+            "x3": 627,
+            "x4": 603,
+            "y1": 845,
+            "y2": 843,
+            "y3": 863,
+            "y4": 864
+          },
+          "row_id": 463691,
+          "text": "(0)"
+        }
+      ]
+    },
+    {
+      "category": "total.total_price",
+      "group_id": 10,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 273,
+            "x2": 340,
+            "x3": 339,
+            "x4": 273,
+            "y1": 877,
+            "y2": 876,
+            "y3": 897,
+            "y4": 899
+          },
+          "row_id": 463692,
+          "text": "TOTAL"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 528,
+            "x2": 560,
+            "x3": 560,
+            "x4": 528,
+            "y1": 877,
+            "y2": 877,
+            "y3": 899,
+            "y4": 899
+          },
+          "row_id": 463692,
+          "text": "Rp."
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 562,
+            "x2": 627,
+            "x3": 626,
+            "x4": 561,
+            "y1": 875,
+            "y2": 874,
+            "y3": 897,
+            "y4": 898
+          },
+          "row_id": 463692,
+          "text": "91,000"
+        }
+      ]
+    },
+    {
+      "category": "total.creditcardprice",
+      "group_id": 10,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 273,
+            "x2": 314,
+            "x3": 313,
+            "x4": 273,
+            "y1": 910,
+            "y2": 911,
+            "y3": 931,
+            "y4": 932
+          },
+          "row_id": 463693,
+          "text": "Debit"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 576,
+            "x2": 627,
+            "x3": 630,
+            "x4": 576,
+            "y1": 910,
+            "y2": 909,
+            "y3": 928,
+            "y4": 930
+          },
+          "row_id": 463693,
+          "text": "91,000"
+        }
+      ]
+    }
+  ]
+}

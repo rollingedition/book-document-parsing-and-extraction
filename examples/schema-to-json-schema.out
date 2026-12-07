@@ -1,0 +1,18 @@
+receipt fields: 9
+receipt listed as required: 9
+receipt allowing null: 6
+receipt must hold a value: 3
+receipt enum fields: currency
+receipt key order after the book's sort: cash_paid, change, currency, discount, line_items, service_charge, subtotal, tax, total
+invoice fields: 13
+invoice listed as required: 13
+invoice allowing null: 4
+invoice must hold a value: 9
+invoice enum fields: currency
+invoice key order after the book's sort: buyer_name, currency, due_date, invoice_date, invoice_number, line_items, purchase_order, subtotal, supplier_bank_account, supplier_email, supplier_name, tax, total
+pattern or format keywords: 0
+invoice fields after line_items: 7
+money fields after line_items: 3
+money fields after line_items, names: subtotal, tax, total
+money fields after line_items as pydantic declares them: 3
+Decimal field branches: number, string

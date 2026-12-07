@@ -1,0 +1,19 @@
+# The book's shared readings: how the terms every chapter uses are spoken. Exact, case-sensitive, at word boundaries.
+# A chapter's own narration file adds to these; this file wins where both have a term. Only the book's lead writer changes it.
+[terms]
+"Rp" = "rupiah"
+"CORD" = "C O R D"
+"Docling" = "Dock ling"
+"DocTags" = "Doc Tags"
+"MaxSim" = "Max Sim"
+"ViDoRe" = "Vi Do Re"
+"nDCG" = "N D C G"
+"OCR" = "O C R"
+"PDF" = "P D F"
+"JSON" = "Jason"
+
+"rcp-dev-0000" = "R C P dev zero zero zero zero,"
+
+"AMD" = "A M D"
+
+[words]

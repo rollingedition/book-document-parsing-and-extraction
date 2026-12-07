@@ -1,0 +1,41 @@
+dev documents: 100
+truth documents left out, unreadable amounts: 2
+receipts, correct documents readable: 38
+receipts, correct documents with no subtotal in the truth: 16
+receipts, correct documents with a rule that can run: 22
+receipts, correct documents flagged by a rule: 3
+receipts, false-flag rate on correct documents: 0.136
+receipts, false-flag rate, 95% interval low: 0.000
+receipts, false-flag rate, 95% interval high: 0.273
+receipts, correct documents failing the lines rule: 3
+receipts, correct documents failing the total rule: 0
+invoices, correct documents with a rule that can run: 48
+invoices, correct documents flagged by a rule: 0
+invoices, false-flag rate on correct documents: 0.000
+invoices, false-flag rate, 95% interval low: 0.000
+invoices, false-flag rate, 95% interval high: 0.000
+invoices, rule of three, 95% upper bound on the rate: 0.062
+invoices, correct documents failing the lines rule: 0
+invoices, correct documents failing the total rule: 0
+planted total mismatches, caught by the total rule: 12 of 12
+planted total mismatches, flagged by any rule: 12 of 12
+injected error in cash_paid, caught: 0 of 23
+injected error in change, caught: 0 of 22
+injected error in discount, caught: 2 of 2
+injected error in lines, caught: 67 of 83
+injected error in service_charge, caught: 4 of 4
+injected error in subtotal, caught: 67 of 67
+injected error in tax, caught: 65 of 65
+injected error in total, caught: 67 of 83
+injected errors in fields a rule reads, caught: 272 of 304
+injected errors in fields a rule reads, missed on a document with no subtotal: 32
+injected errors in fields no rule reads, caught: 0 of 45
+fields no rule reads: cash_paid, change
+recorded replies, valid: 66 of 100
+valid replies flagged, with a wrong field: 16
+valid replies flagged, right, on a planted page error: 1
+valid replies flagged, right, no page error (false flags): 0
+valid replies not flagged, with a wrong field (missed): 26
+valid replies not flagged, all fields right: 23
+valid replies missed, with a wrong field that a rule reads: 14
+valid replies missed, wrong only in fields no rule reads: 12

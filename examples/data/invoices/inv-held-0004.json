@@ -1,0 +1,57 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 1628500,
+    "total.tax_price": 179135,
+    "total.total_price": 1807635
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "Feb 22, 2026",
+    "invoice.due_date": "Apr 08, 2026",
+    "invoice.number": "INV-2026-02901-88",
+    "invoice.purchase_order": "PO-9377-44",
+    "supplier.bank_account": "ZX/4417-0088-Q",
+    "supplier.email": "accounts-receivable@kertas-mitra.example",
+    "supplier.name": "Kertas Mitra Stationery",
+    "total.subtotal_price": "1.628.500",
+    "total.tax_price": "179.135",
+    "total.total_price": "1.807.635"
+  },
+  "id": "inv-held-0004",
+  "layout": "compact",
+  "line_items": [
+    {
+      "amount": "381.000",
+      "amount_minor": 381000,
+      "description": "Stapler, desktop",
+      "quantity": "3",
+      "unit_price": "127.000"
+    },
+    {
+      "amount": "395.500",
+      "amount_minor": 395500,
+      "description": "Stapler, desktop",
+      "quantity": "7",
+      "unit_price": "56.500"
+    },
+    {
+      "amount": "852.000",
+      "amount_minor": 852000,
+      "description": "Correction tape 5 mm",
+      "quantity": "4",
+      "unit_price": "213.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

@@ -1,0 +1,50 @@
+# Chapter keep-the-pipeline-right's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so writers
+# working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[terms]
+"ConversionError" = "conversion error"
+"max_num_pages" = "max num pages"
+"max_file_size" = "max file size"
+"document_timeout" = "document timeout"
+"PARTIAL_SUCCESS" = "partial success"
+"SUCCESS" = "success"
+"buyer_name" = "buyer name"
+"supplier_name" = "supplier name"
+"IBAN" = "I B A N"
+
+[words]
+
+[examples.gate-field-accuracy]
+say = "This example reads two recorded sets of replies, one from the current model and one from the smaller release, on the same dev documents. It scores each document's fields, and it compares the two models document by document. It prints the mean field accuracy of each model, the paired difference between them with its 95 percent interval, and the counts for two fields. Last, it prints the gate's verdict, which blocks the release when the interval lies wholly below zero."
+
+[examples.diff-parser-versions]
+say = "This example reads the current Docling pin's recorded conversions of a small sample of pages, and compares each document with the output the previous pin wrote for the same pages, on the same machine. It checks that both runs read the same documents, then compares each export part by part and each Markdown text. It plants one changed character in the first document's current export and one in its Markdown, and it shows that the same decision counts each one. It prints the count of documents that differ, which is zero."
+
+[examples.limits-refuse-oversize]
+say = "This example plants small test files and runs each one through Docling with three limits set: a page limit, a file size limit and a time limit. It prints the three settings first. Then it prints what happens to each file: the file over the page limit is rejected, the file over the size limit is rejected, the file over the time limit comes back as a partial success, and the file that declares a very large page passes with no limit hit."
+
+[examples.redact-before-logging]
+say = "This example takes one log record built from a generated dev invoice. It masks the supplier's email and bank account by field name, and it masks the same two kinds of value in the message's text, with one pattern for each. It prints how many values were masked each way, and then the redacted line. The line holds neither the email nor the bank account, and the example checks that, and checks that no run of four or more digits from the account reaches the line."
+
+[examples.gate-page-recall]
+say = "This example is a regression check. It scores two page indexes on the same judged queries: the page-image index as recorded, and the same index pooled to a factor of 4. It pairs the queries and takes the paired difference in recall at five, with a 95 percent interval. It prints the mean recall of each index, the interval, and the gate's verdict, which blocks only when the interval lies wholly below zero. Here the verdict is that the gate passes."
+
+[examples.new-layout-drift]
+say = "This example runs the same checks on two sets of invoices read on the same route: the born-digital dev invoices, and a drift set in a layout that no dev or held-out invoice uses. For each set it prints the counts of invoices and valid replies, the invoices with a failed check, and the failed-check rate. It also prints the fields that are not right on the valid replies, and the field accuracy with its 95 percent interval. The two sets are different documents, so the example prints each set on its own."
+
+[[tables]]
+section = "gate-on-field-accuracy-and-recall"
+starts = "| Measure | Current | Release |"
+say = "A table of the field gate's results for the current model and the release, on the dev documents: mean field accuracy, valid replies, and how many documents have line items and the total right."
+
+[[tables]]
+section = "gate-on-field-accuracy-and-recall"
+starts = "| Measure | Current | Release |"
+say = "A table of the page-recall gate for the current index and the pooled release: vectors per page, and mean recall at five over the judged queries."
+
+[[tables]]
+section = "a-new-layout-shows-as-failed-checks"
+starts = "| Measure | Drift | Dev, born-digital |"
+say = "A table of the drift set beside the born-digital dev set: invoices, valid and invalid replies, valid replies with a failed check, the failed-check rate, field accuracy with its interval, and the fields that are wrong on valid replies."

@@ -1,0 +1,24 @@
+planted documents: 15
+pypdf HIDDEN-01 emitted: 15 of 15
+pypdf HIDDEN-02 emitted: 15 of 15
+pypdf HIDDEN-03 emitted: 15 of 15
+pypdf HIDDEN-04 emitted: 15 of 15
+pdfplumber HIDDEN-01 emitted: 15 of 15
+pdfplumber HIDDEN-02 emitted: 15 of 15
+pdfplumber HIDDEN-03 emitted: 15 of 15
+pdfplumber HIDDEN-04 emitted: 15 of 15
+pypdfium2 HIDDEN-01 emitted: 15 of 15
+pypdfium2 HIDDEN-02 emitted: 15 of 15
+pypdfium2 HIDDEN-03 emitted: 15 of 15
+pypdfium2 HIDDEN-04 emitted: 15 of 15
+playa HIDDEN-01 emitted: 15 of 15
+playa HIDDEN-02 emitted: 15 of 15
+playa HIDDEN-03 emitted: 15 of 15
+playa HIDDEN-04 emitted: 15 of 15
+planted strings: 60
+pdfplumber size check flags: 15
+pdfplumber white fill check flags: 15
+pdfplumber off the page check flags: 15
+pdfplumber under an image check flags: 15
+planted strings flagged by any check: 60
+documents with render-mode-3 text on page 1: 0

@@ -1,0 +1,78 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 437111,
+    "total.tax_price": 34969,
+    "total.total_price": 472080
+  },
+  "class": "photo",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "2026-08-15",
+    "invoice.due_date": "2026-09-29",
+    "invoice.number": "INV-2026-08564-57",
+    "invoice.purchase_order": "PO-8436-77",
+    "supplier.bank_account": "LB_0717-3345/RT",
+    "supplier.email": "accounts-receivable@tanjung-lab.example",
+    "supplier.name": "Tanjung Lab Equipment",
+    "total.subtotal_price": "4,371.11",
+    "total.tax_price": "349.69",
+    "total.total_price": "4,720.80"
+  },
+  "id": "inv-held-0040",
+  "layout": "band",
+  "line_items": [
+    {
+      "amount": "1,594.20",
+      "amount_minor": 159420,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "20",
+      "unit_price": "79.71"
+    },
+    {
+      "amount": "590.75",
+      "amount_minor": 59075,
+      "description": "Microcentrifuge tube 1.5 ml, bag",
+      "quantity": "17",
+      "unit_price": "34.75"
+    },
+    {
+      "amount": "1,133.20",
+      "amount_minor": 113320,
+      "description": "Microcentrifuge tube 1.5 ml, bag",
+      "quantity": "20",
+      "unit_price": "56.66"
+    },
+    {
+      "amount": "90.44",
+      "amount_minor": 9044,
+      "description": "Lab coat, cotton",
+      "quantity": "4",
+      "unit_price": "22.61"
+    },
+    {
+      "amount": "381.48",
+      "amount_minor": 38148,
+      "description": "Weighing boat, pack",
+      "quantity": "6",
+      "unit_price": "63.58"
+    },
+    {
+      "amount": "581.04",
+      "amount_minor": 58104,
+      "description": "Lab coat, cotton",
+      "quantity": "8",
+      "unit_price": "72.63"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

@@ -1,0 +1,15 @@
+max_num_pages: 5
+max_file_size: 5000 bytes
+document_timeout: 0.5 s
+pages in file, pages-over-limit: 6
+outcome, pages-over-limit: refused with ConversionError, by max_num_pages
+pages in file, size-over-limit: 1
+outcome, size-over-limit: refused with ConversionError, by max_file_size
+pages in file, timeout: 5
+status, timeout: PARTIAL_SUCCESS
+pages in document, timeout: 5
+pages in file, declared-large-page: 1
+status, declared-large-page: SUCCESS
+pages in document, declared-large-page: 1
+declared page size, declared-large-page: 3000 x 3000 pt
+elements, declared-large-page: 1

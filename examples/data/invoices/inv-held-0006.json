@@ -1,0 +1,71 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 272951,
+    "total.tax_price": 51861,
+    "total.total_price": 324812
+  },
+  "class": "photo",
+  "currency": "EUR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "EUR",
+    "invoice.date": "05 August 2026",
+    "invoice.due_date": "19 September 2026",
+    "invoice.number": "INV-2026-08476-23",
+    "invoice.purchase_order": "PO-9376-45",
+    "supplier.bank_account": "HT#6604/2871/ZE",
+    "supplier.email": "accounts-receivable@hollin-tech.example",
+    "supplier.name": "Hollin Technical Supplies",
+    "total.subtotal_price": "2.729,51",
+    "total.tax_price": "518,61",
+    "total.total_price": "3.248,12"
+  },
+  "id": "inv-held-0006",
+  "layout": "ruled",
+  "line_items": [
+    {
+      "amount": "9,21",
+      "amount_minor": 921,
+      "description": "Fuse assortment, box",
+      "quantity": "3",
+      "unit_price": "3,07"
+    },
+    {
+      "amount": "1.306,62",
+      "amount_minor": 130662,
+      "description": "Torch, rechargeable",
+      "quantity": "18",
+      "unit_price": "72,59"
+    },
+    {
+      "amount": "648,00",
+      "amount_minor": 64800,
+      "description": "Cable, USB-C, 1 m",
+      "quantity": "16",
+      "unit_price": "40,50"
+    },
+    {
+      "amount": "616,28",
+      "amount_minor": 61628,
+      "description": "Soldering wire 0.8 mm, roll",
+      "quantity": "7",
+      "unit_price": "88,04"
+    },
+    {
+      "amount": "149,40",
+      "amount_minor": 14940,
+      "description": "Battery pack AA, pack of 8",
+      "quantity": "20",
+      "unit_price": "7,47"
+    }
+  ],
+  "number_format": "1.234,56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

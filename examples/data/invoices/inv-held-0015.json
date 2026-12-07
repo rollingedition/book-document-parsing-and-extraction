@@ -1,0 +1,64 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 4235000,
+    "total.tax_price": 465850,
+    "total.total_price": 4700850
+  },
+  "class": "scanned",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "Mar 05, 2026",
+    "invoice.due_date": "Apr 04, 2026",
+    "invoice.number": "INV-2026-03592-49",
+    "invoice.purchase_order": "PO-5203-34",
+    "supplier.bank_account": "ZX/4417-0088-Q",
+    "supplier.email": "accounts-receivable@kertas-mitra.example",
+    "supplier.name": "Kertas Mitra Stationery",
+    "total.subtotal_price": "4.235.000",
+    "total.tax_price": "465.850",
+    "total.total_price": "4.700.850"
+  },
+  "id": "inv-held-0015",
+  "layout": "compact",
+  "line_items": [
+    {
+      "amount": "93.000",
+      "amount_minor": 93000,
+      "description": "A4 copier paper 80 gsm, ream",
+      "quantity": "2",
+      "unit_price": "46.500"
+    },
+    {
+      "amount": "105.000",
+      "amount_minor": 105000,
+      "description": "Stapler, desktop",
+      "quantity": "1",
+      "unit_price": "105.000"
+    },
+    {
+      "amount": "1.645.000",
+      "amount_minor": 1645000,
+      "description": "Spiral notebook A5",
+      "quantity": "5",
+      "unit_price": "329.000"
+    },
+    {
+      "amount": "2.392.000",
+      "amount_minor": 2392000,
+      "description": "A4 copier paper 80 gsm, ream",
+      "quantity": "8",
+      "unit_price": "299.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

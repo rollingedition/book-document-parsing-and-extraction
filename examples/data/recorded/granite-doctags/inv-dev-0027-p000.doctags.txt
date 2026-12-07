@@ -1,0 +1,12 @@
+<doctag><section_header_level_1><loc_40><loc_25><loc_132><loc_32>Mart Kantor Anggrek</section_header_level_1>
+<text><loc_40><loc_47><loc_214><loc_52>Email: accounts-receivable@anggrek-mart.example</text>
+<text><loc_40><loc_54><loc_120><loc_59>Bank: AG~3081.5520.P</text>
+<text><loc_40><loc_62><loc_235><loc_67>Bill to: Lentera Kesehatan Komunitas, attn. Finance officer</text>
+<text><loc_356><loc_47><loc_464><loc_52>Invoice no. INV-2026-04659-90</text>
+<text><loc_377><loc_54><loc_441><loc_59>Date Apr 14, 2026</text>
+<text><loc_378><loc_61><loc_443><loc_66>Due May 29, 2026</text>
+<text><loc_364><loc_68><loc_439><loc_74>Your PO PO-7138-51</text>
+<otsl><loc_43><loc_106><loc_459><loc_170><fcel>Description<fcel>Qty<fcel>Unit price<fcel>Amount<nl><fcel>Hand soap refill, 1 l<fcel>12<fcel>343.500<fcel>4.122.000<nl><fcel>Tissue box, 2-ply<fcel>6<fcel>260.000<fcel>1.560.000<nl><fcel>Plastic cup, 220 ml, pack<fcel>1<fcel>252.500<fcel>252.500<nl><ecel><fcel>Subtotal<fcel>5.934.500<ecel><nl><ecel><fcel>Tax<fcel>652.795<ecel><nl><ecel><fcel>Total due<fcel>6.587.295<ecel><nl></otsl>
+<page_footer><loc_230><loc_472><loc_270><loc_478>Page 1 of 1</page_footer>
+<section_header_level_1><loc_408><loc_24><loc_460><loc_32>INVOICE</section_header_level_1>
+</doctag>

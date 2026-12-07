@@ -1,0 +1,64 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 7245000,
+    "total.tax_price": 796950,
+    "total.total_price": 8041950
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "11.06.2026",
+    "invoice.due_date": "25.06.2026",
+    "invoice.number": "INV-2026-06123-58",
+    "invoice.purchase_order": "PO-8422-71",
+    "supplier.bank_account": "ZX/4417-0088-Q",
+    "supplier.email": "accounts-receivable@kertas-mitra.example",
+    "supplier.name": "Kertas Mitra Stationery",
+    "total.subtotal_price": "7.245.000",
+    "total.tax_price": "796.950",
+    "total.total_price": "8.041.950"
+  },
+  "id": "inv-drift-0000",
+  "layout": "drift",
+  "line_items": [
+    {
+      "amount": "219.000",
+      "amount_minor": 219000,
+      "description": "Spiral notebook A5",
+      "quantity": "1",
+      "unit_price": "219.000"
+    },
+    {
+      "amount": "620.000",
+      "amount_minor": 620000,
+      "description": "Sticky note pad 76 mm",
+      "quantity": "20",
+      "unit_price": "31.000"
+    },
+    {
+      "amount": "2.366.000",
+      "amount_minor": 2366000,
+      "description": "Ballpoint pen, blue, box of 12",
+      "quantity": "13",
+      "unit_price": "182.000"
+    },
+    {
+      "amount": "4.040.000",
+      "amount_minor": 4040000,
+      "description": "Manila folder, pack of 50",
+      "quantity": "16",
+      "unit_price": "252.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "drift"
+}

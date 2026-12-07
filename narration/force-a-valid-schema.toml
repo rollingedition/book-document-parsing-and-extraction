@@ -1,0 +1,38 @@
+# Chapter force-a-valid-schema's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so
+# writers working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[terms]
+"STRING_FORMAT_RULES" = "string format rules"
+"LlamaGrammar" = "Llama Grammar"
+"Q8" = "Q eight"
+"Qwen/Qwen3-0.6B-GGUF" = "Qwen three point six B G G U F"
+"23749fef" = "two three seven four nine f e f"
+"<think>" = "open think tag"
+"</think>" = "close think tag"
+"EMNLP" = "E M N L P"
+"PB1" = "P B one"
+"TOOLS" = "tools"
+
+[words]
+
+[[blocks]]
+section = "count-free-output-failures"
+starts = "\"discount\": \"50%\","
+say = "This is the one broken reply the chapter prints in full. It is a receipt from the 4B model's free recording, and the line shows its discount written as a percentage. The validator rejects it, because a discount must be a money string in the document's currency."
+
+[examples.schema-to-json-schema]
+say = "This example prints what pydantic writes for the receipt and invoice models. It counts the keys in each schema, the keys that the schema lists as required, and the keys that allow null. It prints the one enum, and it counts the pattern and format keywords. It also prints the order of the invoice's keys after the book sorts them, and how many money fields come after the line items, both in the sorted order and as pydantic declares them. Last, it prints the two branches of a decimal field's schema."
+
+[examples.free-output-failures]
+say = "This example counts how each free reply failed, for the 4B model and then the 0.6B model. It counts the replies that have a think block, and how many parse before and after the block is stripped. Then it counts the failures in three kinds: replies cut off at the token limit, replies that do not parse, and replies that break a rule. It counts the rule breaks by the first field pydantic reports, and how many break a rule on more than one field. It prints the one valid reply cut off at the limit, and then one broken 4B reply, the line it breaks and pydantic's message."
+
+[examples.required-field-invented]
+say = "This example reads the 4B model's recorded replies on the free route and on the constrained route, and checks each key against the truth. It counts the optional keys the truth leaves empty, and how many of those the reply fills anyway. It prints the same two counts for the required keys, on each route."
+
+[examples.constrained-against-free]
+say = "This example pairs the free and constrained replies on the documents that both recordings hold. It prints how many replies are valid on each route, then the paired difference between them with its 95 percent interval, and whether that interval excludes zero. It prints the six documents where the routes differ, with the first error each route makes on each, and the type errors each route makes. It checks that the replies that parse are the replies that stopped. Last, it reads the constrained replies that were cut off at the token limit, and prints which keys they reached."
+
+[examples.instructor-retries]
+say = "This example reads the recorded exchanges of Instructor, the library that validates a reply and asks the model again when it fails. It prints each receipt's attempts, and the finish reason and error of each attempt. It then prints the forced retry, where the first reply was cut off at a short token limit, and the message Instructor sent back on the retry. It prints how many requests the recorded rows take, and it scores the final results against the truth. It also prints what the grammar route gives on the same receipts, one request each."

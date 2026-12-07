@@ -1,0 +1,80 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 11006000,
+    "total.tax_price": 1210660,
+    "total.total_price": 12216660
+  },
+  "class": "scanned",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "2026.12.11",
+    "invoice.due_date": "2027.01.10",
+    "invoice.number": "INV-2026-12598-86",
+    "invoice.purchase_order": "PO-9498-16",
+    "supplier.bank_account": null,
+    "supplier.email": "accounts-receivable@anggrek-mart.example",
+    "supplier.name": "Mart Kantor Anggrek",
+    "total.subtotal_price": "11.006.000",
+    "total.tax_price": "1.210.660",
+    "total.total_price": "12.216.660"
+  },
+  "id": "inv-dev-0025",
+  "layout": "terse",
+  "line_items": [
+    {
+      "amount": "799.500",
+      "amount_minor": 799500,
+      "description": "Drinking water, 19 l",
+      "quantity": "3",
+      "unit_price": "266.500"
+    },
+    {
+      "amount": "2.122.500",
+      "amount_minor": 2122500,
+      "description": "Coffee, instant, sachet box",
+      "quantity": "15",
+      "unit_price": "141.500"
+    },
+    {
+      "amount": "544.000",
+      "amount_minor": 544000,
+      "description": "Sugar, sachet box",
+      "quantity": "16",
+      "unit_price": "34.000"
+    },
+    {
+      "amount": "148.500",
+      "amount_minor": 148500,
+      "description": "Tissue box, 2-ply",
+      "quantity": "9",
+      "unit_price": "16.500"
+    },
+    {
+      "amount": "3.486.500",
+      "amount_minor": 3486500,
+      "description": "Tissue box, 2-ply",
+      "quantity": "19",
+      "unit_price": "183.500"
+    },
+    {
+      "amount": "3.905.000",
+      "amount_minor": 3905000,
+      "description": "Hand soap refill, 1 l",
+      "quantity": "11",
+      "unit_price": "355.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [
+      "supplier.bank_account"
+    ],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

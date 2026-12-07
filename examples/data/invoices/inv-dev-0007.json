@@ -1,0 +1,344 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 113947500,
+    "total.tax_price": 12534225,
+    "total.total_price": 126481725
+  },
+  "class": "scanned",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "22/03/2026",
+    "invoice.due_date": "21/04/2026",
+    "invoice.number": "INV-2026-03974-15",
+    "invoice.purchase_order": "PO-2708-20",
+    "supplier.bank_account": "QR/2209-6613-M",
+    "supplier.email": "accounts-receivable@samudra-office.example",
+    "supplier.name": "Samudra Office Supply",
+    "total.subtotal_price": "113.947.500",
+    "total.tax_price": "12.534.225",
+    "total.total_price": "126.481.725"
+  },
+  "id": "inv-dev-0007",
+  "layout": "centred",
+  "line_items": [
+    {
+      "amount": "3.535.000",
+      "amount_minor": 3535000,
+      "description": "Desk organiser, mesh",
+      "quantity": "14",
+      "unit_price": "252.500"
+    },
+    {
+      "amount": "3.200.000",
+      "amount_minor": 3200000,
+      "description": "Printer toner, black",
+      "quantity": "10",
+      "unit_price": "320.000"
+    },
+    {
+      "amount": "1.282.500",
+      "amount_minor": 1282500,
+      "description": "Desk lamp, LED",
+      "quantity": "19",
+      "unit_price": "67.500"
+    },
+    {
+      "amount": "359.000",
+      "amount_minor": 359000,
+      "description": "Printer toner, black",
+      "quantity": "2",
+      "unit_price": "179.500"
+    },
+    {
+      "amount": "1.445.500",
+      "amount_minor": 1445500,
+      "description": "Label roll 100 x 50 mm",
+      "quantity": "7",
+      "unit_price": "206.500"
+    },
+    {
+      "amount": "5.840.000",
+      "amount_minor": 5840000,
+      "description": "Whiteboard marker, set of 4",
+      "quantity": "20",
+      "unit_price": "292.000"
+    },
+    {
+      "amount": "1.558.000",
+      "amount_minor": 1558000,
+      "description": "Paper clip, no. 3, box",
+      "quantity": "4",
+      "unit_price": "389.500"
+    },
+    {
+      "amount": "1.113.000",
+      "amount_minor": 1113000,
+      "description": "Filing box, archive",
+      "quantity": "7",
+      "unit_price": "159.000"
+    },
+    {
+      "amount": "4.880.000",
+      "amount_minor": 4880000,
+      "description": "Paper clip, no. 3, box",
+      "quantity": "20",
+      "unit_price": "244.000"
+    },
+    {
+      "amount": "60.500",
+      "amount_minor": 60500,
+      "description": "Laminating pouch A4, pack",
+      "quantity": "1",
+      "unit_price": "60.500"
+    },
+    {
+      "amount": "3.350.000",
+      "amount_minor": 3350000,
+      "description": "Label roll 100 x 50 mm",
+      "quantity": "10",
+      "unit_price": "335.000"
+    },
+    {
+      "amount": "1.092.000",
+      "amount_minor": 1092000,
+      "description": "Paper clip, no. 3, box",
+      "quantity": "13",
+      "unit_price": "84.000"
+    },
+    {
+      "amount": "3.157.000",
+      "amount_minor": 3157000,
+      "description": "Filing box, archive",
+      "quantity": "11",
+      "unit_price": "287.000"
+    },
+    {
+      "amount": "8.055.000",
+      "amount_minor": 8055000,
+      "description": "Printer toner, black",
+      "quantity": "18",
+      "unit_price": "447.500"
+    },
+    {
+      "amount": "1.482.000",
+      "amount_minor": 1482000,
+      "description": "Desk lamp, LED",
+      "quantity": "6",
+      "unit_price": "247.000"
+    },
+    {
+      "amount": "960.000",
+      "amount_minor": 960000,
+      "description": "Desk organiser, mesh",
+      "quantity": "15",
+      "unit_price": "64.000"
+    },
+    {
+      "amount": "1.179.000",
+      "amount_minor": 1179000,
+      "description": "Whiteboard marker, set of 4",
+      "quantity": "6",
+      "unit_price": "196.500"
+    },
+    {
+      "amount": "5.557.500",
+      "amount_minor": 5557500,
+      "description": "Laminating pouch A4, pack",
+      "quantity": "13",
+      "unit_price": "427.500"
+    },
+    {
+      "amount": "501.000",
+      "amount_minor": 501000,
+      "description": "Whiteboard marker, set of 4",
+      "quantity": "6",
+      "unit_price": "83.500"
+    },
+    {
+      "amount": "154.500",
+      "amount_minor": 154500,
+      "description": "Whiteboard marker, set of 4",
+      "quantity": "3",
+      "unit_price": "51.500"
+    },
+    {
+      "amount": "2.745.000",
+      "amount_minor": 2745000,
+      "description": "Label roll 100 x 50 mm",
+      "quantity": "15",
+      "unit_price": "183.000"
+    },
+    {
+      "amount": "4.248.000",
+      "amount_minor": 4248000,
+      "description": "Filing box, archive",
+      "quantity": "18",
+      "unit_price": "236.000"
+    },
+    {
+      "amount": "1.290.000",
+      "amount_minor": 1290000,
+      "description": "Label roll 100 x 50 mm",
+      "quantity": "5",
+      "unit_price": "258.000"
+    },
+    {
+      "amount": "698.000",
+      "amount_minor": 698000,
+      "description": "Paper clip, no. 3, box",
+      "quantity": "4",
+      "unit_price": "174.500"
+    },
+    {
+      "amount": "2.380.000",
+      "amount_minor": 2380000,
+      "description": "Printer toner, black",
+      "quantity": "17",
+      "unit_price": "140.000"
+    },
+    {
+      "amount": "5.216.000",
+      "amount_minor": 5216000,
+      "description": "Desk lamp, LED",
+      "quantity": "16",
+      "unit_price": "326.000"
+    },
+    {
+      "amount": "1.776.500",
+      "amount_minor": 1776500,
+      "description": "Laminating pouch A4, pack",
+      "quantity": "17",
+      "unit_price": "104.500"
+    },
+    {
+      "amount": "2.808.000",
+      "amount_minor": 2808000,
+      "description": "Desk lamp, LED",
+      "quantity": "12",
+      "unit_price": "234.000"
+    },
+    {
+      "amount": "2.456.000",
+      "amount_minor": 2456000,
+      "description": "Printer toner, black",
+      "quantity": "8",
+      "unit_price": "307.000"
+    },
+    {
+      "amount": "4.023.000",
+      "amount_minor": 4023000,
+      "description": "Filing box, archive",
+      "quantity": "9",
+      "unit_price": "447.000"
+    },
+    {
+      "amount": "7.590.500",
+      "amount_minor": 7590500,
+      "description": "Paper clip, no. 3, box",
+      "quantity": "17",
+      "unit_price": "446.500"
+    },
+    {
+      "amount": "4.660.500",
+      "amount_minor": 4660500,
+      "description": "Printer toner, black",
+      "quantity": "13",
+      "unit_price": "358.500"
+    },
+    {
+      "amount": "2.100.000",
+      "amount_minor": 2100000,
+      "description": "Printer toner, black",
+      "quantity": "12",
+      "unit_price": "175.000"
+    },
+    {
+      "amount": "3.852.000",
+      "amount_minor": 3852000,
+      "description": "Label roll 100 x 50 mm",
+      "quantity": "12",
+      "unit_price": "321.000"
+    },
+    {
+      "amount": "592.000",
+      "amount_minor": 592000,
+      "description": "Desk lamp, LED",
+      "quantity": "16",
+      "unit_price": "37.000"
+    },
+    {
+      "amount": "534.000",
+      "amount_minor": 534000,
+      "description": "Filing box, archive",
+      "quantity": "3",
+      "unit_price": "178.000"
+    },
+    {
+      "amount": "7.146.000",
+      "amount_minor": 7146000,
+      "description": "Desk organiser, mesh",
+      "quantity": "18",
+      "unit_price": "397.000"
+    },
+    {
+      "amount": "777.000",
+      "amount_minor": 777000,
+      "description": "Label roll 100 x 50 mm",
+      "quantity": "6",
+      "unit_price": "129.500"
+    },
+    {
+      "amount": "361.000",
+      "amount_minor": 361000,
+      "description": "Printer toner, black",
+      "quantity": "2",
+      "unit_price": "180.500"
+    },
+    {
+      "amount": "1.014.000",
+      "amount_minor": 1014000,
+      "description": "Label roll 100 x 50 mm",
+      "quantity": "13",
+      "unit_price": "78.000"
+    },
+    {
+      "amount": "1.575.000",
+      "amount_minor": 1575000,
+      "description": "Paper clip, no. 3, box",
+      "quantity": "9",
+      "unit_price": "175.000"
+    },
+    {
+      "amount": "1.312.500",
+      "amount_minor": 1312500,
+      "description": "Label roll 100 x 50 mm",
+      "quantity": "7",
+      "unit_price": "187.500"
+    },
+    {
+      "amount": "1.516.000",
+      "amount_minor": 1516000,
+      "description": "Filing box, archive",
+      "quantity": "4",
+      "unit_price": "379.000"
+    },
+    {
+      "amount": "4.515.000",
+      "amount_minor": 4515000,
+      "description": "Laminating pouch A4, pack",
+      "quantity": "14",
+      "unit_price": "322.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 2,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

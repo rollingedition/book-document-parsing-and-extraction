@@ -1,0 +1,71 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 11141000,
+    "total.tax_price": 1225510,
+    "total.total_price": 12366510
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "20/07/2026",
+    "invoice.due_date": "03/08/2026",
+    "invoice.number": "INV-2026-07178-92",
+    "invoice.purchase_order": "PO-5421-74",
+    "supplier.bank_account": "QR/2209-6613-M",
+    "supplier.email": "accounts-receivable@samudra-office.example",
+    "supplier.name": "Samudra Office Supply",
+    "total.subtotal_price": "11.141.000",
+    "total.tax_price": "1.225.510",
+    "total.total_price": "12.366.510"
+  },
+  "id": "inv-held-0019",
+  "layout": "centred",
+  "line_items": [
+    {
+      "amount": "1.288.000",
+      "amount_minor": 1288000,
+      "description": "Filing box, archive",
+      "quantity": "4",
+      "unit_price": "322.000"
+    },
+    {
+      "amount": "5.152.000",
+      "amount_minor": 5152000,
+      "description": "Label roll 100 x 50 mm",
+      "quantity": "16",
+      "unit_price": "322.000"
+    },
+    {
+      "amount": "3.042.000",
+      "amount_minor": 3042000,
+      "description": "Paper clip, no. 3, box",
+      "quantity": "12",
+      "unit_price": "253.500"
+    },
+    {
+      "amount": "1.216.500",
+      "amount_minor": 1216500,
+      "description": "Desk organiser, mesh",
+      "quantity": "3",
+      "unit_price": "405.500"
+    },
+    {
+      "amount": "442.500",
+      "amount_minor": 442500,
+      "description": "Desk lamp, LED",
+      "quantity": "3",
+      "unit_price": "147.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

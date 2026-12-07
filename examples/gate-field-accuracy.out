@@ -1,0 +1,15 @@
+dev documents: 100
+receipts: 40
+invoices: 60
+valid replies, current: 66
+valid replies, release: 48
+field accuracy, current (mean over documents): 0.601
+field accuracy, release (mean over documents): 0.33
+paired difference, release minus current: -0.271
+95% interval low: -0.356
+95% interval high: -0.189
+line_items right, current: 47
+line_items right, release: 21
+total right, current: 65
+total right, release: 41
+gate verdict: blocked

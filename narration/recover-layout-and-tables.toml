@@ -1,0 +1,29 @@
+# Chapter recover-layout-and-tables's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so
+# writers working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[examples.convert-one-report-page]
+say = "This example converts one page of an annual report from ViDoRe. The page is an image with no text layer, so the output holds labels and boxes and no words. It prints how many elements the layout model found: {{out:convert-one-report-page:elements}}. It prints how many of them carry a page and a box: {{out:convert-one-report-page:elements with a page and a box}}. Then it prints how many elements each label has."
+
+[examples.layout-unit-tests]
+say = "This example runs four unit tests on a seeded sample of {{out:layout-unit-tests:documents in the sample}} born-digital dev invoices: presence, reading order, absence and table rows. It runs them on Docling's Markdown and on pypdf's text. The absence test is read one planted marker kind at a time, so each kind's count appears on its own line. Last, it prints the documents that only one extractor passes on each of the three document tests."
+
+[examples.table-structure-invoices]
+say = "This example scores the line-item cells of the same eight sampled invoices twice. One method is TableFormer's cells from Docling, and the other is pdfplumber's text strategy. It prints how many invoices Docling found no table on, the cells each method outputs and how many of them match the truth, and each method's cell F1. Last, it prints the paired difference between the two methods, its interval, and whether the interval excludes zero. Its figure draws invoice inv-dev-0059 with paths only: solid boxes for section headers, dashed boxes for text blocks, and a dotted region over the line items, where the layout model drew no table box."
+
+[terms]
+"TableFormer" = "Table Former"
+"TEDS" = "T E D S"
+"DocLayNet" = "Doc Lay Net"
+"pdfplumber" = "P D F plumber"
+"fc0f2d45e2218ea24bce5045f58a389aed16dc23" = "f c zero f two d four five, e two two one eight e a two, four b c e five zero four five, f five eight a three eight nine a, e d one six d c two three"
+"DoclingDocument" = "Docling Document"
+"docling-parse" = "docling parse"
+"CDLA-Permissive-2.0" = "C D L A Permissive two point oh"
+"cdla-permissive-2.0" = "C D L A permissive two point oh"
+"apache-2.0" = "apache two point oh"
+"F1" = "F one"
+"F1s" = "F one s"
+
+[words]

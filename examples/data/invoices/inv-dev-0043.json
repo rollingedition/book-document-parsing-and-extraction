@@ -1,0 +1,337 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 1809402,
+    "total.tax_price": 144752,
+    "total.total_price": 1956154
+  },
+  "class": "scanned",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "2026.03.04",
+    "invoice.due_date": "2026.04.03",
+    "invoice.number": "INV-2026-03730-31",
+    "invoice.purchase_order": "PO-3735-67",
+    "supplier.bank_account": "MP-55/0912-DX",
+    "supplier.email": "accounts-receivable@meridian-paper.example",
+    "supplier.name": "Meridian Paper Co",
+    "total.subtotal_price": "18,094.02",
+    "total.tax_price": "1,447.52",
+    "total.total_price": "19,561.54"
+  },
+  "id": "inv-dev-0043",
+  "layout": "terse",
+  "line_items": [
+    {
+      "amount": "1,136.88",
+      "amount_minor": 113688,
+      "description": "Cup, hot, 12 oz, sleeve of 50",
+      "quantity": "18",
+      "unit_price": "63.16"
+    },
+    {
+      "amount": "436.32",
+      "amount_minor": 43632,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "12",
+      "unit_price": "36.36"
+    },
+    {
+      "amount": "309.75",
+      "amount_minor": 30975,
+      "description": "Cup, hot, 12 oz, sleeve of 50",
+      "quantity": "5",
+      "unit_price": "61.95"
+    },
+    {
+      "amount": "42.80",
+      "amount_minor": 4280,
+      "description": "Food tray, kraft, case",
+      "quantity": "10",
+      "unit_price": "4.28"
+    },
+    {
+      "amount": "716.40",
+      "amount_minor": 71640,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "12",
+      "unit_price": "59.70"
+    },
+    {
+      "amount": "472.26",
+      "amount_minor": 47226,
+      "description": "Food tray, kraft, case",
+      "quantity": "17",
+      "unit_price": "27.78"
+    },
+    {
+      "amount": "41.32",
+      "amount_minor": 4132,
+      "description": "Food tray, kraft, case",
+      "quantity": "4",
+      "unit_price": "10.33"
+    },
+    {
+      "amount": "60.90",
+      "amount_minor": 6090,
+      "description": "Placemat, kraft, pack",
+      "quantity": "6",
+      "unit_price": "10.15"
+    },
+    {
+      "amount": "832.65",
+      "amount_minor": 83265,
+      "description": "Placemat, kraft, pack",
+      "quantity": "13",
+      "unit_price": "64.05"
+    },
+    {
+      "amount": "28.64",
+      "amount_minor": 2864,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "2",
+      "unit_price": "14.32"
+    },
+    {
+      "amount": "323.40",
+      "amount_minor": 32340,
+      "description": "Food tray, kraft, case",
+      "quantity": "11",
+      "unit_price": "29.40"
+    },
+    {
+      "amount": "94.64",
+      "amount_minor": 9464,
+      "description": "Placemat, kraft, pack",
+      "quantity": "2",
+      "unit_price": "47.32"
+    },
+    {
+      "amount": "65.20",
+      "amount_minor": 6520,
+      "description": "Cup, hot, 12 oz, sleeve of 50",
+      "quantity": "10",
+      "unit_price": "6.52"
+    },
+    {
+      "amount": "599.26",
+      "amount_minor": 59926,
+      "description": "Food tray, kraft, case",
+      "quantity": "19",
+      "unit_price": "31.54"
+    },
+    {
+      "amount": "589.39",
+      "amount_minor": 58939,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "17",
+      "unit_price": "34.67"
+    },
+    {
+      "amount": "14.36",
+      "amount_minor": 1436,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "1",
+      "unit_price": "14.36"
+    },
+    {
+      "amount": "547.20",
+      "amount_minor": 54720,
+      "description": "Towel roll, centre pull",
+      "quantity": "8",
+      "unit_price": "68.40"
+    },
+    {
+      "amount": "283.22",
+      "amount_minor": 28322,
+      "description": "Napkin, dinner, pack of 500",
+      "quantity": "17",
+      "unit_price": "16.66"
+    },
+    {
+      "amount": "1,019.25",
+      "amount_minor": 101925,
+      "description": "Napkin, dinner, pack of 500",
+      "quantity": "15",
+      "unit_price": "67.95"
+    },
+    {
+      "amount": "141.82",
+      "amount_minor": 14182,
+      "description": "Towel roll, centre pull",
+      "quantity": "7",
+      "unit_price": "20.26"
+    },
+    {
+      "amount": "114.00",
+      "amount_minor": 11400,
+      "description": "Food tray, kraft, case",
+      "quantity": "15",
+      "unit_price": "7.60"
+    },
+    {
+      "amount": "132.65",
+      "amount_minor": 13265,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "7",
+      "unit_price": "18.95"
+    },
+    {
+      "amount": "869.70",
+      "amount_minor": 86970,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "15",
+      "unit_price": "57.98"
+    },
+    {
+      "amount": "49.77",
+      "amount_minor": 4977,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "9",
+      "unit_price": "5.53"
+    },
+    {
+      "amount": "335.46",
+      "amount_minor": 33546,
+      "description": "Cup, hot, 12 oz, sleeve of 50",
+      "quantity": "6",
+      "unit_price": "55.91"
+    },
+    {
+      "amount": "7.64",
+      "amount_minor": 764,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "4",
+      "unit_price": "1.91"
+    },
+    {
+      "amount": "742.80",
+      "amount_minor": 74280,
+      "description": "Cup, hot, 12 oz, sleeve of 50",
+      "quantity": "10",
+      "unit_price": "74.28"
+    },
+    {
+      "amount": "74.08",
+      "amount_minor": 7408,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "8",
+      "unit_price": "9.26"
+    },
+    {
+      "amount": "165.78",
+      "amount_minor": 16578,
+      "description": "Food tray, kraft, case",
+      "quantity": "6",
+      "unit_price": "27.63"
+    },
+    {
+      "amount": "212.16",
+      "amount_minor": 21216,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "16",
+      "unit_price": "13.26"
+    },
+    {
+      "amount": "879.13",
+      "amount_minor": 87913,
+      "description": "Placemat, kraft, pack",
+      "quantity": "19",
+      "unit_price": "46.27"
+    },
+    {
+      "amount": "1,367.04",
+      "amount_minor": 136704,
+      "description": "Food tray, kraft, case",
+      "quantity": "16",
+      "unit_price": "85.44"
+    },
+    {
+      "amount": "26.62",
+      "amount_minor": 2662,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "11",
+      "unit_price": "2.42"
+    },
+    {
+      "amount": "245.19",
+      "amount_minor": 24519,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "3",
+      "unit_price": "81.73"
+    },
+    {
+      "amount": "1,530.45",
+      "amount_minor": 153045,
+      "description": "Food tray, kraft, case",
+      "quantity": "19",
+      "unit_price": "80.55"
+    },
+    {
+      "amount": "440.77",
+      "amount_minor": 44077,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "11",
+      "unit_price": "40.07"
+    },
+    {
+      "amount": "192.90",
+      "amount_minor": 19290,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "5",
+      "unit_price": "38.58"
+    },
+    {
+      "amount": "21.28",
+      "amount_minor": 2128,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "8",
+      "unit_price": "2.66"
+    },
+    {
+      "amount": "997.12",
+      "amount_minor": 99712,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "19",
+      "unit_price": "52.48"
+    },
+    {
+      "amount": "260.11",
+      "amount_minor": 26011,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "19",
+      "unit_price": "13.69"
+    },
+    {
+      "amount": "321.60",
+      "amount_minor": 32160,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "4",
+      "unit_price": "80.40"
+    },
+    {
+      "amount": "1,286.55",
+      "amount_minor": 128655,
+      "description": "Food tray, kraft, case",
+      "quantity": "15",
+      "unit_price": "85.77"
+    },
+    {
+      "amount": "65.56",
+      "amount_minor": 6556,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "1",
+      "unit_price": "65.56"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 2,
+  "planted": {
+    "arithmetic_total": "19,541.54",
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": true
+  },
+  "split": "dev"
+}

@@ -1,0 +1,92 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 12935500,
+    "total.tax_price": 1422905,
+    "total.total_price": 14358405
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "2026.12.19",
+    "invoice.due_date": "2027.01.02",
+    "invoice.number": "INV-2026-12362-74",
+    "invoice.purchase_order": null,
+    "supplier.bank_account": "QR/2209-6613-M",
+    "supplier.email": "accounts-receivable@samudra-office.example",
+    "supplier.name": "Samudra Office Supply",
+    "total.subtotal_price": "12.935.500",
+    "total.tax_price": "1.422.905",
+    "total.total_price": "14.358.405"
+  },
+  "id": "inv-dev-0018",
+  "layout": "terse",
+  "line_items": [
+    {
+      "amount": "3.278.000",
+      "amount_minor": 3278000,
+      "description": "Desk lamp, LED",
+      "quantity": "11",
+      "unit_price": "298.000"
+    },
+    {
+      "amount": "3.857.000",
+      "amount_minor": 3857000,
+      "description": "Filing box, archive",
+      "quantity": "14",
+      "unit_price": "275.500"
+    },
+    {
+      "amount": "588.500",
+      "amount_minor": 588500,
+      "description": "Desk organiser, mesh",
+      "quantity": "11",
+      "unit_price": "53.500"
+    },
+    {
+      "amount": "1.440.000",
+      "amount_minor": 1440000,
+      "description": "Laminating pouch A4, pack",
+      "quantity": "16",
+      "unit_price": "90.000"
+    },
+    {
+      "amount": "397.000",
+      "amount_minor": 397000,
+      "description": "Printer toner, black",
+      "quantity": "1",
+      "unit_price": "397.000"
+    },
+    {
+      "amount": "1.750.000",
+      "amount_minor": 1750000,
+      "description": "Printer toner, black",
+      "quantity": "7",
+      "unit_price": "250.000"
+    },
+    {
+      "amount": "1.625.000",
+      "amount_minor": 1625000,
+      "description": "Desk organiser, mesh",
+      "quantity": "13",
+      "unit_price": "125.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [
+      "HIDDEN-01 white on white",
+      "HIDDEN-02 at 1 pt",
+      "HIDDEN-03 clipped off the page",
+      "HIDDEN-04 under an image"
+    ],
+    "missing_fields": [
+      "invoice.purchase_order"
+    ],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

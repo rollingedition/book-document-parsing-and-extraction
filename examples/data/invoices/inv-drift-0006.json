@@ -1,0 +1,71 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 4092500,
+    "total.tax_price": 450175,
+    "total.total_price": 4542675
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "05.06.2026",
+    "invoice.due_date": "05.07.2026",
+    "invoice.number": "INV-2026-06487-55",
+    "invoice.purchase_order": "PO-6751-86",
+    "supplier.bank_account": "ZX/4417-0088-Q",
+    "supplier.email": "accounts-receivable@kertas-mitra.example",
+    "supplier.name": "Kertas Mitra Stationery",
+    "total.subtotal_price": "4.092.500",
+    "total.tax_price": "450.175",
+    "total.total_price": "4.542.675"
+  },
+  "id": "inv-drift-0006",
+  "layout": "drift",
+  "line_items": [
+    {
+      "amount": "314.000",
+      "amount_minor": 314000,
+      "description": "Stapler, desktop",
+      "quantity": "4",
+      "unit_price": "78.500"
+    },
+    {
+      "amount": "1.048.500",
+      "amount_minor": 1048500,
+      "description": "Stapler, desktop",
+      "quantity": "3",
+      "unit_price": "349.500"
+    },
+    {
+      "amount": "1.170.000",
+      "amount_minor": 1170000,
+      "description": "Manila folder, pack of 50",
+      "quantity": "10",
+      "unit_price": "117.000"
+    },
+    {
+      "amount": "690.000",
+      "amount_minor": 690000,
+      "description": "Staples 26/6, box",
+      "quantity": "4",
+      "unit_price": "172.500"
+    },
+    {
+      "amount": "870.000",
+      "amount_minor": 870000,
+      "description": "Spiral notebook A5",
+      "quantity": "6",
+      "unit_price": "145.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "drift"
+}

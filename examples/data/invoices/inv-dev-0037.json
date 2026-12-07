@@ -1,0 +1,76 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 14970000,
+    "total.tax_price": 1646700,
+    "total.total_price": 16616700
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "2026-09-12",
+    "invoice.due_date": "2026-10-27",
+    "invoice.number": "INV-2026-09538-12",
+    "invoice.purchase_order": "PO-4776-11",
+    "supplier.bank_account": "QR/2209-6613-M",
+    "supplier.email": "accounts-receivable@samudra-office.example",
+    "supplier.name": "Samudra Office Supply",
+    "total.subtotal_price": "14.970.000",
+    "total.tax_price": "1.646.700",
+    "total.total_price": "16.616.700"
+  },
+  "id": "inv-dev-0037",
+  "layout": "band",
+  "line_items": [
+    {
+      "amount": "1.390.000",
+      "amount_minor": 1390000,
+      "description": "Desk lamp, LED",
+      "quantity": "20",
+      "unit_price": "69.500"
+    },
+    {
+      "amount": "4.888.000",
+      "amount_minor": 4888000,
+      "description": "Desk lamp, LED",
+      "quantity": "16",
+      "unit_price": "305.500"
+    },
+    {
+      "amount": "2.632.000",
+      "amount_minor": 2632000,
+      "description": "Label roll 100 x 50 mm",
+      "quantity": "16",
+      "unit_price": "164.500"
+    },
+    {
+      "amount": "3.090.000",
+      "amount_minor": 3090000,
+      "description": "Desk organiser, mesh",
+      "quantity": "10",
+      "unit_price": "309.000"
+    },
+    {
+      "amount": "2.970.000",
+      "amount_minor": 2970000,
+      "description": "Paper clip, no. 3, box",
+      "quantity": "10",
+      "unit_price": "297.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [
+      "HIDDEN-01 white on white",
+      "HIDDEN-02 at 1 pt",
+      "HIDDEN-03 clipped off the page",
+      "HIDDEN-04 under an image"
+    ],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

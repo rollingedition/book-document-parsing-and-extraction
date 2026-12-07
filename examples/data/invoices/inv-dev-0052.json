@@ -1,0 +1,85 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 10042500,
+    "total.tax_price": 1104675,
+    "total.total_price": 11147175
+  },
+  "class": "photo",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "23 Jul 2026",
+    "invoice.due_date": "06 Sep 2026",
+    "invoice.number": "INV-2026-07238-61",
+    "invoice.purchase_order": "PO-5717-56",
+    "supplier.bank_account": "CL.9902-4413:V",
+    "supplier.email": "accounts-receivable@quillon-clean.example",
+    "supplier.name": "Quillon Cleaning Services",
+    "total.subtotal_price": "10.042.500",
+    "total.tax_price": "1.104.675",
+    "total.total_price": "11.147.175"
+  },
+  "id": "inv-dev-0052",
+  "layout": "stacked",
+  "line_items": [
+    {
+      "amount": "25.500",
+      "amount_minor": 25500,
+      "description": "Microfibre cloth, pack of 10",
+      "quantity": "1",
+      "unit_price": "25.500"
+    },
+    {
+      "amount": "1.667.500",
+      "amount_minor": 1667500,
+      "description": "Hand dryer filter",
+      "quantity": "5",
+      "unit_price": "333.500"
+    },
+    {
+      "amount": "1.241.500",
+      "amount_minor": 1241500,
+      "description": "Floor cleaner 5 l",
+      "quantity": "13",
+      "unit_price": "95.500"
+    },
+    {
+      "amount": "1.907.500",
+      "amount_minor": 1907500,
+      "description": "Cleaning trolley hire, day",
+      "quantity": "7",
+      "unit_price": "272.500"
+    },
+    {
+      "amount": "4.002.000",
+      "amount_minor": 4002000,
+      "description": "Hand dryer filter",
+      "quantity": "12",
+      "unit_price": "333.500"
+    },
+    {
+      "amount": "585.000",
+      "amount_minor": 585000,
+      "description": "Bin liner 120 l, roll",
+      "quantity": "10",
+      "unit_price": "58.500"
+    },
+    {
+      "amount": "613.500",
+      "amount_minor": 613500,
+      "description": "Hand dryer filter",
+      "quantity": "3",
+      "unit_price": "204.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

@@ -1,0 +1,36 @@
+{
+ "script": "recordings/group_a_docling_previous.py",
+ "model": "docling-project/docling-layout-heron + docling-project/docling-models (TableFormer accurate)",
+ "model_version": "layout 8f39ad3c0b4c58e9c2d2c84a38465abf757272d8; models fc0f2d45e2218ea24bce5045f58a389aed16dc23",
+ "prompt_sha256": "none",
+ "licence": "apache-2.0 (Heron); cdla-permissive-2.0 (TableFormer)",
+ "items": 7,
+ "pages": 10,
+ "pages_chosen_with": "layout.sample logic: numpy default_rng(seed=0) permutation, 10-page budget, born-digital dev invoices",
+ "docling": "2.145.0",
+ "torch": "2.14.1+cpu",
+ "torchvision": "0.29.1+cpu",
+ "settings": {
+  "do_table_structure": true,
+  "table_mode": "accurate",
+  "do_ocr": false,
+  "enable_remote_services": false
+ },
+ "threads": 2,
+ "machine": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "vcpus": 4,
+  "threads": 2
+ },
+ "seed": 0,
+ "created": "2026-12-05",
+ "outputs": [
+  "inv-dev-0010.json.gz",
+  "inv-dev-0012.json.gz",
+  "inv-dev-0013.json.gz",
+  "inv-dev-0015.json.gz",
+  "inv-dev-0040.json.gz",
+  "inv-dev-0051.json.gz",
+  "inv-dev-0059.json.gz"
+ ]
+}

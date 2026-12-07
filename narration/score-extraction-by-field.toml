@@ -1,0 +1,33 @@
+# Chapter score-extraction-by-field's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so
+# writers working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[examples.normalize-amounts]
+say = "The code reads every amount string in the truth of the dev documents with the money validator, and prints how many it reads, how many it cannot read, and the two it cannot read by document ID. It then reads three pairs of amounts written in two styles, and prints the value each one reads to in its currency."
+
+[examples.match-line-items]
+say = "The code matches each valid receipt's reply items to the truth's items, one to one, and scores the match as an F one value. It prints the count of valid replies, and for each receipt whose F one is below one, its reply and truth line counts, its matched pairs and its F one."
+
+[examples.field-scores-with-intervals]
+say = "The code scores every field of the recorded replies against the truth and counts each field as right, wrong, missing or extra. It prints those four totals, and it splits the wrong fields between invalid replies and valid ones. It prints each extra subtotal beside the truth's total. Then it prints one line per field, the document accuracy and the all-fields-right rate, each with its 95 percent interval over documents, the same for the receipts alone, and the document accuracy of chapter one's 30 documents with its interval."
+
+[examples.attribute-errors]
+say = "The code sorts each receipt by whether its reply is valid on the OCR text and on the true words, and prints the four groups, with the paired difference in valid replies and its 95 percent interval. Then, for the receipts valid on both, it counts each wrong field as a reading error or a model error, and prints the paired difference in field accuracy with its own 95 percent interval."
+
+[terms]
+"F1" = "F one"
+"SciPy" = "Sigh Pie"
+"linear_sum_assignment" = "linear sum assignment"
+"16OZ" = "sixteen ounce"
+"2.5th" = "two point five"
+"97.5th" = "ninety seven point five"
+"4b" = "four B"
+
+[words]
+"LEMONADE" = "lemonade"
+
+[[tables]]
+section = "intervals-over-documents"
+starts = "| Measure | Score | 95% interval, low |"
+say = "The table has one row for each score the example prints: document accuracy, the all-fields-right rate, the receipts' document accuracy, and chapter one's 30 documents. Each score sits beside the low and high ends of its 95 percent interval over documents. Read each row as one score and its range."

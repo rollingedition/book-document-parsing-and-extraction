@@ -1,0 +1,71 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 156568,
+    "total.tax_price": 12525,
+    "total.total_price": 172093
+  },
+  "class": "scanned",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "02 December 2026",
+    "invoice.due_date": "01 January 2027",
+    "invoice.number": "INV-2026-12908-67",
+    "invoice.purchase_order": "PO-9687-87",
+    "supplier.bank_account": "LB_0717-3345/RT",
+    "supplier.email": "accounts-receivable@tanjung-lab.example",
+    "supplier.name": "Tanjung Lab Equipment",
+    "total.subtotal_price": "1,565.68",
+    "total.tax_price": "125.25",
+    "total.total_price": "1,720.93"
+  },
+  "id": "inv-held-0028",
+  "layout": "ruled",
+  "line_items": [
+    {
+      "amount": "343.60",
+      "amount_minor": 34360,
+      "description": "Lab coat, cotton",
+      "quantity": "10",
+      "unit_price": "34.36"
+    },
+    {
+      "amount": "285.00",
+      "amount_minor": 28500,
+      "description": "Weighing boat, pack",
+      "quantity": "4",
+      "unit_price": "71.25"
+    },
+    {
+      "amount": "46.20",
+      "amount_minor": 4620,
+      "description": "Safety goggles, anti-fog",
+      "quantity": "4",
+      "unit_price": "11.55"
+    },
+    {
+      "amount": "220.80",
+      "amount_minor": 22080,
+      "description": "Weighing boat, pack",
+      "quantity": "16",
+      "unit_price": "13.80"
+    },
+    {
+      "amount": "670.08",
+      "amount_minor": 67008,
+      "description": "Beaker 250 ml, glass",
+      "quantity": "8",
+      "unit_price": "83.76"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": "1,690.93",
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": true
+  },
+  "split": "held"
+}

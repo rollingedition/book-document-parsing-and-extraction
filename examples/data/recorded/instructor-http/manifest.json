@@ -1,0 +1,43 @@
+{
+ "script": "recordings/kind_instructor_http.py",
+ "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF Qwen3-4B-Instruct-2507-Q4_K_M.gguf (head a06e946b) via llama_cpp.server (fastapi), Instructor TOOLS mode",
+ "model_version": "a06e946b",
+ "prompt_sha256": "receipt:afcff145ce03ea34dd59b60d0f2facb32dd8a3b2bc93d9d2badb229e13574b14",
+ "runtime": "llama-cpp-python 0.3.38",
+ "quantisation": "Q4_K_M",
+ "decoding": "llama.cpp server, TOOLS mode, temperature 0, seed 42",
+ "schema_sha256": {
+  "receipt": "940eeedc80acb644d9d2f297ab580f23aa4f3369552cda99ec5a0df56c48519f"
+ },
+ "sampling": {
+  "temperature": 0,
+  "seed": 42,
+  "n_threads": 4,
+  "n_ctx": 4096,
+  "n_batch": 512
+ },
+ "max_retries": 2,
+ "max_tokens": 1024,
+ "forced_max_tokens": 24,
+ "logprobs": false,
+ "normalisation": "id and tool_call_id to sequence numbers, created to 0, system_fingerprint dropped, headers reduced to none (content-length, encoding and transfer headers left out)",
+ "server_packages": {
+  "instructor": "1.18.0",
+  "openai": "3.61.0",
+  "httpx": "0.29.0",
+  "fastapi": "0.141.1",
+  "starlette": "1.10.0",
+  "uvicorn": "0.55.0",
+  "opentelemetry-api": "1.36.0",
+  "llama-cpp-python": "0.3.38"
+ },
+ "machine": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "vcpus": 4,
+  "threads": 4
+ },
+ "created": "2026-12-06",
+ "outputs": [
+  "replies.jsonl"
+ ]
+}

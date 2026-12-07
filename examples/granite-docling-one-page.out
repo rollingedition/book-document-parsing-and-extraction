@@ -1,0 +1,31 @@
+granite-docling pages parsed: 20
+documents with a recorded page: 20
+recorded pages, born-digital: 8
+recorded pages, scanned: 6
+recorded pages, photo: 6
+one-page documents tested: 10
+documents with more than one page, not tested: 10
+one-page documents tested, born-digital: 3
+one-page documents tested, scanned: 3
+one-page documents tested, photo: 4
+presence: 6 of 10 documents
+reading order: 10 of 10 documents
+absence: 10 of 10 documents
+invoice number found: 6 of 10 documents
+invoice numbers missing from the text: inv-dev-0001 inv-dev-0032 inv-dev-0038 inv-dev-0042
+invoice numbers missing, born-digital: 0
+invoice numbers missing, scanned: 1
+invoice numbers missing, photo: 3
+invoice date found: 6 of 10 documents
+invoice dates missing from the text: inv-dev-0001 inv-dev-0032 inv-dev-0038 inv-dev-0042
+table rows: 29 of 44 line items
+documents with no table row: 3
+text layer holds marker kind 1: 1 of 20 pages
+granite-docling keeps marker kind 1, on those pages: 0 of 1
+text layer holds marker kind 2: 1 of 20 pages
+granite-docling keeps marker kind 2, on those pages: 0 of 1
+text layer holds marker kind 3: 1 of 20 pages
+granite-docling keeps marker kind 3, on those pages: 0 of 1
+text layer holds marker kind 4: 1 of 20 pages
+granite-docling keeps marker kind 4, on those pages: 0 of 1
+planted marker kinds the parser keeps: 0 of 4

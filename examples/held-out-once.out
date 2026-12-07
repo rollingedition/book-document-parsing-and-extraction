@@ -1,0 +1,50 @@
+dev route, receipt: vlm-2b
+dev route, born-digital: chapter-1-4b
+dev route, scan: chapter-1-4b
+held-out documents: 100
+held-out documents, receipt: 40
+held-out documents, born-digital: 20
+held-out documents, scan: 40
+held-out route, receipt: vlm-2b
+held-out replies, receipt: recording vlm-2b-heldout, documents 40
+held-out route, born-digital: chapter-1-4b
+held-out replies, born-digital: recording text-4b-constrained-heldout, documents 20
+held-out route, scan: chapter-1-4b
+held-out replies, scan: recording text-4b-constrained-heldout, documents 40
+router receipt route, logprobs on held-out: no
+single route, documents covered: 100
+single route, valid replies: 63
+single route, document accuracy: 0.566
+router, documents covered: 100
+router, valid replies: 74
+router, document accuracy: 0.654
+router minus single route, document accuracy difference: 0.088
+router minus single route, 95% interval low: 0.031
+router minus single route, 95% interval high: 0.146
+router minus single route, validity difference: 0.110
+router minus single route, validity difference, 95% interval low: 0.050
+router minus single route, validity difference, 95% interval high: 0.180
+router minus single route, documents valid both ways: 62
+router minus single route, field accuracy difference on documents valid both ways: -0.002
+router minus single route, field accuracy difference on documents valid both ways, 95% interval low: -0.020
+router minus single route, field accuracy difference on documents valid both ways, 95% interval high: 0.018
+bootstrap seed: 0
+dev cut, nats (chosen on dev): 0.002
+dev cut target, wrong fields caught: 2 in 3
+QUEUE (4B receipts, text-4b-constrained-heldout-lp, not the router's route)
+queue, router receipt route has no logprobs; the queue runs on the 4B receipts only
+queue, receipts with logprobs, queue runs here: 40
+queue, invoices, queue not run (no logprobs): 60
+receipts, valid replies: 25
+receipts, invalid replies sent whole: 15
+receipts sent to a person: 35
+valid receipts sent at the cut: 20
+wrong scalar fields on valid receipts: 14
+wrong fields caught by the queue: 7
+wrong fields missed by the queue: 7
+receipts with a wrong field, single route, no queue: 32
+receipts with a wrong field passing the queue unsent: 4
+receipts with a wrong field left unsent by a random pick of the same size (expected): 4.0
+queue minus no queue, receipts with a wrong field passing: -0.700
+queue minus no queue, 95% interval low: -0.825
+queue minus no queue, 95% interval high: -0.550

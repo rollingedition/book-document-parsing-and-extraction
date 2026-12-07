@@ -1,0 +1,257 @@
+{
+  "gt_parse": {
+    "menu": {
+      "cnt": "1",
+      "nm": "Tahu Ikan Oma Giok",
+      "price": "20,000"
+    },
+    "total": {
+      "cashprice": "20,000",
+      "changeprice": "0",
+      "total_price": "20,000"
+    }
+  },
+  "id": "rcp-dev-0009",
+  "image": {
+    "file": "rcp-dev-0009.jpg",
+    "size": [
+      640,
+      960
+    ],
+    "source_size": [
+      1152,
+      1728
+    ]
+  },
+  "source": {
+    "dataset": "naver-clova-ix/cord-v2",
+    "revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+    "row": 9,
+    "split": "validation"
+  },
+  "split": "dev",
+  "valid_line": [
+    {
+      "category": "menu.cnt",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 242,
+            "x2": 262,
+            "x3": 262,
+            "x4": 242,
+            "y1": 938,
+            "y2": 938,
+            "y3": 972,
+            "y4": 972
+          },
+          "row_id": 2117795,
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 308,
+            "x2": 382,
+            "x3": 382,
+            "x4": 308,
+            "y1": 936,
+            "y2": 936,
+            "y3": 970,
+            "y4": 970
+          },
+          "row_id": 2117795,
+          "text": "Tahu"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 392,
+            "x2": 464,
+            "x3": 464,
+            "x4": 392,
+            "y1": 934,
+            "y2": 934,
+            "y3": 970,
+            "y4": 970
+          },
+          "row_id": 2117795,
+          "text": "Ikan"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 474,
+            "x2": 528,
+            "x3": 528,
+            "x4": 474,
+            "y1": 934,
+            "y2": 934,
+            "y3": 966,
+            "y4": 966
+          },
+          "row_id": 2117795,
+          "text": "Oma"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 538,
+            "x2": 609,
+            "x3": 611,
+            "x4": 540,
+            "y1": 932,
+            "y2": 929,
+            "y3": 964,
+            "y4": 967
+          },
+          "row_id": 2117795,
+          "text": "Giok"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 800,
+            "x2": 904,
+            "x3": 904,
+            "x4": 800,
+            "y1": 924,
+            "y2": 924,
+            "y3": 960,
+            "y4": 960
+          },
+          "row_id": 2117795,
+          "text": "20,000"
+        }
+      ]
+    },
+    {
+      "category": "total.total_price",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 574,
+            "x2": 662,
+            "x3": 662,
+            "x4": 574,
+            "y1": 1038,
+            "y2": 1038,
+            "y3": 1076,
+            "y4": 1076
+          },
+          "row_id": 2117796,
+          "text": "TOTAL"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 800,
+            "x2": 916,
+            "x3": 916,
+            "x4": 800,
+            "y1": 1004,
+            "y2": 1004,
+            "y3": 1076,
+            "y4": 1076
+          },
+          "row_id": 2117796,
+          "text": "20,000"
+        }
+      ]
+    },
+    {
+      "category": "total.cashprice",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 230,
+            "x2": 306,
+            "x3": 306,
+            "x4": 230,
+            "y1": 1136,
+            "y2": 1136,
+            "y3": 1174,
+            "y4": 1174
+          },
+          "row_id": 2117797,
+          "text": "CASH"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 809,
+            "x2": 917,
+            "x3": 918,
+            "x4": 810,
+            "y1": 1123,
+            "y2": 1119,
+            "y3": 1158,
+            "y4": 1162
+          },
+          "row_id": 2117797,
+          "text": "20,000"
+        }
+      ]
+    },
+    {
+      "category": "total.changeprice",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 228,
+            "x2": 356,
+            "x3": 356,
+            "x4": 228,
+            "y1": 1178,
+            "y2": 1178,
+            "y3": 1218,
+            "y4": 1218
+          },
+          "row_id": 2117798,
+          "text": "CHANGED"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 896,
+            "x2": 920,
+            "x3": 920,
+            "x4": 896,
+            "y1": 1166,
+            "y2": 1166,
+            "y3": 1200,
+            "y4": 1200
+          },
+          "row_id": 2117798,
+          "text": "0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<doctag><section_header_level_1><loc_51><loc_52><loc_150><loc_68>Tanjung Lab Equipment INVOICE</section_header_level_1>
+<text><loc_52><loc_78><loc_207><loc_84>Email: accounts-receivable@tanjung-lab.example</text>
+<text><loc_52><loc_84><loc_131><loc_90>Bank: LB_0717-3345/RT</text>
+<text><loc_52><loc_92><loc_233><loc_98>Bill to: Lentera Kesehatan Komunitas, attn. Finance officer</text>
+<otsl><loc_52><loc_132><loc_435><loc_190><fcel>Description<fcel>Qty<fcel>Unit price<fcel>Amount<nl><fcel>Lab coat, cotton<fcel>15<fcel>7.94<fcel>119.10<nl><fcel>Lab coat, cotton<fcel>19<fcel>85.02<fcel>1,615.38<nl><fcel>Microcentrifuge tube 1.5 ml, bag<fcel>16<fcel>68.12<fcel>1,089.92<nl><ecel><fcel>Subtotal<ecel><fcel>2,824.40<nl><ecel><fcel>Tax<ecel><fcel>225.95<nl><ecel><fcel>Total due<ecel><fcel>3,050.35<nl></otsl>
+<page_footer><loc_242><loc_453><loc_277><loc_459>Page 1 of 1</page_footer>
+</doctag>

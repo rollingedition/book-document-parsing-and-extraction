@@ -1,0 +1,257 @@
+{
+  "gt_parse": {
+    "menu": {
+      "cnt": "1",
+      "nm": "BANABERRY FRESH CREAM CAK",
+      "price": "230,000"
+    },
+    "total": {
+      "cashprice": "230,000",
+      "changeprice": "0",
+      "total_price": "230,000"
+    }
+  },
+  "id": "rcp-held-0011",
+  "image": {
+    "file": "rcp-held-0011.jpg",
+    "size": [
+      576,
+      864
+    ],
+    "source_size": [
+      576,
+      864
+    ]
+  },
+  "source": {
+    "dataset": "naver-clova-ix/cord-v2",
+    "revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+    "row": 11,
+    "split": "test"
+  },
+  "split": "held-out",
+  "valid_line": [
+    {
+      "category": "menu.cnt",
+      "group_id": 34,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 116,
+            "x2": 126,
+            "x3": 126,
+            "x4": 116,
+            "y1": 390,
+            "y2": 390,
+            "y3": 406,
+            "y4": 406
+          },
+          "row_id": 2105728,
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 34,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 127,
+            "x2": 205,
+            "x3": 206,
+            "x4": 128,
+            "y1": 385,
+            "y2": 381,
+            "y3": 402,
+            "y4": 406
+          },
+          "row_id": 2105728,
+          "text": "BANABERRY"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 208,
+            "x2": 254,
+            "x3": 254,
+            "x4": 208,
+            "y1": 380,
+            "y2": 380,
+            "y3": 400,
+            "y4": 400
+          },
+          "row_id": 2105728,
+          "text": "FRESH"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 254,
+            "x2": 300,
+            "x3": 300,
+            "x4": 254,
+            "y1": 378,
+            "y2": 378,
+            "y3": 398,
+            "y4": 398
+          },
+          "row_id": 2105728,
+          "text": "CREAM"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 302,
+            "x2": 332,
+            "x3": 332,
+            "x4": 302,
+            "y1": 376,
+            "y2": 376,
+            "y3": 396,
+            "y4": 396
+          },
+          "row_id": 2105728,
+          "text": "CAK"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 34,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 339,
+            "x2": 401,
+            "x3": 402,
+            "x4": 340,
+            "y1": 374,
+            "y2": 371,
+            "y3": 393,
+            "y4": 396
+          },
+          "row_id": 2105728,
+          "text": "230,000"
+        }
+      ]
+    },
+    {
+      "category": "total.total_price",
+      "group_id": 8,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 128,
+            "x2": 215,
+            "x3": 217,
+            "x4": 130,
+            "y1": 425,
+            "y2": 420,
+            "y3": 453,
+            "y4": 458
+          },
+          "row_id": 2105729,
+          "text": "TOTAL"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 286,
+            "x2": 405,
+            "x3": 407,
+            "x4": 288,
+            "y1": 417,
+            "y2": 410,
+            "y3": 443,
+            "y4": 450
+          },
+          "row_id": 2105729,
+          "text": "230,000"
+        }
+      ]
+    },
+    {
+      "category": "total.cashprice",
+      "group_id": 8,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 128,
+            "x2": 168,
+            "x3": 168,
+            "x4": 128,
+            "y1": 454,
+            "y2": 454,
+            "y3": 472,
+            "y4": 472
+          },
+          "row_id": 2105729,
+          "text": "CASH"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 343,
+            "x2": 407,
+            "x3": 409,
+            "x4": 344,
+            "y1": 441,
+            "y2": 437,
+            "y3": 457,
+            "y4": 461
+          },
+          "row_id": 2105729,
+          "text": "230,000"
+        }
+      ]
+    },
+    {
+      "category": "total.changeprice",
+      "group_id": 8,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 126,
+            "x2": 233,
+            "x3": 235,
+            "x4": 128,
+            "y1": 472,
+            "y2": 464,
+            "y3": 496,
+            "y4": 504
+          },
+          "row_id": 2105730,
+          "text": "CHANGE"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 390,
+            "x2": 412,
+            "x3": 412,
+            "x4": 390,
+            "y1": 458,
+            "y2": 458,
+            "y3": 486,
+            "y4": 486
+          },
+          "row_id": 2105730,
+          "text": "0"
+        }
+      ]
+    }
+  ]
+}

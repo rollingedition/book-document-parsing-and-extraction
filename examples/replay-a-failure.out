@@ -1,0 +1,9 @@
+document: inv-dev-0003
+truth line items: 42
+token limit: 1024
+finish_reason: length
+reply tokens: 1024
+reply ends with: '"description": "Sticker roll, weatherproof",\n      "quantity'
+valid: no
+fields right: 0 of 5
+input hash mismatches: 0

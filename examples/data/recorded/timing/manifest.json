@@ -1,0 +1,106 @@
+{
+ "script": "recordings/kind_timing.py",
+ "model": "unsloth/Qwen3-4B-Instruct-2507-GGUF Qwen3-4B-Instruct-2507-Q4_K_M.gguf (head a06e946b) | timing pass, one model at a time",
+ "model_version": "a06e946b",
+ "prompt_sha256": "receipt-free and invoice-free, as the routes use them",
+ "runtime": "llama-cpp-python 0.3.38",
+ "quantisation": "Q4_K_M (4B, VLM); Q8_0 (0.6B)",
+ "decoding": "temperature 0, seed 42, per route",
+ "sampling": {
+  "temperature": 0,
+  "seed": 42,
+  "n_threads": 4,
+  "n_ctx": 4096,
+  "n_batch": 512
+ },
+ "logprobs": false,
+ "order": [
+  "4b",
+  "06b",
+  "vlm"
+ ],
+ "after_load_flag": true,
+ "machine": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "vcpus": 4,
+  "threads": 4
+ },
+ "llama_build": {
+  "llama_cpp_python": "0.3.38",
+  "system_info": "CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 |"
+ },
+ "packages": {
+  "llama-cpp-python": "0.3.38",
+  "pypdf": "7.2.0",
+  "pypdfium2": "5.15.2",
+  "rapidocr": "3.10.0",
+  "onnxruntime": "1.32.0",
+  "instructor": "1.18.0",
+  "openai": "3.61.0",
+  "httpx": "0.29.0",
+  "pydantic": "2.14.4",
+  "numpy": "2.5.5",
+  "Pillow": "13.0.0"
+ },
+ "created": "2026-12-06",
+ "outputs": [
+  "replies.jsonl"
+ ],
+ "contention": {
+  "rows": [
+   "inv-dev-0029",
+   "inv-dev-0030",
+   "inv-dev-0031",
+   "inv-dev-0032",
+   "inv-dev-0033"
+  ],
+  "route": "4b-free",
+  "what": "two short example runs (about 06:34 to 06:41 UTC) overlapped these calls; inv-dev-0032 decoded at 4.1 tokens/s against the route's invoice median of 5.7",
+  "effect": "the 4b-free invoice median is 88.15 s with them and 87.87 s without, so they were kept"
+ },
+ "vlm_image_tokens": {
+  "source": "the timing run's own llama.cpp log: the sum of 'decoding image batch, n_tokens_batch' lines before each vlm-receipts call; prompt_tokens in replies.jsonl counts the text only",
+  "by_doc": {
+   "rcp-dev-0000": 600,
+   "rcp-dev-0001": 660,
+   "rcp-dev-0002": 299,
+   "rcp-dev-0003": 510,
+   "rcp-dev-0004": 486,
+   "rcp-dev-0005": 660,
+   "rcp-dev-0006": 600,
+   "rcp-dev-0007": 486,
+   "rcp-dev-0008": 486,
+   "rcp-dev-0009": 600,
+   "rcp-dev-0010": 600,
+   "rcp-dev-0011": 630,
+   "rcp-dev-0012": 660,
+   "rcp-dev-0013": 660,
+   "rcp-dev-0014": 420,
+   "rcp-dev-0015": 660,
+   "rcp-dev-0016": 510,
+   "rcp-dev-0017": 486,
+   "rcp-dev-0018": 486,
+   "rcp-dev-0019": 600,
+   "rcp-dev-0020": 510,
+   "rcp-dev-0021": 600,
+   "rcp-dev-0022": 486,
+   "rcp-dev-0023": 486,
+   "rcp-dev-0024": 510,
+   "rcp-dev-0025": 510,
+   "rcp-dev-0026": 660,
+   "rcp-dev-0027": 510,
+   "rcp-dev-0028": 600,
+   "rcp-dev-0029": 486,
+   "rcp-dev-0030": 510,
+   "rcp-dev-0031": 600,
+   "rcp-dev-0032": 660,
+   "rcp-dev-0035": 510,
+   "rcp-dev-0036": 600,
+   "rcp-dev-0037": 660,
+   "rcp-dev-0038": 510,
+   "rcp-dev-0039": 510,
+   "rcp-dev-0040": 660,
+   "rcp-dev-0043": 660
+  }
+ }
+}

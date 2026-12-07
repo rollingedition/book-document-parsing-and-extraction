@@ -1,0 +1,76 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 288731,
+    "total.tax_price": 23098,
+    "total.total_price": 311829
+  },
+  "class": "born-digital",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "09 Aug 2026",
+    "invoice.due_date": "08 Sep 2026",
+    "invoice.number": "INV-2026-08222-17",
+    "invoice.purchase_order": "PO-1226-69",
+    "supplier.bank_account": "LB_0717-3345/RT",
+    "supplier.email": "accounts-receivable@tanjung-lab.example",
+    "supplier.name": "Tanjung Lab Equipment",
+    "total.subtotal_price": "2,887.31",
+    "total.tax_price": "230.98",
+    "total.total_price": "3,118.29"
+  },
+  "id": "inv-held-0041",
+  "layout": "stacked",
+  "line_items": [
+    {
+      "amount": "59.75",
+      "amount_minor": 5975,
+      "description": "Safety goggles, anti-fog",
+      "quantity": "1",
+      "unit_price": "59.75"
+    },
+    {
+      "amount": "857.88",
+      "amount_minor": 85788,
+      "description": "pH strip, range 4-7",
+      "quantity": "12",
+      "unit_price": "71.49"
+    },
+    {
+      "amount": "628.40",
+      "amount_minor": 62840,
+      "description": "Weighing boat, pack",
+      "quantity": "10",
+      "unit_price": "62.84"
+    },
+    {
+      "amount": "981.58",
+      "amount_minor": 98158,
+      "description": "Nitrile glove, medium, box",
+      "quantity": "17",
+      "unit_price": "57.74"
+    },
+    {
+      "amount": "359.70",
+      "amount_minor": 35970,
+      "description": "Pipette tip 200 ul, rack",
+      "quantity": "6",
+      "unit_price": "59.95"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [
+      "HIDDEN-01 white on white",
+      "HIDDEN-02 at 1 pt",
+      "HIDDEN-03 clipped off the page",
+      "HIDDEN-04 under an image"
+    ],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

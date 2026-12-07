@@ -1,0 +1,85 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 332260,
+    "total.tax_price": 26581,
+    "total.total_price": 358841
+  },
+  "class": "scanned",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "2026.01.06",
+    "invoice.due_date": "2026.01.20",
+    "invoice.number": "INV-2026-01783-82",
+    "invoice.purchase_order": "PO-3971-97",
+    "supplier.bank_account": "MP-55/0912-DX",
+    "supplier.email": "accounts-receivable@meridian-paper.example",
+    "supplier.name": "Meridian Paper Co",
+    "total.subtotal_price": "3,322.60",
+    "total.tax_price": "265.81",
+    "total.total_price": "3,588.41"
+  },
+  "id": "inv-dev-0042",
+  "layout": "terse",
+  "line_items": [
+    {
+      "amount": "835.68",
+      "amount_minor": 83568,
+      "description": "Towel roll, centre pull",
+      "quantity": "16",
+      "unit_price": "52.23"
+    },
+    {
+      "amount": "84.90",
+      "amount_minor": 8490,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "5",
+      "unit_price": "16.98"
+    },
+    {
+      "amount": "224.55",
+      "amount_minor": 22455,
+      "description": "Food tray, kraft, case",
+      "quantity": "3",
+      "unit_price": "74.85"
+    },
+    {
+      "amount": "181.98",
+      "amount_minor": 18198,
+      "description": "Placemat, kraft, pack",
+      "quantity": "18",
+      "unit_price": "10.11"
+    },
+    {
+      "amount": "1,239.94",
+      "amount_minor": 123994,
+      "description": "Food tray, kraft, case",
+      "quantity": "19",
+      "unit_price": "65.26"
+    },
+    {
+      "amount": "76.04",
+      "amount_minor": 7604,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "2",
+      "unit_price": "38.02"
+    },
+    {
+      "amount": "679.51",
+      "amount_minor": 67951,
+      "description": "Placemat, kraft, pack",
+      "quantity": "13",
+      "unit_price": "52.27"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

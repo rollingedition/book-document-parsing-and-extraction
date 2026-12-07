@@ -1,0 +1,10 @@
+<doctag><section_header_level_1><loc_40><loc_28><loc_132><loc_45>Dermaga Print Works INVOICE</section_header_level_1>
+<text><loc_40><loc_55><loc_213><loc_70>Email: accounts-receivable@dermaga-print.example Bank: PN:7730/1184-K</text>
+<text><loc_40><loc_70><loc_232><loc_78>Bill to: Lentera Kesehatan Komunitas, attn. Finance officer</text>
+<otsl><loc_44><loc_111><loc_454><loc_171><fcel>Description<fcel>Qty<fcel>Unit price<fcel>Amount<nl><fcel>Poster A2, matte<fcel>18<fcel>137.500<fcel>2.475.000<nl><fcel>Sticker roll, weatherproof<fcel>8<fcel>22.000<fcel>176.000<nl><fcel>Letterhead, 100 sheets<fcel>7<fcel>77.000<fcel>539.000<nl><ecel><fcel>Subtotal<fcel>3.190.000<ecel><nl><ecel><fcel>Tax<fcel>350.900<ecel><nl><ecel><fcel>Total due<fcel>3.540.900<ecel><nl></otsl>
+<page_footer><loc_235><loc_464><loc_273><loc_471>Page 1 of 1</page_footer>
+<text><loc_349><loc_54><loc_456><loc_61>Invoice no. INV-2026-04659-16</text>
+<text><loc_370><loc_62><loc_428><loc_69>Date 2026.04.05</text>
+<text><loc_371><loc_70><loc_428><loc_77>Due 2026.05.05</text>
+<text><loc_358><loc_78><loc_432><loc_85>Your PO: PO-8784-66</text>
+</doctag>

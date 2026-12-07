@@ -1,0 +1,78 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 14012500,
+    "total.tax_price": 1541375,
+    "total.total_price": 15553875
+  },
+  "class": "photo",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "Sep 07, 2026",
+    "invoice.due_date": "Oct 07, 2026",
+    "invoice.number": "INV-2026-09694-85",
+    "invoice.purchase_order": "PO-7269-54",
+    "supplier.bank_account": "PN:7730/1184-K",
+    "supplier.email": "accounts-receivable@dermaga-print.example",
+    "supplier.name": "Dermaga Print Works",
+    "total.subtotal_price": "14.012.500",
+    "total.tax_price": "1.541.375",
+    "total.total_price": "15.553.875"
+  },
+  "id": "inv-held-0059",
+  "layout": "compact",
+  "line_items": [
+    {
+      "amount": "715.000",
+      "amount_minor": 715000,
+      "description": "Sticker roll, weatherproof",
+      "quantity": "2",
+      "unit_price": "357.500"
+    },
+    {
+      "amount": "429.000",
+      "amount_minor": 429000,
+      "description": "Banner vinyl 1 x 2 m",
+      "quantity": "3",
+      "unit_price": "143.000"
+    },
+    {
+      "amount": "2.142.000",
+      "amount_minor": 2142000,
+      "description": "Poster A2, matte",
+      "quantity": "14",
+      "unit_price": "153.000"
+    },
+    {
+      "amount": "1.722.000",
+      "amount_minor": 1722000,
+      "description": "Flyer A5, full colour, 500",
+      "quantity": "14",
+      "unit_price": "123.000"
+    },
+    {
+      "amount": "5.182.500",
+      "amount_minor": 5182500,
+      "description": "Poster A2, matte",
+      "quantity": "15",
+      "unit_price": "345.500"
+    },
+    {
+      "amount": "3.822.000",
+      "amount_minor": 3822000,
+      "description": "Poster A2, matte",
+      "quantity": "12",
+      "unit_price": "318.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

@@ -1,0 +1,92 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 12444000,
+    "total.tax_price": 1368840,
+    "total.total_price": 13812840
+  },
+  "class": "photo",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "2026.05.23",
+    "invoice.due_date": "2026.06.06",
+    "invoice.number": "INV-2026-05221-59",
+    "invoice.purchase_order": "PO-2202-17",
+    "supplier.bank_account": "CL.9902-4413:V",
+    "supplier.email": "accounts-receivable@quillon-clean.example",
+    "supplier.name": "Quillon Cleaning Services",
+    "total.subtotal_price": "12.444.000",
+    "total.tax_price": "1.368.840",
+    "total.total_price": "13.812.840"
+  },
+  "id": "inv-dev-0045",
+  "layout": "terse",
+  "line_items": [
+    {
+      "amount": "1.326.000",
+      "amount_minor": 1326000,
+      "description": "Hand dryer filter",
+      "quantity": "4",
+      "unit_price": "331.500"
+    },
+    {
+      "amount": "857.500",
+      "amount_minor": 857500,
+      "description": "Mop head, replacement",
+      "quantity": "7",
+      "unit_price": "122.500"
+    },
+    {
+      "amount": "1.740.000",
+      "amount_minor": 1740000,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "4",
+      "unit_price": "435.000"
+    },
+    {
+      "amount": "2.457.000",
+      "amount_minor": 2457000,
+      "description": "Floor cleaner 5 l",
+      "quantity": "9",
+      "unit_price": "273.000"
+    },
+    {
+      "amount": "243.000",
+      "amount_minor": 243000,
+      "description": "Floor cleaner 5 l",
+      "quantity": "6",
+      "unit_price": "40.500"
+    },
+    {
+      "amount": "138.000",
+      "amount_minor": 138000,
+      "description": "Floor cleaner 5 l",
+      "quantity": "3",
+      "unit_price": "46.000"
+    },
+    {
+      "amount": "3.392.000",
+      "amount_minor": 3392000,
+      "description": "Microfibre cloth, pack of 10",
+      "quantity": "8",
+      "unit_price": "424.000"
+    },
+    {
+      "amount": "2.290.500",
+      "amount_minor": 2290500,
+      "description": "Hand dryer filter",
+      "quantity": "9",
+      "unit_price": "254.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

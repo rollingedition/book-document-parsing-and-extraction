@@ -1,0 +1,16 @@
+text-4b-free replies recorded: 100
+text-4b-free replies read as JSON: 82
+text-4b-free, required fields the truth says absent: 1
+text-4b-free, required fields the reply fills anyway: 1
+text-4b-free, required fields filled, IDs: rcp-dev-0029.total
+text-4b-free, optional fields the truth says absent: 142
+text-4b-free, optional fields the reply fills anyway: 17
+text-4b-free, optional fields filled, IDs: rcp-dev-0001.subtotal, rcp-dev-0002.discount, rcp-dev-0003.discount, rcp-dev-0008.discount, rcp-dev-0011.cash_paid, rcp-dev-0011.discount, rcp-dev-0012.subtotal, rcp-dev-0014.cash_paid, rcp-dev-0018.subtotal, rcp-dev-0021.discount, rcp-dev-0022.service_charge, rcp-dev-0023.change, rcp-dev-0024.subtotal, rcp-dev-0028.subtotal, rcp-dev-0031.subtotal, rcp-dev-0036.discount, rcp-dev-0043.subtotal
+text-4b-constrained replies recorded: 100
+text-4b-constrained replies read as JSON: 82
+text-4b-constrained, required fields the truth says absent: 1
+text-4b-constrained, required fields the reply fills anyway: 1
+text-4b-constrained, required fields filled, IDs: rcp-dev-0029.total
+text-4b-constrained, optional fields the truth says absent: 142
+text-4b-constrained, optional fields the reply fills anyway: 24
+text-4b-constrained, optional fields filled, IDs: inv-dev-0046.due_date, rcp-dev-0000.subtotal, rcp-dev-0001.subtotal, rcp-dev-0002.discount, rcp-dev-0003.discount, rcp-dev-0008.discount, rcp-dev-0009.subtotal, rcp-dev-0010.subtotal, rcp-dev-0011.cash_paid, rcp-dev-0011.discount, rcp-dev-0012.cash_paid, rcp-dev-0012.subtotal, rcp-dev-0014.cash_paid, rcp-dev-0018.subtotal, rcp-dev-0020.discount, rcp-dev-0021.cash_paid, rcp-dev-0021.discount, rcp-dev-0024.subtotal, rcp-dev-0025.cash_paid, rcp-dev-0025.change, rcp-dev-0028.subtotal, rcp-dev-0031.subtotal, rcp-dev-0035.discount, rcp-dev-0036.discount

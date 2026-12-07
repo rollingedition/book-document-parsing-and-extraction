@@ -1,0 +1,71 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 7848500,
+    "total.tax_price": 863335,
+    "total.total_price": 8711835
+  },
+  "class": "scanned",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "05 August 2026",
+    "invoice.due_date": "04 September 2026",
+    "invoice.number": "INV-2026-08255-79",
+    "invoice.purchase_order": "PO-1287-26",
+    "supplier.bank_account": "QR/2209-6613-M",
+    "supplier.email": "accounts-receivable@samudra-office.example",
+    "supplier.name": "Samudra Office Supply",
+    "total.subtotal_price": "7.848.500",
+    "total.tax_price": "863.335",
+    "total.total_price": "8.711.835"
+  },
+  "id": "inv-dev-0034",
+  "layout": "ruled",
+  "line_items": [
+    {
+      "amount": "246.000",
+      "amount_minor": 246000,
+      "description": "Laminating pouch A4, pack",
+      "quantity": "2",
+      "unit_price": "123.000"
+    },
+    {
+      "amount": "2.130.000",
+      "amount_minor": 2130000,
+      "description": "Laminating pouch A4, pack",
+      "quantity": "20",
+      "unit_price": "106.500"
+    },
+    {
+      "amount": "1.952.000",
+      "amount_minor": 1952000,
+      "description": "Laminating pouch A4, pack",
+      "quantity": "16",
+      "unit_price": "122.000"
+    },
+    {
+      "amount": "378.000",
+      "amount_minor": 378000,
+      "description": "Desk lamp, LED",
+      "quantity": "1",
+      "unit_price": "378.000"
+    },
+    {
+      "amount": "3.142.500",
+      "amount_minor": 3142500,
+      "description": "Printer toner, black",
+      "quantity": "15",
+      "unit_price": "209.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

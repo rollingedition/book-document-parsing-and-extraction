@@ -1,0 +1,92 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 17357500,
+    "total.tax_price": 1909325,
+    "total.total_price": 19266825
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "23.04.2026",
+    "invoice.due_date": "07.06.2026",
+    "invoice.number": "INV-2026-04516-18",
+    "invoice.purchase_order": "PO-4810-82",
+    "supplier.bank_account": "ZX/4417-0088-Q",
+    "supplier.email": "accounts-receivable@kertas-mitra.example",
+    "supplier.name": "Kertas Mitra Stationery",
+    "total.subtotal_price": "17.357.500",
+    "total.tax_price": "1.909.325",
+    "total.total_price": "19.266.825"
+  },
+  "id": "inv-drift-0017",
+  "layout": "drift",
+  "line_items": [
+    {
+      "amount": "266.000",
+      "amount_minor": 266000,
+      "description": "Correction tape 5 mm",
+      "quantity": "14",
+      "unit_price": "19.000"
+    },
+    {
+      "amount": "912.000",
+      "amount_minor": 912000,
+      "description": "A4 copier paper 80 gsm, ream",
+      "quantity": "8",
+      "unit_price": "114.000"
+    },
+    {
+      "amount": "4.901.000",
+      "amount_minor": 4901000,
+      "description": "Correction tape 5 mm",
+      "quantity": "13",
+      "unit_price": "377.000"
+    },
+    {
+      "amount": "2.176.000",
+      "amount_minor": 2176000,
+      "description": "Correction tape 5 mm",
+      "quantity": "17",
+      "unit_price": "128.000"
+    },
+    {
+      "amount": "3.118.500",
+      "amount_minor": 3118500,
+      "description": "Staples 26/6, box",
+      "quantity": "9",
+      "unit_price": "346.500"
+    },
+    {
+      "amount": "302.500",
+      "amount_minor": 302500,
+      "description": "Correction tape 5 mm",
+      "quantity": "1",
+      "unit_price": "302.500"
+    },
+    {
+      "amount": "661.500",
+      "amount_minor": 661500,
+      "description": "Sticky note pad 76 mm",
+      "quantity": "9",
+      "unit_price": "73.500"
+    },
+    {
+      "amount": "5.020.000",
+      "amount_minor": 5020000,
+      "description": "Manila folder, pack of 50",
+      "quantity": "20",
+      "unit_price": "251.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "drift"
+}

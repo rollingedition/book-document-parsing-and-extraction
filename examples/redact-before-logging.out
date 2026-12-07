@@ -1,0 +1,5 @@
+record fields: 6
+masked by field name: 2
+emails masked in text: 1
+bank strings masked in text: 1
+redacted line: {"document": "inv-dev-0000", "event": "field-read", "message": "Read supplier details: [EMAIL] and bank [BANK]", "supplier.bank_account": "[MASKED]", "supplier.email": "[MASKED]", "supplier.name": "Tanjung Lab Equipment"}

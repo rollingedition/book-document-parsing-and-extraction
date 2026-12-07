@@ -1,0 +1,18 @@
+# The recordings' runtime (plan section 12): llama-cpp-python runs only here, never in the examples' runtime. Exact pins only.
+llama-cpp-python[server]==0.3.38
+fastapi==0.141.1
+starlette==1.10.0
+opentelemetry-api==1.36.0
+pydantic==2.14.4
+numpy==2.5.5
+pillow==13.0.0
+huggingface_hub==2.6.0
+datasets==5.2.0
+# Instructor HTTP exchanges (kind instructor-http, plan item 21): the client and the server's own dependencies.
+instructor==1.18.0
+openai==3.61.0
+httpx==0.29.0
+uvicorn==0.55.0
+sse-starlette==3.7.1
+starlette-context==0.3.6
+pydantic-settings==2.16.4

@@ -1,0 +1,6 @@
+<doctag><section_header_level_1><loc_48><loc_39><loc_150><loc_57>Tanjung Lab Equipment INVOICE</section_header_level_1>
+<text><loc_50><loc_66><loc_220><loc_82>Email: accounts-receivable@tanjung-lab.example Bank: LB_0717-3345/RT</text>
+<text><loc_50><loc_82><loc_231><loc_90>Bill to: Lentera Kesehatan Komunitas, attn. Finance officer</text>
+<otsl><loc_54><loc_121><loc_432><loc_198><fcel>Description<fcel>Qty<fcel>Unit price<fcel>Amount<nl><fcel>Safety goggles, anti-fog<fcel>18<fcel>64.29<fcel>1,157.22<nl><fcel>Pipette tip 200 ul, rack<fcel>20<fcel>58.96<fcel>1,179.20<nl><fcel>Nitrile glove, medium, box<fcel>3<fcel>33.53<fcel>100.59<nl><fcel>Weighing boat, pack<fcel>19<fcel>48.04<fcel>912.76<nl><fcel>Nitrile glove, medium, box<fcel>17<fcel>65.00<fcel>1,105.00<nl><fcel>Subtotal<ecel><fcel>4,454.77<ecel><nl><fcel>Tax<ecel><fcel>356.38<ecel><nl><fcel>Total due<ecel><fcel>4,811.15<ecel><nl></otsl>
+<page_footer><loc_231><loc_452><loc_265><loc_458>Page 1 of 1</page_footer>
+</doctag>

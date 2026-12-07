@@ -1,0 +1,71 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 10392500,
+    "total.tax_price": 1143175,
+    "total.total_price": 11535675
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "11.01.2026",
+    "invoice.due_date": "10.02.2026",
+    "invoice.number": "INV-2026-01398-19",
+    "invoice.purchase_order": "PO-5832-43",
+    "supplier.bank_account": "ZX/4417-0088-Q",
+    "supplier.email": "accounts-receivable@kertas-mitra.example",
+    "supplier.name": "Kertas Mitra Stationery",
+    "total.subtotal_price": "10.392.500",
+    "total.tax_price": "1.143.175",
+    "total.total_price": "11.535.675"
+  },
+  "id": "inv-drift-0009",
+  "layout": "drift",
+  "line_items": [
+    {
+      "amount": "5.291.000",
+      "amount_minor": 5291000,
+      "description": "Stapler, desktop",
+      "quantity": "13",
+      "unit_price": "407.000"
+    },
+    {
+      "amount": "748.000",
+      "amount_minor": 748000,
+      "description": "Sticky note pad 76 mm",
+      "quantity": "11",
+      "unit_price": "68.000"
+    },
+    {
+      "amount": "2.489.500",
+      "amount_minor": 2489500,
+      "description": "Stapler, desktop",
+      "quantity": "13",
+      "unit_price": "191.500"
+    },
+    {
+      "amount": "1.491.000",
+      "amount_minor": 1491000,
+      "description": "A4 copier paper 80 gsm, ream",
+      "quantity": "14",
+      "unit_price": "106.500"
+    },
+    {
+      "amount": "373.000",
+      "amount_minor": 373000,
+      "description": "Sticky note pad 76 mm",
+      "quantity": "1",
+      "unit_price": "373.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "drift"
+}

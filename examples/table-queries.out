@@ -1,0 +1,13 @@
+queries judged: 133
+table or chart queries: 75
+other queries: 58
+recall@5, page Markdown, table or chart queries: 0.578
+recall@5, page Markdown, other queries: 0.725
+recall@5, element, table or chart queries: 0.518
+recall@5, element, other queries: 0.672
+recall@5, section, table or chart queries: 0.588
+recall@5, section, other queries: 0.649
+recall@5, table, table or chart queries: 0.208
+recall@5, table, other queries: 0.063
+recall@5, hybrid, table or chart queries: 0.574
+recall@5, hybrid, other queries: 0.688

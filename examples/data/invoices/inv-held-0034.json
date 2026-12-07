@@ -1,0 +1,71 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 228679,
+    "total.tax_price": 43449,
+    "total.total_price": 272128
+  },
+  "class": "scanned",
+  "currency": "EUR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "EUR",
+    "invoice.date": "07 Jul 2026",
+    "invoice.due_date": "21 Jul 2026",
+    "invoice.number": "INV-2026-07863-39",
+    "invoice.purchase_order": "PO-9784-85",
+    "supplier.bank_account": "HT#6604/2871/ZE",
+    "supplier.email": "accounts-receivable@hollin-tech.example",
+    "supplier.name": "Hollin Technical Supplies",
+    "total.subtotal_price": "2.286,79",
+    "total.tax_price": "434,49",
+    "total.total_price": "2.721,28"
+  },
+  "id": "inv-held-0034",
+  "layout": "stacked",
+  "line_items": [
+    {
+      "amount": "170,40",
+      "amount_minor": 17040,
+      "description": "Fuse assortment, box",
+      "quantity": "12",
+      "unit_price": "14,20"
+    },
+    {
+      "amount": "506,38",
+      "amount_minor": 50638,
+      "description": "Fuse assortment, box",
+      "quantity": "14",
+      "unit_price": "36,17"
+    },
+    {
+      "amount": "780,48",
+      "amount_minor": 78048,
+      "description": "Power strip, 6-way",
+      "quantity": "12",
+      "unit_price": "65,04"
+    },
+    {
+      "amount": "125,20",
+      "amount_minor": 12520,
+      "description": "Battery pack AA, pack of 8",
+      "quantity": "4",
+      "unit_price": "31,30"
+    },
+    {
+      "amount": "704,33",
+      "amount_minor": 70433,
+      "description": "Battery pack AA, pack of 8",
+      "quantity": "19",
+      "unit_price": "37,07"
+    }
+  ],
+  "number_format": "1.234,56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

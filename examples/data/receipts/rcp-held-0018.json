@@ -1,0 +1,250 @@
+{
+  "gt_parse": {
+    "menu": {
+      "cnt": "1",
+      "nm": "Propolis Cair",
+      "price": "156000",
+      "unitprice": "156000"
+    },
+    "total": {
+      "cashprice": "156000",
+      "changeprice": "Rp. 0",
+      "total_price": "156000"
+    }
+  },
+  "id": "rcp-held-0018",
+  "image": {
+    "file": "rcp-held-0018.jpg",
+    "size": [
+      576,
+      864
+    ],
+    "source_size": [
+      576,
+      864
+    ]
+  },
+  "source": {
+    "dataset": "naver-clova-ix/cord-v2",
+    "revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+    "row": 18,
+    "split": "test"
+  },
+  "split": "held-out",
+  "valid_line": [
+    {
+      "category": "menu.nm",
+      "group_id": 85,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 20,
+            "x2": 154,
+            "x3": 154,
+            "x4": 20,
+            "y1": 322,
+            "y2": 322,
+            "y3": 346,
+            "y4": 346
+          },
+          "row_id": 2175852,
+          "text": "Propolis Cair"
+        }
+      ]
+    },
+    {
+      "category": "menu.cnt",
+      "group_id": 85,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 154,
+            "x2": 168,
+            "x3": 168,
+            "x4": 154,
+            "y1": 324,
+            "y2": 324,
+            "y3": 344,
+            "y4": 344
+          },
+          "row_id": 2175852,
+          "text": "1"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 85,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 252,
+            "x2": 330,
+            "x3": 330,
+            "x4": 252,
+            "y1": 332,
+            "y2": 332,
+            "y3": 356,
+            "y4": 356
+          },
+          "row_id": 2175853,
+          "text": "156000"
+        }
+      ]
+    },
+    {
+      "category": "menu.unitprice",
+      "group_id": 85,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 22,
+            "x2": 100,
+            "x3": 100,
+            "x4": 22,
+            "y1": 348,
+            "y2": 348,
+            "y3": 372,
+            "y4": 372
+          },
+          "row_id": 2175854,
+          "text": "156000"
+        }
+      ]
+    },
+    {
+      "category": "total.total_price",
+      "group_id": 80,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 20,
+            "x2": 66,
+            "x3": 66,
+            "x4": 20,
+            "y1": 412,
+            "y2": 412,
+            "y3": 436,
+            "y4": 436
+          },
+          "row_id": 2175856,
+          "text": "Sub"
+        },
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 68,
+            "x2": 118,
+            "x3": 118,
+            "x4": 68,
+            "y1": 412,
+            "y2": 412,
+            "y3": 436,
+            "y4": 436
+          },
+          "row_id": 2175856,
+          "text": "Tofal"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 254,
+            "x2": 330,
+            "x3": 330,
+            "x4": 254,
+            "y1": 424,
+            "y2": 424,
+            "y3": 448,
+            "y4": 448
+          },
+          "row_id": 2175857,
+          "text": "156000"
+        }
+      ]
+    },
+    {
+      "category": "total.cashprice",
+      "group_id": 80,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 20,
+            "x2": 80,
+            "x3": 80,
+            "x4": 20,
+            "y1": 492,
+            "y2": 492,
+            "y3": 514,
+            "y4": 514
+          },
+          "row_id": 2175860,
+          "text": "Tunai"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 254,
+            "x2": 330,
+            "x3": 330,
+            "x4": 254,
+            "y1": 502,
+            "y2": 502,
+            "y3": 526,
+            "y4": 526
+          },
+          "row_id": 2175861,
+          "text": "156000"
+        }
+      ]
+    },
+    {
+      "category": "total.changeprice",
+      "group_id": 80,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 18,
+            "x2": 130,
+            "x3": 130,
+            "x4": 18,
+            "y1": 558,
+            "y2": 558,
+            "y3": 582,
+            "y4": 582
+          },
+          "row_id": 2175862,
+          "text": "Kembalian"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 274,
+            "x2": 330,
+            "x3": 330,
+            "x4": 274,
+            "y1": 556,
+            "y2": 556,
+            "y3": 582,
+            "y4": 582
+          },
+          "row_id": 2175862,
+          "text": "Rp. 0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 320253,
+    "total.tax_price": 60848,
+    "total.total_price": 381101
+  },
+  "class": "scanned",
+  "currency": "EUR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "EUR",
+    "invoice.date": "24/06/2026",
+    "invoice.due_date": "24/07/2026",
+    "invoice.number": "INV-2026-06717-52",
+    "invoice.purchase_order": "PO-3340-48",
+    "supplier.bank_account": "HT#6604/2871/ZE",
+    "supplier.email": "accounts-receivable@hollin-tech.example",
+    "supplier.name": "Hollin Technical Supplies",
+    "total.subtotal_price": "3.202,53",
+    "total.tax_price": "608,48",
+    "total.total_price": "3.811,01"
+  },
+  "id": "inv-dev-0008",
+  "layout": "centred",
+  "line_items": [
+    {
+      "amount": "18,10",
+      "amount_minor": 1810,
+      "description": "Battery pack AA, pack of 8",
+      "quantity": "2",
+      "unit_price": "9,05"
+    },
+    {
+      "amount": "314,50",
+      "amount_minor": 31450,
+      "description": "Battery pack AA, pack of 8",
+      "quantity": "5",
+      "unit_price": "62,90"
+    },
+    {
+      "amount": "14,30",
+      "amount_minor": 1430,
+      "description": "Soldering wire 0.8 mm, roll",
+      "quantity": "2",
+      "unit_price": "7,15"
+    },
+    {
+      "amount": "848,35",
+      "amount_minor": 84835,
+      "description": "Fuse assortment, box",
+      "quantity": "19",
+      "unit_price": "44,65"
+    },
+    {
+      "amount": "705,40",
+      "amount_minor": 70540,
+      "description": "Power strip, 6-way",
+      "quantity": "10",
+      "unit_price": "70,54"
+    },
+    {
+      "amount": "609,12",
+      "amount_minor": 60912,
+      "description": "Fuse assortment, box",
+      "quantity": "18",
+      "unit_price": "33,84"
+    },
+    {
+      "amount": "692,76",
+      "amount_minor": 69276,
+      "description": "Heat shrink tubing, set",
+      "quantity": "12",
+      "unit_price": "57,73"
+    }
+  ],
+  "number_format": "1.234,56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

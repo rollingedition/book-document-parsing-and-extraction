@@ -1,0 +1,94 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 16814000,
+    "total.tax_price": 1849540,
+    "total.total_price": 18663540
+  },
+  "class": "scanned",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "20 July 2026",
+    "invoice.due_date": "03 August 2026",
+    "invoice.number": "INV-2026-07444-33",
+    "invoice.purchase_order": null,
+    "supplier.bank_account": "CL.9902-4413:V",
+    "supplier.email": "accounts-receivable@quillon-clean.example",
+    "supplier.name": "Quillon Cleaning Services",
+    "total.subtotal_price": "16.814.000",
+    "total.tax_price": "1.849.540",
+    "total.total_price": "18.663.540"
+  },
+  "id": "inv-held-0054",
+  "layout": "ruled",
+  "line_items": [
+    {
+      "amount": "6.900.000",
+      "amount_minor": 6900000,
+      "description": "Floor cleaner 5 l",
+      "quantity": "20",
+      "unit_price": "345.000"
+    },
+    {
+      "amount": "663.000",
+      "amount_minor": 663000,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "2",
+      "unit_price": "331.500"
+    },
+    {
+      "amount": "1.330.000",
+      "amount_minor": 1330000,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "19",
+      "unit_price": "70.000"
+    },
+    {
+      "amount": "4.313.000",
+      "amount_minor": 4313000,
+      "description": "Mop head, replacement",
+      "quantity": "19",
+      "unit_price": "227.000"
+    },
+    {
+      "amount": "305.000",
+      "amount_minor": 305000,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "1",
+      "unit_price": "305.000"
+    },
+    {
+      "amount": "203.000",
+      "amount_minor": 203000,
+      "description": "Disinfectant spray 400 ml",
+      "quantity": "7",
+      "unit_price": "29.000"
+    },
+    {
+      "amount": "2.590.000",
+      "amount_minor": 2590000,
+      "description": "Bin liner 120 l, roll",
+      "quantity": "7",
+      "unit_price": "370.000"
+    },
+    {
+      "amount": "510.000",
+      "amount_minor": 510000,
+      "description": "Bin liner 120 l, roll",
+      "quantity": "2",
+      "unit_price": "255.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [
+      "invoice.purchase_order"
+    ],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

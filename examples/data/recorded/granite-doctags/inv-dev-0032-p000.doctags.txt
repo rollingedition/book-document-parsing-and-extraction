@@ -1,0 +1,8 @@
+<doctag><section_header_level_1><loc_73><loc_36><loc_231><loc_49>Quillon Cleaning Services</section_header_level_1>
+<text><loc_72><loc_51><loc_95><loc_58>Invoice</text>
+<text><loc_70><loc_82><loc_226><loc_90>Email: accounts-receivable@quillon-clean.example</text>
+<text><loc_70><loc_89><loc_140><loc_96>Bank: CL.9902-4413:V</text>
+<text><loc_70><loc_96><loc_246><loc_104>Bill to: Lentera Kesehatan Komunitas, attn. Finance officer</text>
+<otsl><loc_67><loc_132><loc_442><loc_194><ched>Description<ched>Qty<ched>Unit price<ched>Amount<nl><rhed>Hand dryer filter<fcel>14<fcel>379.500<fcel>5.313.000<nl><rhed>Disinfectant spray 400 ml<fcel>7<fcel>442.500<fcel>3.097.500<nl><rhed>Microfibre cloth, pack of 10<fcel>17<fcel>165.500<fcel>2.813.500<nl><ecel><fcel>Subtotal<fcel>11.224.000<ecel><nl><ecel><fcel>Tax<fcel>1.234.640<ecel><nl><ecel><fcel>Total due<fcel>12.461.640<ecel><nl></otsl>
+<page_footer><loc_226><loc_447><loc_262><loc_455>Page 1 of 1</page_footer>
+</doctag>

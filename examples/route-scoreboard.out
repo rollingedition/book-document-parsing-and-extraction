@@ -1,0 +1,84 @@
+dev documents: 100
+routes covering every dev document: chapter-1-4b, chapter-1-06b
+best single route: chapter-1-4b
+seed: 0
+chapter-1-4b, documents covered: 100
+chapter-1-4b, valid replies: 66
+chapter-1-4b, valid share: 0.660
+chapter-1-4b, cut-off replies (stopped at 1,024 tokens): 18
+chapter-1-4b, document accuracy: 0.601
+chapter-1-06b, documents covered: 100
+chapter-1-06b, valid replies: 48
+chapter-1-06b, valid share: 0.480
+chapter-1-06b, cut-off replies (stopped at 1,024 tokens): 18
+chapter-1-06b, document accuracy: 0.330
+chapter-1-06b minus chapter-1-4b, validity difference: -0.180
+chapter-1-06b minus chapter-1-4b, validity difference, 95% interval low: -0.270
+chapter-1-06b minus chapter-1-4b, validity difference, 95% interval high: -0.080
+chapter-1-06b minus chapter-1-4b, document accuracy difference: -0.271
+chapter-1-06b minus chapter-1-4b, document accuracy difference, 95% interval low: -0.349
+chapter-1-06b minus chapter-1-4b, document accuracy difference, 95% interval high: -0.184
+chapter-1-06b minus chapter-1-4b, documents valid both ways: 43
+chapter-1-06b minus chapter-1-4b, field accuracy difference on documents valid both ways: -0.176
+chapter-1-06b minus chapter-1-4b, field accuracy difference on documents valid both ways, 95% interval low: -0.236
+chapter-1-06b minus chapter-1-4b, field accuracy difference on documents valid both ways, 95% interval high: -0.119
+docling-4b, documents covered: 60
+docling-4b, valid replies: 39
+docling-4b, valid share: 0.650
+docling-4b, cut-off replies (stopped at 1,024 tokens): 18
+docling-4b, document accuracy: 0.579
+docling-4b minus chapter-1-4b, validity difference: -0.017
+docling-4b minus chapter-1-4b, validity difference, 95% interval low: -0.083
+docling-4b minus chapter-1-4b, validity difference, 95% interval high: 0.050
+docling-4b minus chapter-1-4b, document accuracy difference: -0.037
+docling-4b minus chapter-1-4b, document accuracy difference, 95% interval low: -0.099
+docling-4b minus chapter-1-4b, document accuracy difference, 95% interval high: 0.022
+docling-4b minus chapter-1-4b, documents valid both ways: 37
+docling-4b minus chapter-1-4b, field accuracy difference on documents valid both ways: -0.037
+docling-4b minus chapter-1-4b, field accuracy difference on documents valid both ways, 95% interval low: -0.058
+docling-4b minus chapter-1-4b, field accuracy difference on documents valid both ways, 95% interval high: -0.019
+vlm-2b, documents covered: 40
+vlm-2b, valid replies: 37
+vlm-2b, valid share: 0.925
+vlm-2b, cut-off replies (stopped at 1,024 tokens): 0
+vlm-2b, document accuracy: 0.783
+vlm-2b minus chapter-1-4b, validity difference: 0.275
+vlm-2b minus chapter-1-4b, validity difference, 95% interval low: 0.100
+vlm-2b minus chapter-1-4b, validity difference, 95% interval high: 0.450
+vlm-2b minus chapter-1-4b, document accuracy difference: 0.206
+vlm-2b minus chapter-1-4b, document accuracy difference, 95% interval low: 0.053
+vlm-2b minus chapter-1-4b, document accuracy difference, 95% interval high: 0.356
+vlm-2b minus chapter-1-4b, documents valid both ways: 24
+vlm-2b minus chapter-1-4b, field accuracy difference on documents valid both ways: -0.019
+vlm-2b minus chapter-1-4b, field accuracy difference on documents valid both ways, 95% interval low: -0.069
+vlm-2b minus chapter-1-4b, field accuracy difference on documents valid both ways, 95% interval high: 0.032
+receipt, dev documents: 40
+receipt, chapter-1-06b, documents: 40
+receipt, chapter-1-06b minus chapter-1-4b, document accuracy difference: -0.164
+receipt, chapter-1-06b minus chapter-1-4b, document accuracy difference, 95% interval low: -0.256
+receipt, chapter-1-06b minus chapter-1-4b, document accuracy difference, 95% interval high: -0.078
+receipt, vlm-2b, documents: 40
+receipt, vlm-2b minus chapter-1-4b, document accuracy difference: 0.206
+receipt, vlm-2b minus chapter-1-4b, document accuracy difference, 95% interval low: 0.053
+receipt, vlm-2b minus chapter-1-4b, document accuracy difference, 95% interval high: 0.356
+receipt, chapter-1-4b, document accuracy: 0.578
+born-digital, dev documents: 20
+born-digital, chapter-1-06b, documents: 20
+born-digital, chapter-1-06b minus chapter-1-4b, document accuracy difference: -0.542
+born-digital, chapter-1-06b minus chapter-1-4b, document accuracy difference, 95% interval low: -0.735
+born-digital, chapter-1-06b minus chapter-1-4b, document accuracy difference, 95% interval high: -0.342
+born-digital, docling-4b, documents: 20
+born-digital, docling-4b minus chapter-1-4b, document accuracy difference: -0.019
+born-digital, docling-4b minus chapter-1-4b, document accuracy difference, 95% interval low: -0.038
+born-digital, docling-4b minus chapter-1-4b, document accuracy difference, 95% interval high: -0.004
+born-digital, chapter-1-4b, document accuracy: 0.681
+scan, dev documents: 40
+scan, chapter-1-06b, documents: 40
+scan, chapter-1-06b minus chapter-1-4b, document accuracy difference: -0.242
+scan, chapter-1-06b minus chapter-1-4b, document accuracy difference, 95% interval low: -0.381
+scan, chapter-1-06b minus chapter-1-4b, document accuracy difference, 95% interval high: -0.106
+scan, docling-4b, documents: 40
+scan, docling-4b minus chapter-1-4b, document accuracy difference: -0.046
+scan, docling-4b minus chapter-1-4b, document accuracy difference, 95% interval low: -0.142
+scan, docling-4b minus chapter-1-4b, document accuracy difference, 95% interval high: 0.044
+scan, chapter-1-4b, document accuracy: 0.585

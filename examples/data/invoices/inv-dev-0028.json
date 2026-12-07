@@ -1,0 +1,85 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 20298500,
+    "total.tax_price": 2232835,
+    "total.total_price": 22534335
+  },
+  "class": "scanned",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "Apr 05, 2026",
+    "invoice.due_date": "Apr 19, 2026",
+    "invoice.number": "INV-2026-04882-40",
+    "invoice.purchase_order": "PO-7347-32",
+    "supplier.bank_account": "CL.9902-4413:V",
+    "supplier.email": "accounts-receivable@quillon-clean.example",
+    "supplier.name": "Quillon Cleaning Services",
+    "total.subtotal_price": "20.298.500",
+    "total.tax_price": "2.232.835",
+    "total.total_price": "22.534.335"
+  },
+  "id": "inv-dev-0028",
+  "layout": "compact",
+  "line_items": [
+    {
+      "amount": "1.842.500",
+      "amount_minor": 1842500,
+      "description": "Bin liner 120 l, roll",
+      "quantity": "11",
+      "unit_price": "167.500"
+    },
+    {
+      "amount": "6.811.500",
+      "amount_minor": 6811500,
+      "description": "Microfibre cloth, pack of 10",
+      "quantity": "19",
+      "unit_price": "358.500"
+    },
+    {
+      "amount": "612.000",
+      "amount_minor": 612000,
+      "description": "Floor cleaner 5 l",
+      "quantity": "8",
+      "unit_price": "76.500"
+    },
+    {
+      "amount": "3.734.500",
+      "amount_minor": 3734500,
+      "description": "Microfibre cloth, pack of 10",
+      "quantity": "11",
+      "unit_price": "339.500"
+    },
+    {
+      "amount": "1.254.000",
+      "amount_minor": 1254000,
+      "description": "Floor cleaner 5 l",
+      "quantity": "4",
+      "unit_price": "313.500"
+    },
+    {
+      "amount": "2.924.000",
+      "amount_minor": 2924000,
+      "description": "Glass cleaner 750 ml",
+      "quantity": "17",
+      "unit_price": "172.000"
+    },
+    {
+      "amount": "3.120.000",
+      "amount_minor": 3120000,
+      "description": "Microfibre cloth, pack of 10",
+      "quantity": "16",
+      "unit_price": "195.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": "22.531.335",
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": true
+  },
+  "split": "dev"
+}

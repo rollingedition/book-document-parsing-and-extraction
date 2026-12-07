@@ -1,0 +1,13 @@
+vision replies: 40
+dev receipts answered: 40
+broken, rcp-dev-0008, discount: Value error, not an amount as printed: '-40.00%'
+broken, rcp-dev-0013, cash_paid: Value error, not an amount as printed: ''
+broken, rcp-dev-0037, cash_paid: Value error, not an amount as printed: 'This receipt does not specify the exact amount of cash paid. The receipt shows a total of 70,000, but the cash paid is not explicitly stated.'
+valid replies: 37
+replies that stopped: 40
+failed by cut-off: 0
+failed as not valid JSON: 0
+failed on a rule: 3
+failed on a rule, on more than one field: 0
+rule broken on cash_paid, receipts: 2
+rule broken on discount, receipts: 1

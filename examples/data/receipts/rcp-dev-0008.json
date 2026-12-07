@@ -1,0 +1,507 @@
+{
+  "gt_parse": {
+    "menu": [
+      {
+        "cnt": "3X",
+        "discountprice": "-7,800",
+        "nm": "TALAM UNGU",
+        "price": "19,500",
+        "unitprice": "@6500"
+      },
+      {
+        "cnt": "1X",
+        "nm": "MIKA KECIL",
+        "price": "0",
+        "unitprice": "@0"
+      }
+    ],
+    "sub_total": {
+      "subtotal_price": "11,700"
+    },
+    "total": {
+      "cashprice": "20,000",
+      "changeprice": "8,300",
+      "menuqty_cnt": "4.00xITEMs",
+      "total_price": "11,700"
+    }
+  },
+  "id": "rcp-dev-0008",
+  "image": {
+    "file": "rcp-dev-0008.jpg",
+    "size": [
+      576,
+      864
+    ],
+    "source_size": [
+      576,
+      864
+    ]
+  },
+  "source": {
+    "dataset": "naver-clova-ix/cord-v2",
+    "revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+    "row": 8,
+    "split": "validation"
+  },
+  "split": "dev",
+  "valid_line": [
+    {
+      "category": "menu.cnt",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 140,
+            "x2": 164,
+            "x3": 164,
+            "x4": 140,
+            "y1": 382,
+            "y2": 382,
+            "y3": 402,
+            "y4": 402
+          },
+          "row_id": 2099600,
+          "text": "3X"
+        }
+      ]
+    },
+    {
+      "category": "menu.unitprice",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 276,
+            "x2": 326,
+            "x3": 326,
+            "x4": 276,
+            "y1": 384,
+            "y2": 384,
+            "y3": 406,
+            "y4": 406
+          },
+          "row_id": 2099600,
+          "text": "@6500"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 140,
+            "x2": 191,
+            "x3": 189,
+            "x4": 139,
+            "y1": 400,
+            "y2": 403,
+            "y3": 426,
+            "y4": 423
+          },
+          "row_id": 2099601,
+          "text": "TALAM"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 194,
+            "x2": 236,
+            "x3": 236,
+            "x4": 194,
+            "y1": 406,
+            "y2": 406,
+            "y3": 426,
+            "y4": 426
+          },
+          "row_id": 2099601,
+          "text": "UNGU"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 376,
+            "x2": 436,
+            "x3": 436,
+            "x4": 376,
+            "y1": 406,
+            "y2": 406,
+            "y3": 428,
+            "y4": 428
+          },
+          "row_id": 2099601,
+          "text": "19,500"
+        }
+      ]
+    },
+    {
+      "category": "menu.discountprice",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 138,
+            "x2": 180,
+            "x3": 180,
+            "x4": 138,
+            "y1": 424,
+            "y2": 424,
+            "y3": 446,
+            "y4": 446
+          },
+          "row_id": 2099602,
+          "text": "DISC"
+        },
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 184,
+            "x2": 226,
+            "x3": 226,
+            "x4": 184,
+            "y1": 426,
+            "y2": 426,
+            "y3": 448,
+            "y4": 448
+          },
+          "row_id": 2099602,
+          "text": "ITEM"
+        },
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 356,
+            "x2": 436,
+            "x3": 435,
+            "x4": 355,
+            "y1": 424,
+            "y2": 428,
+            "y3": 451,
+            "y4": 447
+          },
+          "row_id": 2099602,
+          "text": "-40.000%"
+        },
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 136,
+            "x2": 198,
+            "x3": 198,
+            "x4": 136,
+            "y1": 446,
+            "y2": 446,
+            "y3": 468,
+            "y4": 468
+          },
+          "row_id": 2099603,
+          "text": "AMOUNT"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 374,
+            "x2": 438,
+            "x3": 438,
+            "x4": 374,
+            "y1": 450,
+            "y2": 450,
+            "y3": 472,
+            "y4": 472
+          },
+          "row_id": 2099603,
+          "text": "-7,800"
+        }
+      ]
+    },
+    {
+      "category": "menu.cnt",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 136,
+            "x2": 160,
+            "x3": 160,
+            "x4": 136,
+            "y1": 468,
+            "y2": 468,
+            "y3": 488,
+            "y4": 488
+          },
+          "row_id": 2099604,
+          "text": "1X"
+        }
+      ]
+    },
+    {
+      "category": "menu.unitprice",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 272,
+            "x2": 296,
+            "x3": 296,
+            "x4": 272,
+            "y1": 470,
+            "y2": 470,
+            "y3": 492,
+            "y4": 492
+          },
+          "row_id": 2099604,
+          "text": "@0"
+        }
+      ]
+    },
+    {
+      "category": "menu.nm",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 132,
+            "x2": 176,
+            "x3": 176,
+            "x4": 132,
+            "y1": 488,
+            "y2": 488,
+            "y3": 512,
+            "y4": 512
+          },
+          "row_id": 2099605,
+          "text": "MIKA"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 180,
+            "x2": 232,
+            "x3": 232,
+            "x4": 180,
+            "y1": 490,
+            "y2": 490,
+            "y3": 514,
+            "y4": 514
+          },
+          "row_id": 2099605,
+          "text": "KECIL"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 426,
+            "x2": 438,
+            "x3": 438,
+            "x4": 426,
+            "y1": 496,
+            "y2": 496,
+            "y3": 516,
+            "y4": 516
+          },
+          "row_id": 2099605,
+          "text": "0"
+        }
+      ]
+    },
+    {
+      "category": "total.menuqty_cnt",
+      "group_id": 6,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 234,
+            "x2": 334,
+            "x3": 334,
+            "x4": 234,
+            "y1": 514,
+            "y2": 514,
+            "y3": 538,
+            "y4": 538
+          },
+          "row_id": 2099606,
+          "text": "4.00xITEMs"
+        }
+      ]
+    },
+    {
+      "category": "sub_total.subtotal_price",
+      "group_id": 5,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 128,
+            "x2": 210,
+            "x3": 210,
+            "x4": 128,
+            "y1": 536,
+            "y2": 536,
+            "y3": 560,
+            "y4": 560
+          },
+          "row_id": 2099607,
+          "text": "SUBTOTAL"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 378,
+            "x2": 440,
+            "x3": 440,
+            "x4": 378,
+            "y1": 540,
+            "y2": 540,
+            "y3": 564,
+            "y4": 564
+          },
+          "row_id": 2099607,
+          "text": "11,700"
+        }
+      ]
+    },
+    {
+      "category": "total.total_price",
+      "group_id": 6,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 130,
+            "x2": 226,
+            "x3": 226,
+            "x4": 130,
+            "y1": 558,
+            "y2": 558,
+            "y3": 582,
+            "y4": 582
+          },
+          "row_id": 2099608,
+          "text": "TOTAL"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 378,
+            "x2": 442,
+            "x3": 442,
+            "x4": 378,
+            "y1": 564,
+            "y2": 564,
+            "y3": 588,
+            "y4": 588
+          },
+          "row_id": 2099608,
+          "text": "11,700"
+        }
+      ]
+    },
+    {
+      "category": "total.cashprice",
+      "group_id": 6,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 126,
+            "x2": 206,
+            "x3": 206,
+            "x4": 126,
+            "y1": 582,
+            "y2": 582,
+            "y3": 606,
+            "y4": 606
+          },
+          "row_id": 2099609,
+          "text": "CASH"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 376,
+            "x2": 442,
+            "x3": 442,
+            "x4": 376,
+            "y1": 588,
+            "y2": 588,
+            "y3": 614,
+            "y4": 614
+          },
+          "row_id": 2099609,
+          "text": "20,000"
+        }
+      ]
+    },
+    {
+      "category": "total.changeprice",
+      "group_id": 6,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 124,
+            "x2": 244,
+            "x3": 243,
+            "x4": 123,
+            "y1": 604,
+            "y2": 607,
+            "y3": 632,
+            "y4": 629
+          },
+          "row_id": 2099610,
+          "text": "CHANGE"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 388,
+            "x2": 442,
+            "x3": 442,
+            "x4": 388,
+            "y1": 614,
+            "y2": 614,
+            "y3": 638,
+            "y4": 638
+          },
+          "row_id": 2099610,
+          "text": "8,300"
+        }
+      ]
+    }
+  ]
+}

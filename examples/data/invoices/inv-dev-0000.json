@@ -1,0 +1,57 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 110880,
+    "total.tax_price": 8870,
+    "total.total_price": 119750
+  },
+  "class": "scanned",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "2026-09-23",
+    "invoice.due_date": "2026-11-07",
+    "invoice.number": "INV-2026-09259-86",
+    "invoice.purchase_order": "PO-6874-18",
+    "supplier.bank_account": "LB_0717-3345/RT",
+    "supplier.email": "accounts-receivable@tanjung-lab.example",
+    "supplier.name": "Tanjung Lab Equipment",
+    "total.subtotal_price": "1,108.80",
+    "total.tax_price": "88.70",
+    "total.total_price": "1,197.50"
+  },
+  "id": "inv-dev-0000",
+  "layout": "band",
+  "line_items": [
+    {
+      "amount": "439.92",
+      "amount_minor": 43992,
+      "description": "Safety goggles, anti-fog",
+      "quantity": "13",
+      "unit_price": "33.84"
+    },
+    {
+      "amount": "68.56",
+      "amount_minor": 6856,
+      "description": "Beaker 250 ml, glass",
+      "quantity": "2",
+      "unit_price": "34.28"
+    },
+    {
+      "amount": "600.32",
+      "amount_minor": 60032,
+      "description": "pH strip, range 4-7",
+      "quantity": "8",
+      "unit_price": "75.04"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

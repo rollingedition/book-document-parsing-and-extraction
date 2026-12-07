@@ -1,0 +1,78 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 166814,
+    "total.tax_price": 13345,
+    "total.total_price": 183159
+  },
+  "class": "born-digital",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "Nov 14, 2026",
+    "invoice.due_date": "Dec 29, 2026",
+    "invoice.number": "INV-2026-11354-91",
+    "invoice.purchase_order": "PO-2792-26",
+    "supplier.bank_account": "LB_0717-3345/RT",
+    "supplier.email": "accounts-receivable@tanjung-lab.example",
+    "supplier.name": "Tanjung Lab Equipment",
+    "total.subtotal_price": "1,668.14",
+    "total.tax_price": "133.45",
+    "total.total_price": "1,831.59"
+  },
+  "id": "inv-held-0043",
+  "layout": "compact",
+  "line_items": [
+    {
+      "amount": "190.05",
+      "amount_minor": 19005,
+      "description": "Beaker 250 ml, glass",
+      "quantity": "3",
+      "unit_price": "63.35"
+    },
+    {
+      "amount": "241.96",
+      "amount_minor": 24196,
+      "description": "Microcentrifuge tube 1.5 ml, bag",
+      "quantity": "4",
+      "unit_price": "60.49"
+    },
+    {
+      "amount": "384.45",
+      "amount_minor": 38445,
+      "description": "Beaker 250 ml, glass",
+      "quantity": "15",
+      "unit_price": "25.63"
+    },
+    {
+      "amount": "109.92",
+      "amount_minor": 10992,
+      "description": "pH strip, range 4-7",
+      "quantity": "16",
+      "unit_price": "6.87"
+    },
+    {
+      "amount": "701.04",
+      "amount_minor": 70104,
+      "description": "Pipette tip 200 ul, rack",
+      "quantity": "8",
+      "unit_price": "87.63"
+    },
+    {
+      "amount": "40.72",
+      "amount_minor": 4072,
+      "description": "pH strip, range 4-7",
+      "quantity": "1",
+      "unit_price": "40.72"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": "1,801.59",
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": true
+  },
+  "split": "held"
+}

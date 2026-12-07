@@ -1,0 +1,19 @@
+You extract fields from the text of one receipt. The text is between the lines BEGIN and END. Reply with one JSON object and nothing else, with exactly these keys, in this order:
+- "currency" (always a value): the currency of the amounts: "IDR" when they carry Rp or no currency mark.
+- "line_items" (always a value): one entry per purchased item, in the order printed; options and add-ons printed under an item are not separate line items.
+  Each entry is an object with these keys:
+  - "description" (always a value): the item's name or description, copied as printed.
+  - "quantity": the quantity as printed, as text, or null if none is printed.
+  - "amount": the line's amount as printed, or null if none is printed.
+- "subtotal": the subtotal before tax, service and discount, or null.
+- "discount": the discount on the whole receipt, with any sign or brackets as printed, or null.
+- "service_charge": the service charge, or null.
+- "tax": the tax, or null.
+- "total" (always a value): the grand total the customer pays.
+- "cash_paid": the cash the customer handed over, or null.
+- "change": the change given back, or null.
+Copy text and amounts exactly as printed, including separators, signs and any currency mark. Do not add, round or compute values. A key marked (always a value) never holds null. Any other key holds null when its value is not on the receipt.
+
+BEGIN
+{document}
+END

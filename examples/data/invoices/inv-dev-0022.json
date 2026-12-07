@@ -1,0 +1,344 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 2216539,
+    "total.tax_price": 177323,
+    "total.total_price": 2393862
+  },
+  "class": "photo",
+  "currency": "USD",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "USD",
+    "invoice.date": "2026-06-08",
+    "invoice.due_date": "2026-07-08",
+    "invoice.number": "INV-2026-06830-14",
+    "invoice.purchase_order": "PO-2668-47",
+    "supplier.bank_account": "MP-55/0912-DX",
+    "supplier.email": "accounts-receivable@meridian-paper.example",
+    "supplier.name": "Meridian Paper Co",
+    "total.subtotal_price": "22,165.39",
+    "total.tax_price": "1,773.23",
+    "total.total_price": "23,938.62"
+  },
+  "id": "inv-dev-0022",
+  "layout": "band",
+  "line_items": [
+    {
+      "amount": "497.61",
+      "amount_minor": 49761,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "9",
+      "unit_price": "55.29"
+    },
+    {
+      "amount": "1,141.60",
+      "amount_minor": 114160,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "16",
+      "unit_price": "71.35"
+    },
+    {
+      "amount": "732.30",
+      "amount_minor": 73230,
+      "description": "Food tray, kraft, case",
+      "quantity": "15",
+      "unit_price": "48.82"
+    },
+    {
+      "amount": "394.82",
+      "amount_minor": 39482,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "19",
+      "unit_price": "20.78"
+    },
+    {
+      "amount": "1,198.60",
+      "amount_minor": 119860,
+      "description": "Placemat, kraft, pack",
+      "quantity": "20",
+      "unit_price": "59.93"
+    },
+    {
+      "amount": "343.76",
+      "amount_minor": 34376,
+      "description": "Food tray, kraft, case",
+      "quantity": "8",
+      "unit_price": "42.97"
+    },
+    {
+      "amount": "184.24",
+      "amount_minor": 18424,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "14",
+      "unit_price": "13.16"
+    },
+    {
+      "amount": "1,235.70",
+      "amount_minor": 123570,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "18",
+      "unit_price": "68.65"
+    },
+    {
+      "amount": "28.76",
+      "amount_minor": 2876,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "4",
+      "unit_price": "7.19"
+    },
+    {
+      "amount": "61.86",
+      "amount_minor": 6186,
+      "description": "Napkin, dinner, pack of 500",
+      "quantity": "6",
+      "unit_price": "10.31"
+    },
+    {
+      "amount": "1,331.25",
+      "amount_minor": 133125,
+      "description": "Towel roll, centre pull",
+      "quantity": "15",
+      "unit_price": "88.75"
+    },
+    {
+      "amount": "948.92",
+      "amount_minor": 94892,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "14",
+      "unit_price": "67.78"
+    },
+    {
+      "amount": "30.29",
+      "amount_minor": 3029,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "13",
+      "unit_price": "2.33"
+    },
+    {
+      "amount": "229.19",
+      "amount_minor": 22919,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "13",
+      "unit_price": "17.63"
+    },
+    {
+      "amount": "156.45",
+      "amount_minor": 15645,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "15",
+      "unit_price": "10.43"
+    },
+    {
+      "amount": "627.30",
+      "amount_minor": 62730,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "9",
+      "unit_price": "69.70"
+    },
+    {
+      "amount": "745.50",
+      "amount_minor": 74550,
+      "description": "Towel roll, centre pull",
+      "quantity": "15",
+      "unit_price": "49.70"
+    },
+    {
+      "amount": "75.45",
+      "amount_minor": 7545,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "5",
+      "unit_price": "15.09"
+    },
+    {
+      "amount": "206.56",
+      "amount_minor": 20656,
+      "description": "Food tray, kraft, case",
+      "quantity": "8",
+      "unit_price": "25.82"
+    },
+    {
+      "amount": "216.60",
+      "amount_minor": 21660,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "6",
+      "unit_price": "36.10"
+    },
+    {
+      "amount": "590.52",
+      "amount_minor": 59052,
+      "description": "Towel roll, centre pull",
+      "quantity": "7",
+      "unit_price": "84.36"
+    },
+    {
+      "amount": "41.25",
+      "amount_minor": 4125,
+      "description": "Cup, hot, 12 oz, sleeve of 50",
+      "quantity": "1",
+      "unit_price": "41.25"
+    },
+    {
+      "amount": "59.50",
+      "amount_minor": 5950,
+      "description": "Placemat, kraft, pack",
+      "quantity": "7",
+      "unit_price": "8.50"
+    },
+    {
+      "amount": "1,072.68",
+      "amount_minor": 107268,
+      "description": "Towel roll, centre pull",
+      "quantity": "12",
+      "unit_price": "89.39"
+    },
+    {
+      "amount": "94.86",
+      "amount_minor": 9486,
+      "description": "Food tray, kraft, case",
+      "quantity": "18",
+      "unit_price": "5.27"
+    },
+    {
+      "amount": "38.55",
+      "amount_minor": 3855,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "3",
+      "unit_price": "12.85"
+    },
+    {
+      "amount": "1,248.66",
+      "amount_minor": 124866,
+      "description": "Cup, hot, 12 oz, sleeve of 50",
+      "quantity": "14",
+      "unit_price": "89.19"
+    },
+    {
+      "amount": "204.15",
+      "amount_minor": 20415,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "3",
+      "unit_price": "68.05"
+    },
+    {
+      "amount": "641.34",
+      "amount_minor": 64134,
+      "description": "Placemat, kraft, pack",
+      "quantity": "18",
+      "unit_price": "35.63"
+    },
+    {
+      "amount": "443.10",
+      "amount_minor": 44310,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "7",
+      "unit_price": "63.30"
+    },
+    {
+      "amount": "131.60",
+      "amount_minor": 13160,
+      "description": "Bag, paper, 8 lb",
+      "quantity": "8",
+      "unit_price": "16.45"
+    },
+    {
+      "amount": "160.16",
+      "amount_minor": 16016,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "11",
+      "unit_price": "14.56"
+    },
+    {
+      "amount": "748.34",
+      "amount_minor": 74834,
+      "description": "Food tray, kraft, case",
+      "quantity": "17",
+      "unit_price": "44.02"
+    },
+    {
+      "amount": "320.20",
+      "amount_minor": 32020,
+      "description": "Food tray, kraft, case",
+      "quantity": "4",
+      "unit_price": "80.05"
+    },
+    {
+      "amount": "910.98",
+      "amount_minor": 91098,
+      "description": "Food tray, kraft, case",
+      "quantity": "14",
+      "unit_price": "65.07"
+    },
+    {
+      "amount": "253.84",
+      "amount_minor": 25384,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "19",
+      "unit_price": "13.36"
+    },
+    {
+      "amount": "1,316.25",
+      "amount_minor": 131625,
+      "description": "Placemat, kraft, pack",
+      "quantity": "15",
+      "unit_price": "87.75"
+    },
+    {
+      "amount": "156.74",
+      "amount_minor": 15674,
+      "description": "Food tray, kraft, case",
+      "quantity": "17",
+      "unit_price": "9.22"
+    },
+    {
+      "amount": "446.55",
+      "amount_minor": 44655,
+      "description": "Wrap sheet, deli, roll",
+      "quantity": "5",
+      "unit_price": "89.31"
+    },
+    {
+      "amount": "628.39",
+      "amount_minor": 62839,
+      "description": "Towel roll, centre pull",
+      "quantity": "7",
+      "unit_price": "89.77"
+    },
+    {
+      "amount": "116.27",
+      "amount_minor": 11627,
+      "description": "Food tray, kraft, case",
+      "quantity": "11",
+      "unit_price": "10.57"
+    },
+    {
+      "amount": "684.50",
+      "amount_minor": 68450,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "10",
+      "unit_price": "68.45"
+    },
+    {
+      "amount": "99.32",
+      "amount_minor": 9932,
+      "description": "Placemat, kraft, pack",
+      "quantity": "4",
+      "unit_price": "24.83"
+    },
+    {
+      "amount": "1,370.88",
+      "amount_minor": 137088,
+      "description": "Lid, fits 12 oz cup, case",
+      "quantity": "17",
+      "unit_price": "80.64"
+    }
+  ],
+  "number_format": "1,234.56",
+  "pages": 2,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

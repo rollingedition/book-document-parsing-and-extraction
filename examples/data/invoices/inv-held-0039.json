@@ -1,0 +1,358 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 101828500,
+    "total.tax_price": 11201135,
+    "total.total_price": 113029635
+  },
+  "class": "scanned",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "2026.05.04",
+    "invoice.due_date": "2026.06.03",
+    "invoice.number": "INV-2026-05858-69",
+    "invoice.purchase_order": "PO-4856-63",
+    "supplier.bank_account": "ZX/4417-0088-Q",
+    "supplier.email": "accounts-receivable@kertas-mitra.example",
+    "supplier.name": "Kertas Mitra Stationery",
+    "total.subtotal_price": "101.828.500",
+    "total.tax_price": "11.201.135",
+    "total.total_price": "113.029.635"
+  },
+  "id": "inv-held-0039",
+  "layout": "terse",
+  "line_items": [
+    {
+      "amount": "1.516.000",
+      "amount_minor": 1516000,
+      "description": "Staples 26/6, box",
+      "quantity": "8",
+      "unit_price": "189.500"
+    },
+    {
+      "amount": "407.500",
+      "amount_minor": 407500,
+      "description": "Spiral notebook A5",
+      "quantity": "5",
+      "unit_price": "81.500"
+    },
+    {
+      "amount": "382.500",
+      "amount_minor": 382500,
+      "description": "Spiral notebook A5",
+      "quantity": "3",
+      "unit_price": "127.500"
+    },
+    {
+      "amount": "400.000",
+      "amount_minor": 400000,
+      "description": "Manila folder, pack of 50",
+      "quantity": "5",
+      "unit_price": "80.000"
+    },
+    {
+      "amount": "3.710.000",
+      "amount_minor": 3710000,
+      "description": "Spiral notebook A5",
+      "quantity": "20",
+      "unit_price": "185.500"
+    },
+    {
+      "amount": "573.000",
+      "amount_minor": 573000,
+      "description": "Stapler, desktop",
+      "quantity": "3",
+      "unit_price": "191.000"
+    },
+    {
+      "amount": "100.000",
+      "amount_minor": 100000,
+      "description": "Ballpoint pen, blue, box of 12",
+      "quantity": "4",
+      "unit_price": "25.000"
+    },
+    {
+      "amount": "2.100.000",
+      "amount_minor": 2100000,
+      "description": "Staples 26/6, box",
+      "quantity": "15",
+      "unit_price": "140.000"
+    },
+    {
+      "amount": "6.741.000",
+      "amount_minor": 6741000,
+      "description": "Sticky note pad 76 mm",
+      "quantity": "18",
+      "unit_price": "374.500"
+    },
+    {
+      "amount": "1.823.500",
+      "amount_minor": 1823500,
+      "description": "Sticky note pad 76 mm",
+      "quantity": "7",
+      "unit_price": "260.500"
+    },
+    {
+      "amount": "221.000",
+      "amount_minor": 221000,
+      "description": "Spiral notebook A5",
+      "quantity": "13",
+      "unit_price": "17.000"
+    },
+    {
+      "amount": "1.362.000",
+      "amount_minor": 1362000,
+      "description": "A4 copier paper 80 gsm, ream",
+      "quantity": "4",
+      "unit_price": "340.500"
+    },
+    {
+      "amount": "2.096.000",
+      "amount_minor": 2096000,
+      "description": "Correction tape 5 mm",
+      "quantity": "8",
+      "unit_price": "262.000"
+    },
+    {
+      "amount": "876.000",
+      "amount_minor": 876000,
+      "description": "Correction tape 5 mm",
+      "quantity": "2",
+      "unit_price": "438.000"
+    },
+    {
+      "amount": "840.000",
+      "amount_minor": 840000,
+      "description": "Stapler, desktop",
+      "quantity": "2",
+      "unit_price": "420.000"
+    },
+    {
+      "amount": "1.943.500",
+      "amount_minor": 1943500,
+      "description": "A4 copier paper 80 gsm, ream",
+      "quantity": "13",
+      "unit_price": "149.500"
+    },
+    {
+      "amount": "2.227.500",
+      "amount_minor": 2227500,
+      "description": "Ballpoint pen, blue, box of 12",
+      "quantity": "11",
+      "unit_price": "202.500"
+    },
+    {
+      "amount": "3.068.500",
+      "amount_minor": 3068500,
+      "description": "Manila folder, pack of 50",
+      "quantity": "17",
+      "unit_price": "180.500"
+    },
+    {
+      "amount": "1.194.000",
+      "amount_minor": 1194000,
+      "description": "Correction tape 5 mm",
+      "quantity": "3",
+      "unit_price": "398.000"
+    },
+    {
+      "amount": "2.568.000",
+      "amount_minor": 2568000,
+      "description": "Manila folder, pack of 50",
+      "quantity": "16",
+      "unit_price": "160.500"
+    },
+    {
+      "amount": "1.120.500",
+      "amount_minor": 1120500,
+      "description": "Ballpoint pen, blue, box of 12",
+      "quantity": "3",
+      "unit_price": "373.500"
+    },
+    {
+      "amount": "2.722.500",
+      "amount_minor": 2722500,
+      "description": "Spiral notebook A5",
+      "quantity": "9",
+      "unit_price": "302.500"
+    },
+    {
+      "amount": "1.440.000",
+      "amount_minor": 1440000,
+      "description": "Stapler, desktop",
+      "quantity": "6",
+      "unit_price": "240.000"
+    },
+    {
+      "amount": "3.074.500",
+      "amount_minor": 3074500,
+      "description": "Stapler, desktop",
+      "quantity": "11",
+      "unit_price": "279.500"
+    },
+    {
+      "amount": "3.960.000",
+      "amount_minor": 3960000,
+      "description": "Spiral notebook A5",
+      "quantity": "9",
+      "unit_price": "440.000"
+    },
+    {
+      "amount": "900.000",
+      "amount_minor": 900000,
+      "description": "Manila folder, pack of 50",
+      "quantity": "12",
+      "unit_price": "75.000"
+    },
+    {
+      "amount": "65.500",
+      "amount_minor": 65500,
+      "description": "Ballpoint pen, blue, box of 12",
+      "quantity": "1",
+      "unit_price": "65.500"
+    },
+    {
+      "amount": "622.000",
+      "amount_minor": 622000,
+      "description": "Stapler, desktop",
+      "quantity": "2",
+      "unit_price": "311.000"
+    },
+    {
+      "amount": "4.068.000",
+      "amount_minor": 4068000,
+      "description": "Sticky note pad 76 mm",
+      "quantity": "12",
+      "unit_price": "339.000"
+    },
+    {
+      "amount": "1.236.000",
+      "amount_minor": 1236000,
+      "description": "Sticky note pad 76 mm",
+      "quantity": "6",
+      "unit_price": "206.000"
+    },
+    {
+      "amount": "315.000",
+      "amount_minor": 315000,
+      "description": "A4 copier paper 80 gsm, ream",
+      "quantity": "1",
+      "unit_price": "315.000"
+    },
+    {
+      "amount": "2.970.000",
+      "amount_minor": 2970000,
+      "description": "Ballpoint pen, blue, box of 12",
+      "quantity": "10",
+      "unit_price": "297.000"
+    },
+    {
+      "amount": "6.885.000",
+      "amount_minor": 6885000,
+      "description": "Spiral notebook A5",
+      "quantity": "18",
+      "unit_price": "382.500"
+    },
+    {
+      "amount": "1.520.000",
+      "amount_minor": 1520000,
+      "description": "A4 copier paper 80 gsm, ream",
+      "quantity": "5",
+      "unit_price": "304.000"
+    },
+    {
+      "amount": "65.000",
+      "amount_minor": 65000,
+      "description": "Staples 26/6, box",
+      "quantity": "1",
+      "unit_price": "65.000"
+    },
+    {
+      "amount": "1.795.000",
+      "amount_minor": 1795000,
+      "description": "A4 copier paper 80 gsm, ream",
+      "quantity": "5",
+      "unit_price": "359.000"
+    },
+    {
+      "amount": "7.551.000",
+      "amount_minor": 7551000,
+      "description": "Manila folder, pack of 50",
+      "quantity": "18",
+      "unit_price": "419.500"
+    },
+    {
+      "amount": "3.657.500",
+      "amount_minor": 3657500,
+      "description": "Sticky note pad 76 mm",
+      "quantity": "19",
+      "unit_price": "192.500"
+    },
+    {
+      "amount": "1.540.500",
+      "amount_minor": 1540500,
+      "description": "A4 copier paper 80 gsm, ream",
+      "quantity": "13",
+      "unit_price": "118.500"
+    },
+    {
+      "amount": "7.448.000",
+      "amount_minor": 7448000,
+      "description": "Stapler, desktop",
+      "quantity": "19",
+      "unit_price": "392.000"
+    },
+    {
+      "amount": "823.500",
+      "amount_minor": 823500,
+      "description": "Manila folder, pack of 50",
+      "quantity": "3",
+      "unit_price": "274.500"
+    },
+    {
+      "amount": "7.680.000",
+      "amount_minor": 7680000,
+      "description": "Stapler, desktop",
+      "quantity": "20",
+      "unit_price": "384.000"
+    },
+    {
+      "amount": "2.272.500",
+      "amount_minor": 2272500,
+      "description": "Staples 26/6, box",
+      "quantity": "9",
+      "unit_price": "252.500"
+    },
+    {
+      "amount": "2.116.500",
+      "amount_minor": 2116500,
+      "description": "Spiral notebook A5",
+      "quantity": "17",
+      "unit_price": "124.500"
+    },
+    {
+      "amount": "1.312.500",
+      "amount_minor": 1312500,
+      "description": "A4 copier paper 80 gsm, ream",
+      "quantity": "7",
+      "unit_price": "187.500"
+    },
+    {
+      "amount": "517.500",
+      "amount_minor": 517500,
+      "description": "Correction tape 5 mm",
+      "quantity": "9",
+      "unit_price": "57.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 2,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

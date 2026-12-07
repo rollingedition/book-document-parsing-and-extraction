@@ -1,0 +1,67 @@
+{
+ "script": "recordings/group_a_chunks.py",
+ "model": "perplexity-ai/pplx-embed-v2-late-0.6b",
+ "model_version": "7bba8e7cf2075dec747fa8557f41eb90e70361ed",
+ "prompt_sha256": "none",
+ "licence": "mit",
+ "items": 2696,
+ "pool_factor": 1,
+ "dtype": "float16",
+ "library": "sentence-transformers 6.3.0",
+ "settings": {
+  "encoder": "MultiVectorEncoder",
+  "device": "cpu",
+  "dtype_saved": "float16"
+ },
+ "threads": 2,
+ "machine": {
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "vcpus": 4,
+  "threads": 2
+ },
+ "seed": 0,
+ "recording": "pplx-chunks",
+ "pages": 244,
+ "units_by_kind": {
+  "element": 1528,
+  "section": 378,
+  "hybrid": 736,
+  "table": 54
+ },
+ "source": "docling-research (244 recorded DoclingDocuments, the shipped pages; units from chunk-three-ways' chunkers)",
+ "shard_bytes_max": 18000000,
+ "created": "2026-12-05",
+ "outputs": [
+  "units.jsonl",
+  "shards/chunks-000.npz",
+  "shards/chunks-001.npz",
+  "shards/chunks-002.npz",
+  "shards/chunks-003.npz",
+  "shards/chunks-004.npz"
+ ],
+ "shards": {
+  "chunks": [
+   "shards/chunks-000.npz",
+   "shards/chunks-001.npz",
+   "shards/chunks-002.npz",
+   "shards/chunks-003.npz",
+   "shards/chunks-004.npz"
+  ]
+ },
+ "encoder_document_length": 4096,
+ "encoder_tokens_longest_by_kind": {
+  "page": 1691,
+  "element": 871,
+  "section": 1718,
+  "table": 1691,
+  "hybrid": 487
+ },
+ "units_over_encoder_length": 0,
+ "encoder_length_note": "counted with the encoder's own tokenizer at the pinned revision; document_length from its sentence_bert_config.json; no unit was truncated. The 512 warning in the recording log is the chunker's tokenizer (all-MiniLM-L6-v2).",
+ "withheld": {
+  "pages_dropped": 142,
+  "queries_dropped": 33,
+  "dropped_because": "D-007: pages whose figures credit an outside source don't ship; the list is in data/research/withheld.jsonl"
+ },
+ "redaction_reencoded": "the 3 units of CDER_New_Drugs_Program_2019_Update-p000 whose text held a presenter's name: vectors and SHA-256 re-encoded from the redacted text, same model, revision and settings"
+}

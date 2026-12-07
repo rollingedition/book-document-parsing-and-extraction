@@ -1,0 +1,83 @@
+receipts both recordings hold: 40
+vision valid replies: 37
+OCR route valid replies: 26
+receipts valid on both routes: 24
+valid replies, vision minus OCR route, mean: 0.275
+valid replies, vision minus OCR route, 95% interval low: 0.100
+valid replies, vision minus OCR route, 95% interval high: 0.450
+valid replies, established difference: yes
+OCR route invalid replies: 14
+OCR route invalid, rule broken on cash_paid: 1
+OCR route invalid, rule broken on discount: 8
+OCR route invalid, rule broken on tax: 2
+OCR route invalid, rule broken on total: 3
+receipts in the field comparison: 24
+vision right on currency: 24 of 24
+OCR route right on currency: 24 of 24
+currency, vision minus OCR route, mean: 0.000
+currency, 95% interval low: 0.000
+currency, 95% interval high: 0.000
+currency, established difference: no
+vision right on line_items: 18 of 24
+OCR route right on line_items: 19 of 24
+line_items, vision minus OCR route, mean: -0.042
+line_items, 95% interval low: -0.208
+line_items, 95% interval high: 0.125
+line_items, established difference: no
+vision right on subtotal: 14 of 24
+OCR route right on subtotal: 14 of 24
+subtotal, vision minus OCR route, mean: 0.000
+subtotal, 95% interval low: -0.208
+subtotal, 95% interval high: 0.208
+subtotal, established difference: no
+vision right on discount: 21 of 24
+OCR route right on discount: 23 of 24
+discount, vision minus OCR route, mean: -0.083
+discount, 95% interval low: -0.208
+discount, 95% interval high: 0.000
+discount, established difference: no
+vision right on service_charge: 22 of 24
+OCR route right on service_charge: 23 of 24
+service_charge, vision minus OCR route, mean: -0.042
+service_charge, 95% interval low: -0.167
+service_charge, 95% interval high: 0.083
+service_charge, established difference: no
+vision right on tax: 21 of 24
+OCR route right on tax: 21 of 24
+tax, vision minus OCR route, mean: 0.000
+tax, 95% interval low: 0.000
+tax, 95% interval high: 0.000
+tax, established difference: no
+vision right on total: 24 of 24
+OCR route right on total: 23 of 24
+total, vision minus OCR route, mean: 0.042
+total, 95% interval low: 0.000
+total, 95% interval high: 0.125
+total, established difference: no
+vision right on cash_paid: 20 of 24
+OCR route right on cash_paid: 21 of 24
+cash_paid, vision minus OCR route, mean: -0.042
+cash_paid, 95% interval low: -0.208
+cash_paid, 95% interval high: 0.125
+cash_paid, established difference: no
+vision right on change: 22 of 24
+OCR route right on change: 22 of 24
+change, vision minus OCR route, mean: 0.000
+change, 95% interval low: -0.125
+change, 95% interval high: 0.125
+change, established difference: no
+rcp-dev-0007, truth, item 1: Choco Devil | 63,636
+rcp-dev-0007, vision, item 1: Choco Devil CP 360 Club Card | 63,636
+rcp-dev-0007, vision, line items: 1 against 1 in the truth
+rcp-dev-0007, vision, line item F1: 1.000
+rcp-dev-0007, OCR route, item 1: Choco Devil | 63,636
+rcp-dev-0007, OCR route, item 2: CP 360 Club Card | 360
+rcp-dev-0007, OCR route, line items: 2 against 1 in the truth
+rcp-dev-0007, OCR route, line item F1: 0.667
+rcp-dev-0017, truth, item 1: LEMONADE 16OZ | 20,000
+rcp-dev-0017, vision, item 1: LEMONADE 16OZ | 20000
+rcp-dev-0017, vision, line items: 1 against 1 in the truth
+rcp-dev-0017, vision, line item F1: 1.000
+rcp-dev-0017, OCR route, item 1: LEMONADE 16OZ | 20.000
+rcp-dev-0017, OCR route, line items: 1 against 1 in the truth
+rcp-dev-0017, OCR route, line item F1: 1.000

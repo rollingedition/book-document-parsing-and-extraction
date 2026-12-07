@@ -1,0 +1,71 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 13526000,
+    "total.tax_price": 1487860,
+    "total.total_price": 15013860
+  },
+  "class": "scanned",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "2026.12.19",
+    "invoice.due_date": "2027.02.02",
+    "invoice.number": "INV-2026-12850-56",
+    "invoice.purchase_order": "PO-7752-50",
+    "supplier.bank_account": "ZX/4417-0088-Q",
+    "supplier.email": "accounts-receivable@kertas-mitra.example",
+    "supplier.name": "Kertas Mitra Stationery",
+    "total.subtotal_price": "13.526.000",
+    "total.tax_price": "1.487.860",
+    "total.total_price": "15.013.860"
+  },
+  "id": "inv-held-0011",
+  "layout": "terse",
+  "line_items": [
+    {
+      "amount": "1.331.000",
+      "amount_minor": 1331000,
+      "description": "Stapler, desktop",
+      "quantity": "11",
+      "unit_price": "121.000"
+    },
+    {
+      "amount": "2.740.000",
+      "amount_minor": 2740000,
+      "description": "Ballpoint pen, blue, box of 12",
+      "quantity": "8",
+      "unit_price": "342.500"
+    },
+    {
+      "amount": "1.477.500",
+      "amount_minor": 1477500,
+      "description": "Correction tape 5 mm",
+      "quantity": "15",
+      "unit_price": "98.500"
+    },
+    {
+      "amount": "7.369.500",
+      "amount_minor": 7369500,
+      "description": "Spiral notebook A5",
+      "quantity": "17",
+      "unit_price": "433.500"
+    },
+    {
+      "amount": "608.000",
+      "amount_minor": 608000,
+      "description": "Staples 26/6, box",
+      "quantity": "2",
+      "unit_price": "304.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

@@ -1,0 +1,13 @@
+receipts both recordings hold: 40
+vision, prompt text tokens, mean: 392.2
+vision, prompt text tokens, lowest: 386
+vision, prompt text tokens, highest: 393
+vision, completion tokens, mean: 143.1
+vision, completion tokens, lowest: 62
+vision, completion tokens, highest: 298
+OCR route, prompt text tokens, mean: 414.6
+OCR route, prompt text tokens, lowest: 377
+OCR route, prompt text tokens, highest: 510
+OCR route, completion tokens, mean: 136.5
+OCR route, completion tokens, lowest: 68
+OCR route, completion tokens, highest: 285

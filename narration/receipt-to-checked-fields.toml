@@ -1,0 +1,58 @@
+# Chapter receipt-to-checked-fields's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so
+# writers working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[examples.ocr-one-receipt]
+say = "This example runs RapidOCR on the first dev receipt and finds the line that prints the total. It prints how many text boxes the engine found, how many lines the pipeline joins them into, and the mean confidence. Then it prints the lines the model is given, with no confidences. The total is on the line that reads TOTAL 45,500, with a confidence of {{out:ocr-one-receipt:total's line confidence}}."
+
+[examples.text-layer-one-invoice]
+say = "This example reads page 1 of the first born-digital dev invoice through pypdf, with no OCR. It prints the character and line counts, then finds the invoice number on its line in the text layer. The number is on line {{out:text-layer-one-invoice:invoice number's line}}."
+
+[examples.replay-extraction]
+say = "This example replays one recorded reply from the 4B model for the first dev receipt, parses it into the receipt schema, and scores the five fields. It prints whether the reply is valid, how many of the five fields are right, and one yes or no line per field."
+
+[examples.score-rough-set]
+say = "This example scores all 30 documents of the rough pipeline on the five fields. It prints the document counts, how many replies fail the schema, and for each field how many documents it gets right out of 30. It then breaks the invalid replies down by class and by cause, and reports how many ran out of tokens."
+
+[examples.rough-field-accuracy]
+say = "This example counts the rough pipeline's right answers per field, for receipts and for invoices, and draws them as bars. Each bar is the share of its class that is right, and carries its count."
+
+[examples.replay-a-failure]
+say = "This example replays one recorded reply that failed: the reply for the first invoice that was cut off. It prints the finish reason, the token count, the last characters of the reply, and whether it is valid. The reply is invalid, so none of its five fields counts as right."
+
+[[blocks]]
+section = "read-a-receipt-with-ocr"
+starts = "1 REAL GANACHE 16,500"
+say = "The lines the model is given: one per row of the receipt, the item names with their amounts, then the total, the cash paid and the change, with no confidences."
+
+[[tables]]
+section = "score-the-rough-set"
+starts = "| Cause | Receipts | Invoices |"
+say = "A table with one row per cause of an invalid reply, giving the count for receipts and the count for invoices. The cut-off row is the one that matters most for invoices."
+
+[[tables]]
+section = "score-the-rough-set"
+starts = "| Field | Receipts |"
+say = "A table with one row per field, giving the right answers out of 20 receipts, out of 10 invoices, and out of all 30 documents. Receipts get {{out:rough-field-accuracy:subtotal, receipts}} to {{out:rough-field-accuracy:currency, receipts}} of 20 right on each field, and invoices {{out:rough-field-accuracy:currency, invoices}} to {{out:rough-field-accuracy:subtotal, invoices}} of 10."
+
+[terms]
+"RapidOCR" = "Rapid O C R"
+"pypdf" = "pie P D F"
+"CC" = "C C"
+"BY" = "by"
+"BSD" = "B S D"
+"TOTAL" = "total"
+"INV" = "I N V"
+"Q4_K_M" = "Q four K M"
+"Q4" = "Q four"
+"Qwen3" = "Quen three"
+"IDR" = "I D R"
+"USD" = "U S D"
+"EUR" = "E U R"
+"vCPUs" = "V C P Us"
+"PP-OCRv6" = "P P O C R v six"
+"GGUF" = "G G U F"
+"a06e946b" = "a zero six e nine four six b"
+
+[words]

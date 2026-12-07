@@ -1,0 +1,57 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 7812000,
+    "total.tax_price": 859320,
+    "total.total_price": 8671320
+  },
+  "class": "scanned",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "Jul 06, 2026",
+    "invoice.due_date": "Jul 20, 2026",
+    "invoice.number": "INV-2026-07850-23",
+    "invoice.purchase_order": "PO-2575-11",
+    "supplier.bank_account": "AG~3081.5520.P",
+    "supplier.email": "accounts-receivable@anggrek-mart.example",
+    "supplier.name": "Mart Kantor Anggrek",
+    "total.subtotal_price": "7.812.000",
+    "total.tax_price": "859.320",
+    "total.total_price": "8.671.320"
+  },
+  "id": "inv-dev-0019",
+  "layout": "compact",
+  "line_items": [
+    {
+      "amount": "5.632.500",
+      "amount_minor": 5632500,
+      "description": "Kitchen towel, roll",
+      "quantity": "15",
+      "unit_price": "375.500"
+    },
+    {
+      "amount": "1.512.000",
+      "amount_minor": 1512000,
+      "description": "Tissue box, 2-ply",
+      "quantity": "16",
+      "unit_price": "94.500"
+    },
+    {
+      "amount": "667.500",
+      "amount_minor": 667500,
+      "description": "Hand soap refill, 1 l",
+      "quantity": "5",
+      "unit_price": "133.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

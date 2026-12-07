@@ -1,0 +1,78 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 26970500,
+    "total.tax_price": 2966755,
+    "total.total_price": 29937255
+  },
+  "class": "scanned",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "21 February 2026",
+    "invoice.due_date": "07 April 2026",
+    "invoice.number": "INV-2026-02194-36",
+    "invoice.purchase_order": "PO-3232-65",
+    "supplier.bank_account": "AG~3081.5520.P",
+    "supplier.email": "accounts-receivable@anggrek-mart.example",
+    "supplier.name": "Mart Kantor Anggrek",
+    "total.subtotal_price": "26.970.500",
+    "total.tax_price": "2.966.755",
+    "total.total_price": "29.937.255"
+  },
+  "id": "inv-held-0037",
+  "layout": "ruled",
+  "line_items": [
+    {
+      "amount": "882.000",
+      "amount_minor": 882000,
+      "description": "Kitchen towel, roll",
+      "quantity": "3",
+      "unit_price": "294.000"
+    },
+    {
+      "amount": "6.360.000",
+      "amount_minor": 6360000,
+      "description": "Tea bag, pack of 25",
+      "quantity": "16",
+      "unit_price": "397.500"
+    },
+    {
+      "amount": "5.443.500",
+      "amount_minor": 5443500,
+      "description": "Tissue box, 2-ply",
+      "quantity": "19",
+      "unit_price": "286.500"
+    },
+    {
+      "amount": "6.705.000",
+      "amount_minor": 6705000,
+      "description": "Drinking water, 19 l",
+      "quantity": "18",
+      "unit_price": "372.500"
+    },
+    {
+      "amount": "2.134.000",
+      "amount_minor": 2134000,
+      "description": "Tissue box, 2-ply",
+      "quantity": "11",
+      "unit_price": "194.000"
+    },
+    {
+      "amount": "5.446.000",
+      "amount_minor": 5446000,
+      "description": "Hand soap refill, 1 l",
+      "quantity": "14",
+      "unit_price": "389.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

@@ -1,0 +1,29 @@
+receipts paired: 40
+valid both ways: 25
+invalid on OCR only: 5
+invalid on the true words only: 0
+invalid both ways: 10
+invalid replies, OCR: 15
+invalid replies, true words: 10
+receipt fields wrong with OCR, all receipts: 152
+receipt fields wrong with OCR, on invalid replies: 135
+valid replies, paired difference (true words minus OCR): 0.125
+valid replies, paired difference, 95% interval low: 0.025
+valid replies, paired difference, 95% interval high: 0.225
+fields scored, valid both ways: 225
+fields wrong with OCR, valid both ways: 17
+reading error (wrong on OCR, right on the true words): 2
+model error (wrong on both): 15
+wrong only on the true words (right on OCR): 6
+cash_paid: wrong with OCR 0, reading 0, model 0
+change: wrong with OCR 1, reading 0, model 1
+currency: wrong with OCR 0, reading 0, model 0
+discount: wrong with OCR 0, reading 0, model 0
+line_items: wrong with OCR 4, reading 1, model 3
+service_charge: wrong with OCR 1, reading 1, model 0
+subtotal: wrong with OCR 7, reading 0, model 7
+tax: wrong with OCR 3, reading 0, model 3
+total: wrong with OCR 1, reading 0, model 1
+field accuracy, valid both ways, paired difference (true words minus OCR): -0.018
+field accuracy, valid both ways, paired difference, 95% interval low: -0.053
+field accuracy, valid both ways, paired difference, 95% interval high: 0.009

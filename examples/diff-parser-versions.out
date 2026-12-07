@@ -1,0 +1,15 @@
+documents in the sample: 7
+pages in the sample: 10
+live docling-slim: 2.155.0
+previous docling: 2.145.0
+inv-dev-0010: pages 2, elements 11, differing keys: none, markdown same: True
+inv-dev-0012: pages 2, elements 20, differing keys: none, markdown same: True
+inv-dev-0013: pages 1, elements 19, differing keys: none, markdown same: True
+inv-dev-0015: pages 1, elements 19, differing keys: none, markdown same: True
+inv-dev-0040: pages 2, elements 19, differing keys: none, markdown same: True
+inv-dev-0051: pages 1, elements 17, differing keys: none, markdown same: True
+inv-dev-0059: pages 1, elements 7, differing keys: none, markdown same: True
+sensitivity, JSON change counted: yes
+sensitivity, Markdown change counted: yes
+elements in the sample, live: 112
+documents with a difference: 0

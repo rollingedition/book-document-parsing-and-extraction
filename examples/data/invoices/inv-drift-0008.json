@@ -1,0 +1,71 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 9116000,
+    "total.tax_price": 1002760,
+    "total.total_price": 10118760
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "14.08.2026",
+    "invoice.due_date": "13.09.2026",
+    "invoice.number": "INV-2026-08472-50",
+    "invoice.purchase_order": "PO-1411-11",
+    "supplier.bank_account": "ZX/4417-0088-Q",
+    "supplier.email": "accounts-receivable@kertas-mitra.example",
+    "supplier.name": "Kertas Mitra Stationery",
+    "total.subtotal_price": "9.116.000",
+    "total.tax_price": "1.002.760",
+    "total.total_price": "10.118.760"
+  },
+  "id": "inv-drift-0008",
+  "layout": "drift",
+  "line_items": [
+    {
+      "amount": "1.515.000",
+      "amount_minor": 1515000,
+      "description": "Spiral notebook A5",
+      "quantity": "6",
+      "unit_price": "252.500"
+    },
+    {
+      "amount": "126.000",
+      "amount_minor": 126000,
+      "description": "Spiral notebook A5",
+      "quantity": "12",
+      "unit_price": "10.500"
+    },
+    {
+      "amount": "925.000",
+      "amount_minor": 925000,
+      "description": "Staples 26/6, box",
+      "quantity": "5",
+      "unit_price": "185.000"
+    },
+    {
+      "amount": "1.566.000",
+      "amount_minor": 1566000,
+      "description": "Stapler, desktop",
+      "quantity": "18",
+      "unit_price": "87.000"
+    },
+    {
+      "amount": "4.984.000",
+      "amount_minor": 4984000,
+      "description": "A4 copier paper 80 gsm, ream",
+      "quantity": "16",
+      "unit_price": "311.500"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "drift"
+}

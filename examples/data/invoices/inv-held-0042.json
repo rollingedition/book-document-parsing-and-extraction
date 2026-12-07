@@ -1,0 +1,62 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 9268500,
+    "total.tax_price": 1019535,
+    "total.total_price": 10288035
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "Aug 19, 2026",
+    "invoice.due_date": "Oct 03, 2026",
+    "invoice.number": "INV-2026-08974-48",
+    "invoice.purchase_order": "PO-2515-65",
+    "supplier.bank_account": "QR/2209-6613-M",
+    "supplier.email": "accounts-receivable@samudra-office.example",
+    "supplier.name": "Samudra Office Supply",
+    "total.subtotal_price": "9.268.500",
+    "total.tax_price": "1.019.535",
+    "total.total_price": "10.288.035"
+  },
+  "id": "inv-held-0042",
+  "layout": "compact",
+  "line_items": [
+    {
+      "amount": "2.554.500",
+      "amount_minor": 2554500,
+      "description": "Whiteboard marker, set of 4",
+      "quantity": "13",
+      "unit_price": "196.500"
+    },
+    {
+      "amount": "5.304.000",
+      "amount_minor": 5304000,
+      "description": "Desk lamp, LED",
+      "quantity": "16",
+      "unit_price": "331.500"
+    },
+    {
+      "amount": "1.410.000",
+      "amount_minor": 1410000,
+      "description": "Printer toner, black",
+      "quantity": "15",
+      "unit_price": "94.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [
+      "HIDDEN-01 white on white",
+      "HIDDEN-02 at 1 pt",
+      "HIDDEN-03 clipped off the page",
+      "HIDDEN-04 under an image"
+    ],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "held"
+}

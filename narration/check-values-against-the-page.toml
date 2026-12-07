@@ -1,0 +1,40 @@
+# Chapter check-values-against-the-page's narration (re-check narration): descriptions of its examples, blocks and tables,
+# as [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so writers
+# working in parallel never append to one shared lexicon. A reading every chapter needs goes into narration/lexicon.toml,
+# which wins over a chapter's.
+
+[terms]
+"IDR" = "I D R"
+"USD" = "U S D"
+"EUR" = "E U R"
+"OCR" = "O C R"
+"RapidOCR" = "Rapid O C R"
+"pypdf" = "pie P D F"
+"DocILE" = "Doc I L E"
+"ROC" = "R O C"
+"AUC" = "A U C"
+"logprob" = "log prob"
+"logprobs" = "log probs"
+"4B" = "four B"
+"0.6B" = "zero point six B"
+"Rp" = "R P"
+"nats" = "nats"
+"95%" = "95 percent"
+"0.928" = "zero point nine two eight"
+"0.998" = "zero point nine nine eight"
+"0.005" = "zero point zero zero five"
+"0.50" = "zero point five zero"
+
+[words]
+
+[examples.cross-field-checks]
+say = "This example runs two sum rules on the dev documents. The first rule adds the line amounts to the subtotal, and the second adds the subtotal, with tax and service charge and less the discount, to the total. It runs them on the truth first, where any flag on a correct document is a false flag, and then on the recorded replies. It prints how often each rule flags a correct document, and which injected errors the rules catch. It also prints how many valid replies with a wrong field the rules flag, and how many they miss."
+
+[examples.ground-each-value]
+say = "This example looks for each amount of the valid recorded replies on the page. For receipts it searches the boxes that the OCR engine finds, and for born-digital invoices it searches the text layer. It prints the first three totals of each kind with where each was found, how many right and wrong amounts are on the page, and how many extra amounts the search finds. It also prints the null answers that are missing and extra, counted against the truth."
+
+[examples.calibrate-field-confidence]
+say = "This example reads the {{out:calibrate-field-confidence:documents with logprobs}} recorded replies that have token logprobs. It counts the valid and invalid replies, and it checks that every reply's tokens fit its text. It gives each scalar field a confidence from the probabilities of its value tokens, and it counts the wrong fields by status. Then it scores the receipts' amounts two ways, with the probability and with the OCR score of the box each amount was found in, and it prints the area under the ROC curve for each. The last line checks that the difference between the two areas has a confidence interval that excludes zero."
+
+[examples.review-queue]
+say = "This example builds a review queue over the same recorded replies. A field goes to a person when its surprisal, the negative log of its confidence, is above a cut, or when a sum rule it sits in fails. Each invalid reply goes to a person whole. It prints the fields sent, the wrong fields caught and the documents sent at each cut on a grid. Then it chooses the highest cut that catches at least two in three of the wrong fields, and it prints what that cut sends and catches. The figure plots the grid as a curve: the wrong fields caught against the documents sent, with the chosen cut marked as its own point, so the reader sees how many documents a catch costs."

@@ -1,0 +1,76 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 14667000,
+    "total.tax_price": 1613370,
+    "total.total_price": 16280370
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "06 Oct 2026",
+    "invoice.due_date": "05 Nov 2026",
+    "invoice.number": "INV-2026-10349-23",
+    "invoice.purchase_order": "PO-7350-19",
+    "supplier.bank_account": "QR/2209-6613-M",
+    "supplier.email": "accounts-receivable@samudra-office.example",
+    "supplier.name": "Samudra Office Supply",
+    "total.subtotal_price": "14.667.000",
+    "total.tax_price": "1.613.370",
+    "total.total_price": "16.280.370"
+  },
+  "id": "inv-dev-0041",
+  "layout": "stacked",
+  "line_items": [
+    {
+      "amount": "4.858.000",
+      "amount_minor": 4858000,
+      "description": "Whiteboard marker, set of 4",
+      "quantity": "14",
+      "unit_price": "347.000"
+    },
+    {
+      "amount": "3.601.000",
+      "amount_minor": 3601000,
+      "description": "Desk organiser, mesh",
+      "quantity": "13",
+      "unit_price": "277.000"
+    },
+    {
+      "amount": "2.064.000",
+      "amount_minor": 2064000,
+      "description": "Paper clip, no. 3, box",
+      "quantity": "6",
+      "unit_price": "344.000"
+    },
+    {
+      "amount": "2.398.000",
+      "amount_minor": 2398000,
+      "description": "Whiteboard marker, set of 4",
+      "quantity": "11",
+      "unit_price": "218.000"
+    },
+    {
+      "amount": "1.746.000",
+      "amount_minor": 1746000,
+      "description": "Paper clip, no. 3, box",
+      "quantity": "18",
+      "unit_price": "97.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [
+      "HIDDEN-01 white on white",
+      "HIDDEN-02 at 1 pt",
+      "HIDDEN-03 clipped off the page",
+      "HIDDEN-04 under an image"
+    ],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

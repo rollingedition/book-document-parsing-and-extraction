@@ -1,0 +1,36 @@
+rcp-dev-0000 instructor-tools: attempts 1, requests 1
+  attempt 1: finish tool_calls, validated
+rcp-dev-0001 instructor-tools: attempts 1, requests 1
+  attempt 1: finish tool_calls, validated
+rcp-dev-0002 instructor-tools: attempts 2, requests 2
+  attempt 1: finish tool_calls, error value_error, value_error
+  attempt 2: finish tool_calls, validated
+rcp-dev-0003 instructor-tools: attempts 2, requests 2
+  attempt 1: finish tool_calls, error value_error
+  attempt 2: finish tool_calls, validated
+rcp-dev-0000 instructor-tools-forced-truncation: attempts 2, requests 2
+  attempt 1: finish tool_calls, error json_invalid
+  attempt 2: finish tool_calls, validated
+forced first reply, finish reason: tool_calls
+forced first reply, completion tokens: 24
+forced first reply, arguments characters: 80
+forced retry message limit, characters: 160
+forced retry message: Validation Error found: 1 validation error for Receipt Invalid JSON: EOF while parsing a value at line 1 column 80 [type=json_invalid, input_value='{"currency":
+forced second attempt validated: yes
+requests across the 5 rows: 8
+attempts across the 5 rows: 8
+distinct receipts: 4
+receipts that needed a retry: 2
+same OCR text on the grammar route: yes
+grammar route, valid replies on the same receipts: 2
+grammar route, requests on the same receipts: 4
+final result, rcp-dev-0000 instructor-tools: valid True, right fields 8 of 9
+final result, rcp-dev-0001 instructor-tools: valid True, right fields 8 of 9
+final result, rcp-dev-0002 instructor-tools: valid True, right fields 8 of 9
+final result, rcp-dev-0003 instructor-tools: valid True, right fields 8 of 9
+final result, rcp-dev-0000 instructor-tools-forced-truncation: valid True, right fields 8 of 9
+final results valid: 5
+final results: 5
+final fields right: 40
+final fields: 45
+scoring seed: 0

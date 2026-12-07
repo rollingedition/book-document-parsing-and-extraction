@@ -1,0 +1,4 @@
+<doctag><text><loc_40><loc_25><loc_260><loc_32>Quillon Cleaning Services, invoice INV-2026-11578-41 (continued)</text>
+<otsl><loc_42><loc_41><loc_456><loc_139><fcel>Description<fcel>Qty<fcel>Unit price<fcel>Amount<nl><fcel>Disinfectant spray 400 ml<fcel>6<fcel>302.000<fcel>1.812.000<nl><fcel>Bin liner 120 l, roll<fcel>15<fcel>18.500<fcel>277.500<nl><fcel>Mop head, replacement<fcel>17<fcel>193.500<fcel>3.289.500<nl><fcel>Disinfectant spray 400 ml<fcel>5<fcel>339.000<fcel>1.695.000<nl><fcel>Cleaning trolley hire, day<fcel>9<fcel>252.500<fcel>2.272.500<nl><fcel>Bin liner 120 l, roll<fcel>13<fcel>27.000<fcel>351.000<nl><fcel>Hand dryer filter<fcel>9<fcel>190.000<fcel>1.710.000<nl><ecel><fcel>Subtotal<fcel>85.695.500<fcel>9.426.505<nl><ecel><fcel>Tax<fcel>95.122.005<ecel><nl></otsl>
+<page_footer><loc_234><loc_467><loc_272><loc_474>Page 2 of 2</page_footer>
+</doctag>

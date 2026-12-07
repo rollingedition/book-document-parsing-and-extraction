@@ -1,0 +1,25 @@
+sample seed: 0
+page budget: 11
+documents in the sample: 8 of 20
+pages in the sample: 11
+sampled documents: inv-dev-0010 inv-dev-0012 inv-dev-0013 inv-dev-0015 inv-dev-0035 inv-dev-0040 inv-dev-0051 inv-dev-0059
+documents holding a marker, pypdf text: 5 of 8
+docling presence: 8 of 8 documents
+docling reading order: 8 of 8 documents
+docling absence: 3 of 8 documents
+docling table rows: 163 of 163 line items
+docling keeps marker kind 1: 5 of 8 documents
+docling keeps marker kind 2: 5 of 8 documents
+docling keeps marker kind 3: 0 of 8 documents
+docling keeps marker kind 4: 5 of 8 documents
+pypdf presence: 8 of 8 documents
+pypdf reading order: 8 of 8 documents
+pypdf absence: 3 of 8 documents
+pypdf table rows: 163 of 163 line items
+pypdf keeps marker kind 1: 5 of 8 documents
+pypdf keeps marker kind 2: 5 of 8 documents
+pypdf keeps marker kind 3: 5 of 8 documents
+pypdf keeps marker kind 4: 5 of 8 documents
+presence, paired: right only in Docling 0, right only in pypdf 0
+reading order, paired: right only in Docling 0, right only in pypdf 0
+absence, paired: right only in Docling 0, right only in pypdf 0

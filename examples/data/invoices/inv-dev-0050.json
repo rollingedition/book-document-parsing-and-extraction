@@ -1,0 +1,57 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 82092,
+    "total.tax_price": 15597,
+    "total.total_price": 97689
+  },
+  "class": "photo",
+  "currency": "EUR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "EUR",
+    "invoice.date": "2026-03-02",
+    "invoice.due_date": "2026-03-16",
+    "invoice.number": "INV-2026-03926-54",
+    "invoice.purchase_order": "PO-7572-97",
+    "supplier.bank_account": "HT#6604/2871/ZE",
+    "supplier.email": "accounts-receivable@hollin-tech.example",
+    "supplier.name": "Hollin Technical Supplies",
+    "total.subtotal_price": "820,92",
+    "total.tax_price": "155,97",
+    "total.total_price": "976,89"
+  },
+  "id": "inv-dev-0050",
+  "layout": "band",
+  "line_items": [
+    {
+      "amount": "56,70",
+      "amount_minor": 5670,
+      "description": "Torch, rechargeable",
+      "quantity": "5",
+      "unit_price": "11,34"
+    },
+    {
+      "amount": "32,70",
+      "amount_minor": 3270,
+      "description": "Soldering wire 0.8 mm, roll",
+      "quantity": "5",
+      "unit_price": "6,54"
+    },
+    {
+      "amount": "731,52",
+      "amount_minor": 73152,
+      "description": "Soldering wire 0.8 mm, roll",
+      "quantity": "9",
+      "unit_price": "81,28"
+    }
+  ],
+  "number_format": "1.234,56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

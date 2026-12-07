@@ -1,0 +1,85 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 126950,
+    "total.tax_price": 24121,
+    "total.total_price": 151071
+  },
+  "class": "scanned",
+  "currency": "EUR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "EUR",
+    "invoice.date": "Jun 12, 2026",
+    "invoice.due_date": "Jul 12, 2026",
+    "invoice.number": "INV-2026-06721-63",
+    "invoice.purchase_order": "PO-9716-97",
+    "supplier.bank_account": "HT#6604/2871/ZE",
+    "supplier.email": "accounts-receivable@hollin-tech.example",
+    "supplier.name": "Hollin Technical Supplies",
+    "total.subtotal_price": "1.269,50",
+    "total.tax_price": "241,21",
+    "total.total_price": "1.510,71"
+  },
+  "id": "inv-dev-0053",
+  "layout": "compact",
+  "line_items": [
+    {
+      "amount": "319,86",
+      "amount_minor": 31986,
+      "description": "Battery pack AA, pack of 8",
+      "quantity": "9",
+      "unit_price": "35,54"
+    },
+    {
+      "amount": "81,21",
+      "amount_minor": 8121,
+      "description": "Cable, USB-C, 1 m",
+      "quantity": "1",
+      "unit_price": "81,21"
+    },
+    {
+      "amount": "76,09",
+      "amount_minor": 7609,
+      "description": "Cable, USB-C, 1 m",
+      "quantity": "7",
+      "unit_price": "10,87"
+    },
+    {
+      "amount": "32,74",
+      "amount_minor": 3274,
+      "description": "Heat shrink tubing, set",
+      "quantity": "1",
+      "unit_price": "32,74"
+    },
+    {
+      "amount": "15,27",
+      "amount_minor": 1527,
+      "description": "Heat shrink tubing, set",
+      "quantity": "1",
+      "unit_price": "15,27"
+    },
+    {
+      "amount": "560,43",
+      "amount_minor": 56043,
+      "description": "Power strip, 6-way",
+      "quantity": "13",
+      "unit_price": "43,11"
+    },
+    {
+      "amount": "183,90",
+      "amount_minor": 18390,
+      "description": "Cable, USB-C, 1 m",
+      "quantity": "3",
+      "unit_price": "61,30"
+    }
+  ],
+  "number_format": "1.234,56",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

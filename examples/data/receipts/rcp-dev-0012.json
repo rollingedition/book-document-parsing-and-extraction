@@ -1,0 +1,242 @@
+{
+  "gt_parse": {
+    "menu": {
+      "cnt": "4",
+      "nm": "ES KOPI SUSU",
+      "price": "72.000"
+    },
+    "total": {
+      "changeprice": "0",
+      "emoneyprice": "72.000",
+      "total_price": "72.000"
+    }
+  },
+  "id": "rcp-dev-0012",
+  "image": {
+    "file": "rcp-dev-0012.jpg",
+    "size": [
+      720,
+      960
+    ],
+    "source_size": [
+      1108,
+      1478
+    ]
+  },
+  "source": {
+    "dataset": "naver-clova-ix/cord-v2",
+    "revision": "7f0115a4b758a71d6473b8d085751692da2fef98",
+    "row": 12,
+    "split": "validation"
+  },
+  "split": "dev",
+  "valid_line": [
+    {
+      "category": "menu.nm",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 200,
+            "x2": 236,
+            "x3": 236,
+            "x4": 200,
+            "y1": 608,
+            "y2": 608,
+            "y3": 650,
+            "y4": 650
+          },
+          "row_id": 833802,
+          "text": "ES"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 247,
+            "x2": 318,
+            "x3": 318,
+            "x4": 246,
+            "y1": 605,
+            "y2": 606,
+            "y3": 653,
+            "y4": 654
+          },
+          "row_id": 833802,
+          "text": "KOPI"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 330,
+            "x2": 399,
+            "x3": 397,
+            "x4": 327,
+            "y1": 608,
+            "y2": 609,
+            "y3": 653,
+            "y4": 651
+          },
+          "row_id": 833802,
+          "text": "SUSU"
+        }
+      ]
+    },
+    {
+      "category": "menu.cnt",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 439,
+            "x2": 461,
+            "x3": 461,
+            "x4": 439,
+            "y1": 611,
+            "y2": 611,
+            "y3": 652,
+            "y4": 652
+          },
+          "row_id": 833802,
+          "text": "4"
+        }
+      ]
+    },
+    {
+      "category": "menu.price",
+      "group_id": 3,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 598,
+            "x2": 694,
+            "x3": 694,
+            "x4": 598,
+            "y1": 612,
+            "y2": 612,
+            "y3": 657,
+            "y4": 657
+          },
+          "row_id": 833802,
+          "text": "72.000"
+        }
+      ]
+    },
+    {
+      "category": "total.total_price",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 201,
+            "x2": 286,
+            "x3": 288,
+            "x4": 200,
+            "y1": 718,
+            "y2": 718,
+            "y3": 762,
+            "y4": 761
+          },
+          "row_id": 833803,
+          "text": "Total"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 593,
+            "x2": 692,
+            "x3": 693,
+            "x4": 592,
+            "y1": 722,
+            "y2": 722,
+            "y3": 766,
+            "y4": 766
+          },
+          "row_id": 833803,
+          "text": "72.000"
+        }
+      ]
+    },
+    {
+      "category": "total.emoneyprice",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 200,
+            "x2": 289,
+            "x3": 286,
+            "x4": 200,
+            "y1": 828,
+            "y2": 830,
+            "y3": 877,
+            "y4": 879
+          },
+          "row_id": 833804,
+          "text": "GoPay"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 593,
+            "x2": 698,
+            "x3": 698,
+            "x4": 593,
+            "y1": 832,
+            "y2": 832,
+            "y3": 876,
+            "y4": 876
+          },
+          "row_id": 833804,
+          "text": "72.000"
+        }
+      ]
+    },
+    {
+      "category": "total.changeprice",
+      "group_id": 4,
+      "sub_group_id": 0,
+      "words": [
+        {
+          "is_key": 1,
+          "quad": {
+            "x1": 196,
+            "x2": 316,
+            "x3": 320,
+            "x4": 197,
+            "y1": 883,
+            "y2": 882,
+            "y3": 933,
+            "y4": 936
+          },
+          "row_id": 833805,
+          "text": "Kembali"
+        },
+        {
+          "is_key": 0,
+          "quad": {
+            "x1": 665,
+            "x2": 688,
+            "x3": 688,
+            "x4": 665,
+            "y1": 895,
+            "y2": 895,
+            "y3": 936,
+            "y4": 936
+          },
+          "row_id": 833805,
+          "text": "0"
+        }
+      ]
+    }
+  ]
+}

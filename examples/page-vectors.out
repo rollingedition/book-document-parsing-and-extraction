@@ -1,0 +1,32 @@
+pages with image vectors: 244
+dimension: 128
+stored as: float16
+vectors per page, fewest: 561
+vectors per page, median: 685
+vectors per page, most: 716
+vectors in all pages: 166954
+bytes in all pages at pool factor 1: 42740224
+example page: CDER_New_Drugs_Program_2019_Update-p000
+example page vectors: 716
+bytes per vector: 256
+example page bytes: 183296
+vector length, least: 0.9999
+vector length, most: 1.0001
+queries: 133
+query vectors, fewest: 7
+query vectors, most: 48
+pages in sample: 244
+pages in set report: 115
+pages in set deck: 129
+queries in sample: 133
+queries from people: 61
+queries from generated: 72
+pages left out: 142
+pages left out, set report: 138
+pages left out, set deck: 4
+page images shipped: 60
+page images shipped, report: 30
+page images shipped, deck: 30
+page images not shipped: 184
+query vector length, least: 0.9999
+query vector length, most: 1.0001

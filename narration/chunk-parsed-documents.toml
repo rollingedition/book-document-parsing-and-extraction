@@ -1,0 +1,54 @@
+# Chapter chunk-parsed-documents's narration (re-check narration): descriptions of its examples, blocks and tables, as
+# [examples.ID], [[blocks]] and [[tables]], and its own readings. Only this chapter's writer edits this file, so
+# writers working in parallel never append to one shared lexicon. A reading every chapter needs goes into
+# narration/lexicon.toml, which wins over a chapter's.
+
+[terms]
+"MiniLM" = "Mini L M"
+"HybridChunker" = "Hybrid Chunker"
+"SHA-256" = "S H A two fifty six"
+"BM25" = "B M twenty-five"
+"V3" = "V three"
+"CC BY" = "C C B Y"
+"HR" = "H R"
+
+[words]
+
+[examples.chunk-three-ways]
+say = "This example cuts every recorded research page five ways: as a whole page, as each text item, as each section under its heading, as each table, and as the chunks of Docling's hybrid chunker. It counts the pages, and the pages the sample left out, and checks both against the recording's manifest. It counts the units of each kind, their median length in tokens, and how many run past the chunker's limit of two hundred fifty-six tokens. It checks that each unit keeps its page and its box, and that the units match the recording's fingerprints. The numbers the chapter quotes are the page counts, the counts, the medians, the provenance counts and the fingerprint check, plus a piece of a split table, the pages the hybrid chunker leaves out, and the left-out pages by set."
+
+[examples.recall-by-unit]
+say = "This example scores each kind of unit against the judged queries. For each query, it takes the best unit of each page, ranks the pages by that score, and reads off recall at five and nDCG at ten. It pairs each kind with page Markdown, query by query, and gives a seeded bootstrap interval for each gap. It also prints the encoder's length limits, and draws the figure of recall at k from one to ten for each kind, one line per kind. The chapter quotes the means, the paired gaps with their intervals, and three values of each curve in that figure."
+
+[examples.table-queries]
+say = "This example splits the judged queries into those tagged table or chart and the rest, and prints each kind's recall at five on each group. It prints the group sizes and the means only. It takes no interval, so it describes the groups and does not name a winner for them."
+
+[[blocks]]
+section = "units-from-parsing"
+starts = "from huggingface_hub import snapshot_download"
+say = "A short Python snippet that downloads the two ViDoRe V three datasets from Hugging Face, each at its pinned revision. It is an illustration for the reader, not an example that runs in this book."
+
+[[tables]]
+section = "score-each-unit"
+starts = "| Unit kind |"
+say = "A table of the five unit kinds, page Markdown first. Each row gives the kind's unit count, how many of the research pages it covers, and its mean recall at five and mean nDCG at ten over the judged queries. Page Markdown has the highest mean recall at five of the five kinds. On nDCG at ten, the section and hybrid kinds read a little above page Markdown, and neither difference is established. The table kind has the lowest of both measures by a wide margin."
+
+[[tables]]
+section = "units-from-parsing"
+starts = "| Kind | Units | Median tokens |"
+say = "A table of the five unit kinds, page first. Each row gives the kind's unit count, its median length in tokens, and how many of its units are longer than the chunker's limit. The table kind has the longest median by a wide margin, and the element kind the shortest. Only the hybrid kind has no unit over the limit."
+
+[[tables]]
+section = "against-page-markdown"
+starts = "| Kind | Measure |"
+say = "A table of the eight paired gaps, each unit kind against page Markdown, on recall at five and on nDCG at ten. Each row gives the gap, its interval, and whether the interval excludes zero. The element, section and table kinds are established below page Markdown on recall at five, and only the table kind is established below it on nDCG at ten. No gap is established above page Markdown."
+
+[[tables]]
+section = "against-page-markdown"
+starts = "| Kind | k = 1 |"
+say = "A table of recall at k for each unit kind, at k of one, at k of five and at k of ten. The table kind sits lowest at all three values. The section kind is close to page Markdown at five and at ten, and above it at one."
+
+[[tables]]
+section = "what-text-loses"
+starts = "| Kind | Table or chart queries |"
+say = "A table of recall at five for each unit kind, on the table and chart queries and on the other queries. Every kind except the table kind scores lower on the table and chart queries than on the rest. The table kind scores higher on those queries than on the rest, but it stays below page Markdown on both."

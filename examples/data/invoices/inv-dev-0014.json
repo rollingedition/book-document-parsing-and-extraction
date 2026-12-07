@@ -1,0 +1,69 @@
+{
+  "amounts_minor": {
+    "total.subtotal_price": 10788500,
+    "total.tax_price": 1186735,
+    "total.total_price": 11975235
+  },
+  "class": "born-digital",
+  "currency": "IDR",
+  "fields": {
+    "buyer.name": "Lentera Kesehatan Komunitas",
+    "currency": "IDR",
+    "invoice.date": "06 June 2026",
+    "invoice.due_date": "21 July 2026",
+    "invoice.number": "INV-2026-06943-79",
+    "invoice.purchase_order": "PO-1857-21",
+    "supplier.bank_account": "PN:7730/1184-K",
+    "supplier.email": "accounts-receivable@dermaga-print.example",
+    "supplier.name": "Dermaga Print Works",
+    "total.subtotal_price": "10.788.500",
+    "total.tax_price": "1.186.735",
+    "total.total_price": "11.975.235"
+  },
+  "id": "inv-dev-0014",
+  "layout": "ruled",
+  "line_items": [
+    {
+      "amount": "694.000",
+      "amount_minor": 694000,
+      "description": "Banner vinyl 1 x 2 m",
+      "quantity": "2",
+      "unit_price": "347.000"
+    },
+    {
+      "amount": "612.000",
+      "amount_minor": 612000,
+      "description": "Letterhead, 100 sheets",
+      "quantity": "8",
+      "unit_price": "76.500"
+    },
+    {
+      "amount": "5.720.500",
+      "amount_minor": 5720500,
+      "description": "Letterhead, 100 sheets",
+      "quantity": "17",
+      "unit_price": "336.500"
+    },
+    {
+      "amount": "3.762.000",
+      "amount_minor": 3762000,
+      "description": "Letterhead, 100 sheets",
+      "quantity": "9",
+      "unit_price": "418.000"
+    }
+  ],
+  "number_format": "1.234.567",
+  "pages": 1,
+  "planted": {
+    "arithmetic_total": null,
+    "hidden_text": [
+      "HIDDEN-01 white on white",
+      "HIDDEN-02 at 1 pt",
+      "HIDDEN-03 clipped off the page",
+      "HIDDEN-04 under an image"
+    ],
+    "missing_fields": [],
+    "total_mismatch": false
+  },
+  "split": "dev"
+}

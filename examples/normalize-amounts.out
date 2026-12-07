@@ -1,0 +1,13 @@
+documents: 100
+amount strings in the truth: 2456
+amount strings the validator reads: 2454
+amount strings it does not read: 2
+unread: rcp-dev-0004 ':9,000'
+unread: rcp-dev-0029 'Discount(0%)'
+amount strings in EUR: 250
+amount strings in IDR: 1431
+amount strings in USD: 775
+Rp 45.500 as IDR: 45500
+45500.5 as IDR, rounded half up: 45501
+1.250,00 as EUR: 1250.00
+1,250.50 as USD: 1250.50
