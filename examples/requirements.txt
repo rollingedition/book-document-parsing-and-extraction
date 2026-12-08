@@ -4,7 +4,7 @@ pypdf==7.2.0
 pdfplumber==0.11.11
 pdfminer.six==20260107
 pypdfium2==5.15.2
-docling-slim==2.155.0
+docling-slim==2.156.0
 # What docling-slim's [standard] extra (and docling-core's [chunking]) pull in, pinned one by one: re-check takes name==version only.
 accelerate==1.16.0
 beautifulsoup4==4.15.0
