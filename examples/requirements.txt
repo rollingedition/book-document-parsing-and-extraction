@@ -24,7 +24,7 @@ rtree==1.4.1
 scipy==1.18.1
 typer==0.27.3
 websockets==17.4
-semchunk==3.2.5
+semchunk==4.1.1
 tree-sitter==0.26.1
 tree-sitter-python==0.25.0
 tree-sitter-c==0.24.2
