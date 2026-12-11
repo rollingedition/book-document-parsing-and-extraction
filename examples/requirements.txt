@@ -1,6 +1,6 @@
 # The examples' runtime (plan section 12). Exact pins only; torch comes from the CPU index the platform allows.
 --extra-index-url https://download.pytorch.org/whl/cpu
-pypdf==7.3.0
+pypdf==7.3.1
 pdfplumber==0.11.11
 pdfminer.six==20260107
 pypdfium2==5.15.2
