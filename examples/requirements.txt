@@ -33,7 +33,7 @@ tree-sitter-typescript==0.23.2
 docling-core==2.110.0
 docling-parse==7.28.0
 docling-ibm-models==4.0.5
-rapidocr==3.10.0
+rapidocr==3.10.1
 onnxruntime==1.32.0
 tesserocr==2.13.0
 torch==2.15.0+cpu
