@@ -18,6 +18,9 @@ term = "router"
 definition = "A router is a rule that reads a document's class and sends it to one route."
 section = "route-with-triage"
 
+[concepts.relations]
+computed-from = ["document-accuracy"]
+
 [[concepts]]
 id = "text-layer"
 term = "text layer"
@@ -25,7 +28,7 @@ definition = "A born-digital PDF stores its characters with their positions on t
 section = "the-rough-pipeline"
 
 [concepts.relations]
-prerequisite-of = ["born-digital", "hidden-text"]
+prerequisite-of = ["born-digital", "hidden-text", "scanned-document"]
 
 [[concepts]]
 id = "constrained-decoding"
@@ -34,6 +37,7 @@ definition = "Constrained decoding means the model may choose only tokens that k
 section = "ask-a-model-for-fields"
 
 [concepts.relations]
+part-of = ["route"]
 contrasts-with = ["free-decoding"]
 
 [[concepts]]
@@ -43,6 +47,7 @@ definition = "Free decoding means nothing constrains the output: the prompt desc
 section = "ask-a-model-for-fields"
 
 [concepts.relations]
+part-of = ["route"]
 close-to = ["https://rollingedition.com/concepts/large-language-models/free-decoding"]
 
 [[concepts]]
@@ -61,6 +66,9 @@ term = "invalid reply"
 definition = "If the reply does not parse, or it breaks the schema, the reply is invalid"
 section = "ask-a-model-for-fields"
 
+[concepts.relations]
+prerequisite-of = ["retry-loop"]
+
 [[concepts]]
 id = "line-item"
 term = "line item"
@@ -74,6 +82,9 @@ aliases = ["missing field"]
 definition = "When the truth has a value and the reply has none, the field is missing."
 section = "a-match-rule-for-each-field"
 
+[concepts.relations]
+contrasts-with = ["extra-value"]
+
 [[concepts]]
 id = "wrong-value"
 term = "wrong value"
@@ -81,11 +92,17 @@ aliases = ["wrong field"]
 definition = "When both have values and the values differ, the field is wrong."
 section = "a-match-rule-for-each-field"
 
+[concepts.relations]
+contrasts-with = ["invalid-reply"]
+
 [[concepts]]
 id = "extra-value"
 term = "extra value"
 definition = "An extra value is a value the truth does not have under that field."
 section = "missing-wrong-and-extra"
+
+[concepts.relations]
+contrasts-with = ["wrong-value"]
 
 [[concepts]]
 id = "interval"
@@ -104,7 +121,8 @@ definition = "The interval here is a 95% percentile bootstrap over documents, wh
 section = "intervals-over-documents"
 
 [concepts.relations]
-close-to = ["https://rollingedition.com/concepts/search-and-recommendation/bootstrap"]
+broader = ["https://rollingedition.com/concepts/artificial-intelligence/percentile-bootstrap"]
+close-to = ["https://rollingedition.com/concepts/search-and-recommendation/bootstrap", "https://rollingedition.com/concepts/model-evaluation/bootstrap-interval"]
 
 [[concepts]]
 id = "grammar"
@@ -114,6 +132,7 @@ section = "constrain-decoding-with-a-grammar"
 
 [concepts.relations]
 prerequisite-of = ["constrained-decoding"]
+same-as = ["https://rollingedition.com/concepts/prompt-engineering/grammar"]
 
 [[concepts]]
 id = "paired-difference"
@@ -132,6 +151,10 @@ definition = "The retry loop sends a failed reply back with pydantic's error mes
 section = "validate-and-retry-with-instructor"
 applies_to = ["instructor"]
 
+[concepts.relations]
+contrasts-with = ["constrained-decoding"]
+implemented-by = ["instructor"]
+
 [[concepts]]
 id = "content-stream"
 term = "content stream"
@@ -148,6 +171,7 @@ definition = "A born-digital document has a text layer and no large image over i
 section = "triage-the-inbox"
 
 [concepts.relations]
+prerequisite-of = ["triage"]
 contrasts-with = ["scanned-document"]
 
 [[concepts]]
@@ -155,6 +179,9 @@ id = "scanned-document"
 term = "scanned document"
 definition = "A scanned document is a page image with no text layer."
 section = "triage-the-inbox"
+
+[concepts.relations]
+prerequisite-of = ["triage"]
 
 [[concepts]]
 id = "triage"
@@ -169,6 +196,9 @@ term = "NFKC"
 definition = "Each text is folded with NFKC, a Unicode normalization that maps compatibility characters, such as ligatures, to the plain letters they stand for."
 section = "reading-order-and-ligatures"
 
+[concepts.relations]
+broader = ["https://rollingedition.com/concepts/search-and-recommendation/text-normalization"]
+
 [[concepts]]
 id = "hidden-text"
 term = "hidden text"
@@ -181,12 +211,20 @@ term = "detector"
 definition = "A detector finds the regions of the page that hold text and draws a box around each one."
 section = "detect-rotate-recognize"
 
+[concepts.relations]
+part-of = ["ocr"]
+
 [[concepts]]
 id = "ocr"
 term = "optical character recognition"
 aliases = ["OCR"]
 definition = "An optical character recognition (OCR) engine reads the text in a page image: a detector finds the text regions, a direction classifier turns any upside-down region, and a recognizer reads each one."
 section = "detect-rotate-recognize"
+
+[concepts.relations]
+part-of = ["route"]
+contrasts-with = ["text-layer"]
+implemented-by = ["rapidocr", "tesserocr"]
 
 [[concepts]]
 id = "character-error-rate"
@@ -195,6 +233,10 @@ aliases = ["CER"]
 definition = "The character error rate, or CER, is the number of edits needed to turn what the engine read into what the page printed, divided by the number of characters printed."
 section = "character-error-rate"
 
+[concepts.relations]
+measured-from = ["ocr"]
+computed-from = ["https://rollingedition.com/concepts/search-and-recommendation/edit-distance"]
+
 [[concepts]]
 id = "layout-model"
 term = "layout model"
@@ -202,7 +244,7 @@ definition = "A layout model first draws a box around each block on the page and
 section = "doclings-standard-pipeline"
 
 [concepts.relations]
-prerequisite-of = ["docling-document"]
+prerequisite-of = ["docling-document", "tableformer"]
 
 [[concepts]]
 id = "docling-document"
@@ -212,6 +254,7 @@ section = "the-docling-document"
 applies_to = ["docling-core"]
 
 [concepts.relations]
+computed-from = ["tableformer", "text-layer"]
 prerequisite-of = ["doctags"]
 
 [[concepts]]
@@ -222,6 +265,7 @@ section = "the-docling-document"
 applies_to = ["docling-core"]
 
 [concepts.relations]
+part-of = ["docling-document"]
 close-to = ["https://rollingedition.com/concepts/data-governance/provenance"]
 
 [[concepts]]
@@ -243,6 +287,9 @@ term = "image tokens"
 definition = "Image tokens are the units the model's processor makes from the picture before the text is read"
 section = "seconds-and-tokens-per-page"
 
+[concepts.relations]
+part-of = ["https://rollingedition.com/concepts/llm-observability/input-tokens"]
+
 [[concepts]]
 id = "null"
 term = "null"
@@ -250,11 +297,18 @@ aliases = ["optional key"]
 definition = "An optional field holds null, and null means one thing only: the value is not on the document."
 section = "ask-a-model-for-fields"
 
+[concepts.relations]
+contrasts-with = ["required-field"]
+
 [[concepts]]
 id = "confidence-for-each-field"
 term = "confidence for each field"
 definition = "A confidence for each field ranks the fields, so that a queue can send the least certain ones to a person."
 section = "a-confidence-for-each-field"
+
+[concepts.relations]
+computed-from = ["ocr", "https://rollingedition.com/concepts/large-language-models/log-probability"]
+contrasts-with = ["https://rollingedition.com/concepts/artificial-intelligence/calibrated"]
 
 [[concepts]]
 id = "held-out-set"
@@ -263,6 +317,8 @@ definition = "The held-out set is the share of documents kept out of every choic
 section = "report-held-out-once"
 
 [concepts.relations]
+contrasts-with = ["https://rollingedition.com/concepts/llm-evaluation/dev"]
+same-as = ["https://rollingedition.com/concepts/model-evaluation/held-out-set", "https://rollingedition.com/concepts/prompt-engineering/held-out"]
 close-to = ["https://rollingedition.com/concepts/llm-evaluation/held-out"]
 
 [[concepts]]
@@ -307,6 +363,9 @@ aliases = ["skip extraction"]
 definition = "Skipping extraction means indexing the page image instead of the text that parsing writes out."
 section = "when-to-skip-extraction"
 
+[concepts.relations]
+contrasts-with = ["ocr"]
+
 [[concepts]]
 id = "untrusted-file"
 term = "untrusted file"
@@ -326,6 +385,7 @@ definition = "A gate is a rule that stops a change from merging"
 section = "gate-on-field-accuracy-and-recall"
 
 [concepts.relations]
-same-as = ["https://rollingedition.com/concepts/llm-evaluation/gate"]
+computed-from = ["paired-difference", "interval", "document-accuracy", "recall-at-five"]
+same-as = ["https://rollingedition.com/concepts/llm-evaluation/gate", "https://rollingedition.com/concepts/prompt-engineering/gate"]
 close-to = ["https://rollingedition.com/concepts/data-governance/gate"]
 
