@@ -10,7 +10,7 @@ This chapter uses Docling, a pipeline that finds the blocks on a page, names eac
 
 ## Docling's standard pipeline {#doclings-standard-pipeline}
 
-Docling reads a page in stages, and each stage hands its result to the next. A layout model first draws a box around each block on the page and gives it a label, such as a section header, a text block, a list item, a table or a footnote. A table-structure model then reads the cells inside each table box. The stages write their result into one object, the [DoclingDocument](#the-docling-document), which the next section describes. This book uses Docling {{version:docling-slim}}.
+Docling reads a page in stages, and each stage hands its result to the next. The first stage finds the layout. A layout model is a trained model that finds the blocks on a page, such as headings, paragraphs, tables and footnotes, and gives each one a box and a label. It says what each part of the page is, not what its text says. Here the labels include section header, text, list item, table and footnote. A table-structure model then reads the cells inside each table box. The stages write their result into one object, the [DoclingDocument](#the-docling-document), which the next section describes. This book uses Docling {{version:docling-slim}}.
 
 Each stage adds a kind of information the stage before it lacked. The text layer gives the words and their positions. The layout model gives the blocks and their labels. The table model gives the cells that the words fall into, and it reads inside the boxes the layout model draws, so the layout step sets which regions get a table reading. The labels matter to the desk as well: a footnote is not a line item, and a section header marks where a part of a document begins.
 
@@ -26,7 +26,9 @@ Docling can also run OCR on a page with no text layer. Our runs turn OCR off, so
 
 ## The DoclingDocument {#the-docling-document}
 
-The DoclingDocument is a tree of elements. Each element has a label, such as `section_header` or `footnote`, and a place on the page: a page number and a box. An element's page number and box are its provenance. Anything a program takes from an element can point back to the place on the page it came from, which is the property a checked field needs.
+A DoclingDocument is the structured form that the open-source library Docling gives a parsed file. It is a tree of elements in reading order, such as headings, paragraphs, tables and pictures, and it records each one's position on the page where that is known. Each element has a label, such as `section_header` or `footnote`, and a place on the page: a page number and a box.
+
+Provenance is the record of where a piece of data or an answer came from and how it was produced: its source, the steps that made it and when. It lets someone check the result or trace a mistake back. In a DoclingDocument it is narrower: an element's page number and box are its provenance. Anything a program takes from an element can point back to the place on the page it came from, which is the property a checked field needs.
 
 [Example: convert-one-report-page](../examples/convert-one-report-page.py)
 
@@ -64,7 +66,9 @@ So where does layout help on the desk's invoices? Not on these four tests. Its g
 
 ## Table structure {#table-structure}
 
-A line item is a row of the desk's table, and its description, quantity, unit price and amount belong together. The desk needs each amount on the row of its description, so that a check can compare the two. A table model reads the cells of that table, so that a row can come back whole even when no lines are drawn between its columns. A text strategy infers columns from how words line up, so its column boundaries can fall inside a word. TableFormer, the accurate variant used here, predicts each table's cells from the table's image. Docling then fills those cells with the words of the text layer that fall in them. Docling runs TableFormer on each table box the layout model found. The TableFormer paper describes the problem as identifying a table's structure from its image, including headers, multiline rows and missing entries ([TableFormer paper](https://arxiv.org/abs/2203.01017)).
+A line item is a row of the desk's table, and its description, quantity, unit price and amount belong together. The desk needs each amount on the row of its description, so that a check can compare the two. A table model reads the cells of that table, so that a row can come back whole even when no lines are drawn between its columns. A text strategy infers columns from how words line up, so its column boundaries can fall inside a word.
+
+TableFormer is a model that recovers the structure of a table from its picture: where the rows, columns, headers and merged cells are. The open-source parser Docling uses it to read the tables in PDFs. We use TableFormer's accurate variant, which predicts each table's cells from the table's image. Docling then fills those cells with the words of the text layer that fall in them. Docling runs TableFormer on each table box the layout model found. The TableFormer paper describes the problem as identifying a table's structure from its image, including headers, multiline rows and missing entries ([TableFormer paper](https://arxiv.org/abs/2203.01017)).
 
 TableFormer's weights are in `docling-project/docling-models`, at revision `fc0f2d45e2218ea24bce5045f58a389aed16dc23`. That revision's card gives one license, cdla-permissive-2.0, which is the Community Data License Agreement – Permissive, Version 2.0 (CDLA-Permissive-2.0). The card's main branch also lists apache-2.0 beside it. We pin the older revision, so we state CDLA-Permissive-2.0 alone. We don't restate the agreement's terms.
 

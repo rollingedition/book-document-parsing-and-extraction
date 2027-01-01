@@ -66,7 +66,7 @@ On the replies whose values the search looked for, the model left {{out:ground-e
 
 ## A confidence for each field {#a-confidence-for-each-field}
 
-The [sum rules](#check-the-arithmetic) and the [search](#find-each-value-on-the-page) flag some wrong fields and pass others, and neither says how much to trust a field that passes. A confidence for each field ranks the fields, so that a queue can send the least certain ones to a person. There are two signals, and each is limited.
+The [sum rules](#check-the-arithmetic) and the [search](#find-each-value-on-the-page) flag some wrong fields and pass others, and neither says how much to trust a field that passes. A confidence for each field is a score given to every field extracted from a document, used to rank the fields so that a person can check the least certain ones. By itself, it gives an order, not the chance that a value is right. In this chapter a queue uses that order to send the least certain fields to a person. There are two signals, and each is limited.
 
 The first is the OCR score. [Chapter 5](../05-read-scans-with-ocr.md#trust-ocr-confidence) explains that a box's score orders boxes and is not a probability, and that boxes scored below 0.5 never arrive. This chapter does not recount those bands. For each amount it takes the score of the best-scoring box that holds the amount, and an amount that is not on the page gets zero.
 
